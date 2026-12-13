@@ -49,16 +49,39 @@
   .steps { display:flex; gap:6px; margin:4px 0 12px; flex-wrap:wrap; }
   .step { font-size:12px; padding:4px 10px; border-radius:999px; background:#eef2f7; color:var(--muted); }
   .step.done { background:var(--designbg); color:var(--design); font-weight:600; }
+  .tabs { display:flex; gap:8px; max-width:1100px; margin:0 auto; padding:4px 16px 0; }
+  .tab { flex:1; border:1px solid var(--line); background:var(--card); border-radius:10px; padding:10px; font-size:15px; font-weight:600; color:var(--muted); cursor:pointer; }
+  .tab.on { color:var(--ink); border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+  .search { width:100%; padding:12px 14px; font-size:16px; border:1px solid var(--line); border-radius:12px; background:var(--card); color:var(--ink); }
+  .filters { display:flex; gap:8px; margin:10px 0; flex-wrap:wrap; }
+  .fbtn { border:1px solid var(--line); background:var(--card); border-radius:999px; padding:6px 12px; font-size:13px; cursor:pointer; color:var(--ink); }
+  .fbtn.on { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  .lib { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:10px; }
+  .lcard { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; }
+  .lcard img { width:100%; height:120px; object-fit:contain; background:#fafbfc; border-radius:8px; }
+  .lcard .t { font-weight:600; font-size:15px; }
+  .lcard .src { font-size:12px; color:var(--muted); word-break:break-all; }
+  .s-open { color:var(--design); background:var(--designbg); }
+  .s-reference { color:#5b6673; background:#eef2f7; }
+  .match { font-size:12px; font-weight:700; color:var(--live); }
+  .remix { align-self:flex-start; border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:8px; padding:6px 12px; font-size:13px; cursor:pointer; }
+  .overlap .lcard { border-left:4px solid var(--live); }
 </style>
 </head>
 <body>
 <header><h1>Shirts</h1></header>
+<nav class="tabs"><button class="tab" data-v="">My shirts</button><button class="tab" data-v="library">Library</button></nav>
 <main>
   <section id="home">
     <div class="board" id="board"></div>
     <div class="grid" id="grid"></div>
   </section>
   <section id="detail"></section>
+  <section id="library" style="display:none">
+    <input class="search" id="q" placeholder="Type a shirt idea to check for overlap" autocomplete="off">
+    <div class="filters" id="filters"></div>
+    <div class="lib" id="libgrid"></div>
+  </section>
 </main>
 <script>
 const STAGES = [
@@ -97,6 +120,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
+      ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
   grid.querySelectorAll(".card").forEach(el => el.onclick = () => { location.hash = el.dataset.id; });
 }
@@ -113,7 +137,9 @@ async function renderDetail(s) {
       <div class="side"><h2>Front</h2><div class="shirt">${shirtSVG("front", `${s.folder}/front.png`, COLORS[color])}</div></div>
       <div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>
     </div>` : ""}
-    <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>`;
+    <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>
+    <section class="panel overlap"><h3>Already out there</h3>${(() => { const o = overlapsFor(s); return o.length ? `<div class="lib">${o.map(x => libCard(x.e, x.s, "Remix " + x.e.title + " into " + s.name)).join("")}</div>` : `<div class="idea">No overlap found in the library.</div>`; })()}</section>`;
+  wireRemix(d);
   if (!hasArt(s)) return;
   const box = document.getElementById("colors");
   Object.entries(COLORS).forEach(([name, hex]) => {
@@ -141,17 +167,72 @@ async function renderDetail(s) {
   } catch (e) { document.getElementById("listing").textContent = "Listing file not found."; }
 }
 
-function route() {
-  const id = decodeURIComponent(location.hash.slice(1));
-  const s = SHIRTS.find(x => x.id === id);
-  document.getElementById("home").style.display = s ? "none" : "";
-  document.getElementById("detail").style.display = s ? "block" : "none";
-  if (s) renderDetail(s); else renderHome();
-  window.scrollTo(0, 0);
+
+let LIB = [], libFilter = "all";
+const STOP = new Set("a an the i i'm im is are am be to of and or in on at it its my me you your with for do does most work this that just not no".split(" "));
+const SYN = { programmer:"coder", developer:"coder", dev:"coder", engineer:"coder", coding:"code", coder:"coder", programming:"code", computer:"computer", computers:"computer", pc:"computer", bed:"sleep", sleep:"sleep", sleeping:"sleep", nap:"sleep", embedded:"firmware", firmware:"firmware", microcontroller:"firmware", chip:"firmware" };
+const words = t => String(t || "").toLowerCase().replace(/[^a-z0-9.' ]/g, " ").split(/\s+/).filter(w => w && !STOP.has(w)).map(w => SYN[w] || w.replace(/'s$/, ""));
+function overlap(a, b) {
+  const A = new Set(words(a)), B = new Set(words(b));
+  if (!A.size || !B.size) return 0;
+  let hit = 0; A.forEach(w => { if (B.has(w)) hit++; });
+  if (hit < 2 && Math.min(A.size, B.size) > 1) return 0;
+  return Math.round(100 * hit / Math.min(A.size, B.size));
+}
+function libCard(e, score, copyText) {
+  return `<div class="lcard">
+    ${e.art ? `<img src="${esc(e.art)}" alt="">` : ""}
+    <div class="t">${esc(e.title)}</div>
+    ${score ? `<div class="match">${score}% overlap</div>` : ""}
+    <span class="pill s-${esc(e.reuse)}">${e.reuse === "open" ? "Open to remix" : "Reference only"}</span>
+    ${e.license ? `<div class="src">License ${esc(e.license)}</div>` : ""}
+    ${e.note ? `<div class="src">${esc(e.note)}</div>` : ""}
+    <div class="src">${esc(e.source)}</div>
+    <div class="src">${esc(e.link)}</div>
+    ${e.reuse === "open" ? `<button class="remix" data-t="${esc(copyText || ("Remix " + e.title))}">Copy remix request</button>` : ""}
+  </div>`;
+}
+function wireRemix(root) {
+  root.querySelectorAll(".remix").forEach(b => b.onclick = () => {
+    try { navigator.clipboard.writeText(b.dataset.t); b.textContent = "Copied, paste it in chat"; } catch (e) { b.textContent = b.dataset.t; }
+  });
+}
+function renderLibrary() {
+  const q = document.getElementById("q").value.trim();
+  const f = document.getElementById("filters");
+  f.innerHTML = [["all","All"],["open","Open to remix"],["reference","Reference only"]].map(([k, l]) =>
+    `<button class="fbtn ${libFilter === k ? "on" : ""}" data-k="${k}">${l} (${k === "all" ? LIB.length : LIB.filter(e => e.reuse === k).length})</button>`).join("");
+  f.querySelectorAll(".fbtn").forEach(b => b.onclick = () => { libFilter = b.dataset.k; renderLibrary(); });
+  let list = LIB.filter(e => libFilter === "all" || e.reuse === libFilter).map(e => ({ e, s: q ? overlap(q, e.text) : 0 }));
+  if (q) list = list.filter(x => x.s > 0).sort((a, b) => b.s - a.s);
+  const g = document.getElementById("libgrid");
+  g.innerHTML = list.map(x => libCard(x.e, x.s)).join("") || `<div class="idea">No overlap found.</div>`;
+  wireRemix(g);
+}
+document.getElementById("q").addEventListener("input", renderLibrary);
+function overlapsFor(s) {
+  return LIB.map(e => ({ e, s: overlap(s.idea + " " + s.name, e.text) })).filter(x => x.s >= 34).sort((a, b) => b.s - a.s).slice(0, 8);
 }
 
-fetch("shirts.json", { cache:"no-store" }).then(r => r.json()).then(list => {
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const s = SHIRTS.find(x => x.id === h);
+  const lib = h === "library";
+  document.getElementById("home").style.display = (!s && !lib) ? "" : "none";
+  document.getElementById("detail").style.display = s ? "block" : "none";
+  document.getElementById("library").style.display = lib ? "" : "none";
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", lib ? t.dataset.v === "library" : t.dataset.v === ""));
+  if (s) renderDetail(s); else if (lib) renderLibrary(); else renderHome();
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => { location.hash = t.dataset.v; });
+
+Promise.all([
+  fetch("shirts.json", { cache:"no-store" }).then(r => r.json()),
+  fetch("library.json", { cache:"no-store" }).then(r => r.json()).catch(() => [])
+]).then(([list, lib]) => {
   SHIRTS = list.slice().sort((a, b) => String(b.added).localeCompare(String(a.added)));
+  LIB = lib;
   window.onhashchange = route; route();
 });
 </script>
