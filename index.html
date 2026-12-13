@@ -121,6 +121,7 @@ function renderHome() {
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
       ${s.files ? `<span class="pill s-design">Design files $1</span>` : ""}
+      ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
   grid.querySelectorAll(".card").forEach(el => el.onclick = () => { location.hash = el.dataset.id; });
@@ -139,10 +140,12 @@ async function renderDetail(s) {
       <div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>
     </div>` : ""}
     <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>
+    ${s.folder && s.stage !== "idea" ? `<section class="panel" id="screen">Checking screen print</section>` : ""}
     ${s.files ? `<section class="panel" id="digital">Loading design files</section>` : ""}
     <section class="panel overlap"><h3>Already out there</h3>${(() => { const o = overlapsFor(s); return o.length ? `<div class="lib">${o.map(x => libCard(x.e, x.s, "Remix " + x.e.title + " into " + s.name)).join("")}</div>` : `<div class="idea">No overlap found in the library.</div>`; })()}</section>`;
   wireRemix(d);
   if (s.files) loadDigital(s);
+  if (s.folder && s.stage !== "idea") loadScreen(s);
   if (!hasArt(s)) return;
   const box = document.getElementById("colors");
   Object.entries(COLORS).forEach(([name, hex]) => {
@@ -217,11 +220,26 @@ function overlapsFor(s) {
   return LIB.map(e => ({ e, s: overlap(s.idea + " " + s.name, e.text) })).filter(x => x.s >= 34).sort((a, b) => b.s - a.s).slice(0, 8);
 }
 
+async function loadScreen(s) {
+  const el = document.getElementById("screen");
+  try {
+    const P = await (await fetch(`${s.folder}/screenprint.json`, { cache:"no-store" })).json();
+    const sides = Object.entries(P.sides || {}).map(([k, v]) =>
+      `<span class="chip">${esc(k)}: ${v.ink_count} ink, thinnest line ${v.thinnest_line_in} in</span>`).join("");
+    el.innerHTML = `<span class="pill ${P.screen_print_friendly ? "s-design" : "s-idea"}">${P.screen_print_friendly ? "Screen print friendly" : "Needs work for screen print"}</span>
+      <h3 style="margin-top:8px">Screen printing</h3>
+      <div class="desc">${esc(P.summary)}</div>
+      <div class="row">Ink colors<br>${(P.ink_colors || []).map(c => `<span class="chip"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:${esc(c)};vertical-align:-1px;margin-right:6px"></span>${esc(c)}</span>`).join("")}</div>
+      <div class="row">Screens<br>${sides}</div>
+      <div class="row files">Screen print vectors<br>${["front","back"].filter(k => P.sides && P.sides[k]).map(k =>
+        ["eps","pdf","svg"].map(x => `<a href="${s.folder}/${k}-screenprint.${x}">${k}.${x}</a>`).join("")).join("")}</div>`;
+  } catch (e) { el.textContent = "Screen print check not run yet."; }
+}
 async function loadDigital(s) {
   const el = document.getElementById("digital");
   try {
     const D = await (await fetch(`${s.folder}/digital.json`, { cache:"no-store" })).json();
-    el.innerHTML = `<span class="pill s-${D.buy_url ? "live" : "draft"}">${D.buy_url ? "On sale" : "Draft, not published"}</span>
+    el.innerHTML = `<span class="pill s-${D.buy_url ? "live" : "draft"}">${D.buy_url ? "On sale" : "Draft for " + esc(D.store || "itch.io") + ", not published"}</span>
       <h3 style="margin-top:8px">${esc(D.product)}</h3>
       <div class="price">$${Number(D.price.amount).toFixed(2)}</div>
       <div class="desc">${esc(D.description)}</div>

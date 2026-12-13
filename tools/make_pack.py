@@ -13,7 +13,7 @@ from reportlab.lib.utils import simpleSplit
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def guide_pdf(name, listing, sides):
+def guide_pdf(name, listing, sides, sp=None):
     buf = io.BytesIO()
     c = canvas.Canvas(buf, pagesize=letter)
     w, h = letter
@@ -41,6 +41,15 @@ def guide_pdf(name, listing, sides):
          " and the back file at " + p.get("back", {}).get("placement", "back upper center") + ".")
     line("The ink color is " + p.get("ink", "dark") + ". It is made for light shirt colors such as white, ash, sport grey, light blue and natural.")
     line("For screen printing, give the printer the SVG or PDF files. The art is one color.")
+    if sp:
+        y -= 8
+        line("Screen printing", 13, 20, True)
+        line(("Screen print friendly. " if sp.get("screen_print_friendly") else "Not screen print ready yet. ") +
+             f"Ink colors: {', '.join(sp.get('ink_colors', []))}. Screens needed: " +
+             ", ".join(f"{k} {v}" for k, v in sp.get("screens_needed", {}).items()) + ".")
+        line("The screen-print folder has vector files where every line is outlined into a solid shape and all shapes are merged into one path per ink color. No gradients, no halftones, no transparency. Give the EPS, PDF or SVG to the printer.")
+        for k, v in sp.get("sides", {}).items():
+            line(f"{k}: print area {v['print_size_in'][0]} by {v['print_size_in'][1]} in, thinnest line {v['thinnest_line_in']} in.")
     y -= 8
     line("Use", 13, 20, True)
     line("You may print this design on shirts for yourself, for gifts, and for your own small runs. Reselling or sharing the design files themselves is not allowed.")
@@ -61,7 +70,13 @@ def main(folder):
             z.write(os.path.join(src, s + ".png"), base + s + ".png")
             z.write(os.path.join(src, s + ".svg"), base + s + ".svg")
             z.writestr(base + s + ".pdf", cairosvg.svg2pdf(url=os.path.join(src, s + ".svg")))
-        z.writestr(base + "print-guide.pdf", guide_pdf(name, listing, sides))
+            for ext in ("svg", "pdf", "eps"):
+                f = os.path.join(src, f"{s}-screenprint.{ext}")
+                if os.path.exists(f):
+                    z.write(f, base + "screen-print/" + f"{s}-screenprint.{ext}")
+        spf = os.path.join(src, "screenprint.json")
+        sp = json.load(open(spf)) if os.path.exists(spf) else None
+        z.writestr(base + "print-guide.pdf", guide_pdf(name, listing, sides, sp))
     print(out, os.path.getsize(out))
 
 
