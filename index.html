@@ -120,6 +120,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
+      ${s.files ? `<span class="pill s-design">Design files $1</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
   grid.querySelectorAll(".card").forEach(el => el.onclick = () => { location.hash = el.dataset.id; });
@@ -138,8 +139,10 @@ async function renderDetail(s) {
       <div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>
     </div>` : ""}
     <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>
+    ${s.files ? `<section class="panel" id="digital">Loading design files</section>` : ""}
     <section class="panel overlap"><h3>Already out there</h3>${(() => { const o = overlapsFor(s); return o.length ? `<div class="lib">${o.map(x => libCard(x.e, x.s, "Remix " + x.e.title + " into " + s.name)).join("")}</div>` : `<div class="idea">No overlap found in the library.</div>`; })()}</section>`;
   wireRemix(d);
+  if (s.files) loadDigital(s);
   if (!hasArt(s)) return;
   const box = document.getElementById("colors");
   Object.entries(COLORS).forEach(([name, hex]) => {
@@ -214,6 +217,18 @@ function overlapsFor(s) {
   return LIB.map(e => ({ e, s: overlap(s.idea + " " + s.name, e.text) })).filter(x => x.s >= 34).sort((a, b) => b.s - a.s).slice(0, 8);
 }
 
+async function loadDigital(s) {
+  const el = document.getElementById("digital");
+  try {
+    const D = await (await fetch(`${s.folder}/digital.json`, { cache:"no-store" })).json();
+    el.innerHTML = `<span class="pill s-${D.buy_url ? "live" : "draft"}">${D.buy_url ? "On sale" : "Draft, not published"}</span>
+      <h3 style="margin-top:8px">${esc(D.product)}</h3>
+      <div class="price">$${Number(D.price.amount).toFixed(2)}</div>
+      <div class="desc">${esc(D.description)}</div>
+      <div class="row">What they get<br>${D.includes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+      <div class="row">${D.buy_url ? `<a class="remix" style="display:inline-block;text-decoration:none" href="${esc(D.buy_url)}">Buy the files for $${Number(D.price.amount).toFixed(2)}</a>` : "Store link not added yet."}</div>`;
+  } catch (e) { el.textContent = "Design file listing not found."; }
+}
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const s = SHIRTS.find(x => x.id === h);
