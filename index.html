@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shirts</title>
+<style>
+  :root { --ink:#1d2733; --muted:#5b6673; --line:#e3e7ec; --bg:#f7f8fa; --card:#ffffff; --accent:#2f6fdf; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Segoe UI", Inter, Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 20px 8px; max-width:1100px; margin:0 auto; }
+  header h1 { margin:0; font-size:22px; }
+  header p { margin:4px 0 0; color:var(--muted); font-size:14px; }
+  main { max-width:1100px; margin:0 auto; padding:12px 20px 40px; }
+  .mockups { display:flex; flex-wrap:wrap; gap:16px; }
+  .side { flex:1 1 300px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; text-align:center; }
+  .side h2 { margin:0 0 10px; font-size:14px; font-weight:600; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; }
+  .shirt { position:relative; width:100%; max-width:420px; margin:0 auto; aspect-ratio:400/440; }
+  .shirt svg { position:absolute; inset:0; width:100%; height:100%; }
+  .shirt img { position:absolute; left:30%; width:40%; top:19%; }
+  .shirt .body { transition:fill .2s; }
+  .controls { margin:16px 0; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .swatch { width:34px; height:34px; border-radius:50%; border:2px solid var(--line); cursor:pointer; }
+  .swatch.on { border-color:var(--accent); box-shadow:0 0 0 2px #fff inset; }
+  .listing { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:16px; }
+  .listing h3 { margin:0 0 6px; font-size:18px; line-height:1.35; }
+  .price { font-size:20px; font-weight:700; margin:6px 0 12px; }
+  .desc { white-space:pre-wrap; line-height:1.5; font-size:15px; }
+  .row { margin-top:14px; font-size:14px; color:var(--muted); }
+  .chip { display:inline-block; background:#eef2f7; color:var(--ink); border-radius:999px; padding:4px 10px; margin:3px 4px 3px 0; font-size:13px; }
+  .files a { color:var(--accent); margin-right:12px; }
+  .draft { display:inline-block; font-size:12px; background:#fff4d6; color:#7a5a00; border-radius:6px; padding:2px 8px; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Embedded Developer</h1>
+  <p>Front and back print preview with the Etsy listing draft</p>
+</header>
+<main>
+  <div class="controls" id="colors"></div>
+  <div class="mockups">
+    <div class="side"><h2>Front</h2><div class="shirt" data-side="front"></div></div>
+    <div class="side"><h2>Back</h2><div class="shirt" data-side="back"></div></div>
+  </div>
+  <section class="listing" id="listing"><span class="draft">Draft, not published</span></section>
+</main>
+<script>
+const COLORS = { "White":"#ffffff", "Ash":"#e9e8e3", "Sport Grey":"#c9cacc", "Light Blue":"#c7dcef", "Natural":"#efe6d2" };
+const FRONT_NECK = "M150 22 Q200 70 250 22";
+const BACK_NECK = "M150 22 Q200 38 250 22";
+function shirtSVG(side) {
+  const neck = side === "front" ? FRONT_NECK : BACK_NECK;
+  return `<svg viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg">
+    <path class="body" fill="#ffffff" stroke="#c3cad3" stroke-width="2" stroke-linejoin="round"
+      d="M150 22 Q200 ${side === "front" ? 70 : 38} 250 22 L330 48 Q370 80 396 132 L344 160 L322 142 L322 428 Q200 436 78 428 L78 142 L56 160 L4 132 Q30 80 70 48 Z"/>
+    <path d="${neck}" fill="none" stroke="#c3cad3" stroke-width="5" stroke-linecap="round"/>
+  </svg><img src="embedded-developer/${side}.png" alt="${side} print">`;
+}
+document.querySelectorAll(".shirt").forEach(el => el.innerHTML = shirtSVG(el.dataset.side));
+function setColor(name) {
+  document.querySelectorAll(".shirt .body").forEach(p => p.setAttribute("fill", COLORS[name]));
+  document.querySelectorAll(".swatch").forEach(s => s.classList.toggle("on", s.dataset.name === name));
+}
+const box = document.getElementById("colors");
+Object.entries(COLORS).forEach(([name, hex]) => {
+  const b = document.createElement("button");
+  b.className = "swatch"; b.title = name; b.dataset.name = name; b.style.background = hex;
+  b.onclick = () => setColor(name);
+  box.appendChild(b);
+});
+setColor("White");
+fetch("embedded-developer/listing.json").then(r => r.json()).then(d => {
+  const el = document.getElementById("listing");
+  const esc = s => String(s).replace(/[&<>]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;" }[c]));
+  el.innerHTML += `
+    <h3>${esc(d.title)}</h3>
+    <div class="price">$${d.price.amount.toFixed(2)}</div>
+    <div class="desc">${esc(d.description)}</div>
+    <div class="row">Tags<br>${d.tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+    <div class="row">Colors<br>${d.variations.colors.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+    <div class="row">Sizes<br>${d.variations.sizes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+    <div class="row files">Print files<br>
+      <a href="${d.print.front.png}">front.png</a><a href="${d.print.front.svg}">front.svg</a>
+      <a href="${d.print.back.png}">back.png</a><a href="${d.print.back.svg}">back.svg</a>
+      <a href="embedded-developer/listing.json">listing.json</a></div>`;
+});
+</script>
+</body>
+</html>
