@@ -37,17 +37,17 @@ def guide_pdf(name, listing, sides, sp=None):
     y -= 8
     line("How to use it", 13, 20, True)
     p = listing.get("print", {})
-    line("Upload the PNG files to your print shop. Place the front file at " + p.get("front", {}).get("placement", "front center chest") +
-         " and the back file at " + p.get("back", {}).get("placement", "back upper center") + ".")
-    line("The ink color is " + p.get("ink", "dark") + ". It is made for light shirt colors such as white, ash, sport grey, light blue and natural.")
-    line("For screen printing, give the printer the SVG or PDF files. The art is one color.")
+    spots = [f"the {sd} file at " + p.get(sd, {}).get("placement", "front center chest" if sd == "front" else "back upper center") for sd in sides]
+    line("Upload the PNG file" + ("s" if len(sides) > 1 else "") + " to your print shop. Place " + " and ".join(spots) + ".")
+    inks = sp.get("ink_colors", []) if sp else [p.get("ink", "dark")]
+    line(("The ink colors are " if len(inks) > 1 else "The ink color is ") + ", ".join(inks) + ". It is made for light shirt colors such as white, ash, sport grey, light blue and natural.")
     if sp:
         y -= 8
         line("Screen printing", 13, 20, True)
         line(("Screen print friendly. " if sp.get("screen_print_friendly") else "Not screen print ready yet. ") +
              f"Ink colors: {', '.join(sp.get('ink_colors', []))}. Screens needed: " +
              ", ".join(f"{k} {v}" for k, v in sp.get("screens_needed", {}).items()) + ".")
-        line("The screen-print folder has vector files where every line is outlined into a solid shape and all shapes are merged into one path per ink color. No gradients, no halftones, no transparency. Give the EPS, PDF or SVG to the printer.")
+        line("The screen-print folder has vector files where every line is outlined into a solid shape and all shapes are merged into one path per ink color, with overlapping inks knocked out so each screen prints only where its color shows. No gradients, no halftones, no transparency. Give the EPS, PDF or SVG to the printer.")
         for k, v in sp.get("sides", {}).items():
             line(f"{k}: print area {v['print_size_in'][0]} by {v['print_size_in'][1]} in, thinnest line {v['thinnest_line_in']} in.")
     y -= 8

@@ -8,5 +8,15 @@
     "folder": "embedded-developer",
     "files": true,
     "screenprint": true
+  },
+  {
+    "id": "ketchup-on-ketchup",
+    "name": "I Put Ketchup On My Ketchup",
+    "stage": "draft",
+    "added": "2026-12-13",
+    "idea": "I put ketchup on my ketchup. One ketchup bottle squeezing onto another.",
+    "folder": "ketchup-on-ketchup",
+    "files": true,
+    "screenprint": true
   }
 ]

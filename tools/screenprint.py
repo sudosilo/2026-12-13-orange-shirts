@@ -6,6 +6,7 @@ Usage: python3 tools/screenprint.py embedded-developer
 For each side SVG it checks ink colors, gradients, transparency, embedded images,
 live text and thinnest line, then writes a screen print ready vector:
 every stroke outlined to a filled shape and all shapes merged into one path per ink color.
+Overlapping inks are knocked out in paint order so each separation prints only where it shows.
 Outputs <side>-screenprint.svg, .pdf, .eps and screenprint.json in the shirt folder.
 """
 import json, os, re, sys
@@ -84,7 +85,14 @@ def process(src_svg, out_base):
         issues.append("uses transparency")
     doc = se.SVG.parse(src_svg)
     w, h = float(doc.width), float(doc.height)
-    inks, thinnest = {}, None
+    acc, thinnest = {}, None
+
+    def lay(color, shape):
+        """Paint order knockout: a new shape clears every other ink under it."""
+        for c in list(acc):
+            if c != color:
+                acc[c] = skia.Op(acc[c], shape, skia.PathOp.kDifference_PathOp) or skia.Path()
+        acc[color] = skia.Op(acc.get(color, skia.Path()), shape, skia.PathOp.kUnion_PathOp) or skia.Path()
     for el in doc.elements():
         if not isinstance(el, se.Shape):
             continue
@@ -93,7 +101,8 @@ def process(src_svg, out_base):
             continue
         sp = to_skia(path)
         if el.fill is not None and el.fill.value is not None and el.fill.alpha > 0:
-            inks.setdefault(el.fill.hex[:7], []).append(sp)
+            sp.setFillType(skia.PathFillType.kEvenOdd if el.values.get("fill-rule") == "evenodd" else skia.PathFillType.kWinding)
+            lay(el.fill.hex[:7], sp)
         if el.stroke is not None and el.stroke.value is not None and el.stroke.alpha > 0 and el.stroke_width:
             sw = float(el.implicit_stroke_width)
             thinnest = sw if thinnest is None else min(thinnest, sw)
@@ -102,8 +111,8 @@ def process(src_svg, out_base):
             paint.setStrokeJoin(JOINS.get(el.values.get("stroke-linejoin", "miter"), skia.Paint.kMiter_Join))
             filled = skia.Path()
             paint.getFillPath(sp, filled)
-            inks.setdefault(el.stroke.hex[:7], []).append(filled)
-    merged = {c: union(ps) for c, ps in inks.items()}
+            lay(el.stroke.hex[:7], filled)
+    merged = acc
     rule = lambda p: "evenodd" if p.getFillType() in (skia.PathFillType.kEvenOdd, skia.PathFillType.kInverseEvenOdd) else "nonzero"
     body = "".join(f'<path d="{svg_d(p)}" fill="{c}" fill-rule="{rule(p)}"/>' for c, p in merged.items())
     out_svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:g}" height="{h:g}" viewBox="0 0 {w:g} {h:g}">'
@@ -136,7 +145,8 @@ def main(folder):
     result["ink_colors"] = inks
     result["screens_needed"] = {k: v["ink_count"] for k, v in result["sides"].items()}
     result["summary"] = ("Screen print friendly. " if not all_issues else "Needs work for screen print. ") + \
-        f"{len(inks)} ink color{'s' if len(inks) != 1 else ''}, strokes outlined, shapes merged, no gradients or halftones." \
+        f"{len(inks)} ink color{'s' if len(inks) != 1 else ''}, strokes outlined, shapes merged" + \
+        (", overlapping inks knocked out" if len(inks) > 1 else "") + ", no gradients or halftones." \
         if not all_issues else "; ".join(all_issues)
     json.dump(result, open(os.path.join(src, "screenprint.json"), "w"), indent=2)
     print(json.dumps(result, indent=2))
