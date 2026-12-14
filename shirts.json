@@ -17,6 +17,7 @@
     "idea": "I put ketchup on my ketchup. One ketchup bottle squeezing onto another.",
     "folder": "ketchup-on-ketchup",
     "files": true,
-    "screenprint": true
+    "screenprint": true,
+    "back": false
   }
 ]

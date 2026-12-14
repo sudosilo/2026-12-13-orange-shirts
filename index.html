@@ -138,7 +138,7 @@ async function renderDetail(s) {
     ${hasArt(s) ? `<div class="controls" id="colors"></div>
     <div class="mockups">
       <div class="side"><h2>Front</h2><div class="shirt">${shirtSVG("front", `${s.folder}/front.png`, COLORS[color])}</div></div>
-      <div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>
+      ${s.back === false ? "" : `<div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>`}
     </div>` : ""}
     <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>
     ${s.folder && s.stage !== "idea" ? `<section class="panel" id="screen">Checking screen print</section>` : ""}
