@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Urban Camel. A camel dressed hip: beanie, round shades, plaid flannel, sneakers. Front only, three inks."""
+"""Urban Camelflage. A camel dressed hip: beanie, round shades, plaid flannel, sneakers. Front only, three inks."""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 import cairosvg
@@ -127,7 +127,7 @@ def build():
 
     # type
     size = 560
-    a, b = "URBAN ", "CAMEL"
+    a, b = "URBAN ", "CAMELFLAGE"
     wa, wb = tp.width(a, size, "Inter-Black", -0.02), tp.width(b, size, "Inter-Black", -0.02)
     if wa + wb > 4000:
         size *= 4000 / (wa + wb)
@@ -137,7 +137,7 @@ def build():
     parts.append(f'<path d="{tp.path(b, size, sx + wa, base, "Inter-Black", "start", -0.02)}" fill="{RED}"/>')
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
-           f'<title>Urban Camel, front</title><g transform="translate(-250 0)">' + "\n".join(parts[:-2]) + "</g>"
+           f'<title>Urban Camelflage, front</title><g transform="translate(-250 0)">' + "\n".join(parts[:-2]) + "</g>"
            + "\n".join(parts[-2:]) + "</svg>")
     open(os.path.join(OUT, "front.svg"), "w").write(svg)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=os.path.join(OUT, "front.png"), output_width=W, output_height=H, dpi=300)
