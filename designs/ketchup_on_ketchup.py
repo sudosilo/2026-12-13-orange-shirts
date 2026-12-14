@@ -52,37 +52,48 @@ def place(tipx, tipy, angle=0, scale=1.0, label=True):
     return f'<g transform="translate({tipx} {tipy}) rotate({angle}) scale({scale})">{bottle(label)}</g>'
 
 
+def squiggle(x0, x1, y, amp, waves, phase=0.0, n=120):
+    """Smooth sine squiggle as cubic path data (Catmull-Rom through samples)."""
+    import math
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        x = x0 + (x1 - x0) * t
+        yy = y + amp * math.sin(phase + t * waves * 2 * math.pi) * (0.85 + 0.15 * math.sin(t * 7.3))
+        pts.append((x, yy))
+    d = f"M{pts[0][0]:.1f} {pts[0][1]:.1f}"
+    for i in range(len(pts) - 1):
+        p0 = pts[max(i - 1, 0)]; p1 = pts[i]; p2 = pts[i + 1]; p3 = pts[min(i + 2, len(pts) - 1)]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        d += f" C{c1[0]:.1f} {c1[1]:.1f} {c2[0]:.1f} {c2[1]:.1f} {p2[0]:.1f} {p2[1]:.1f}"
+    return d, pts[-1]
+
+
+def ketchup_line(d, width=200):
+    return (f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="{width + LINE * 2}" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="{d}" fill="none" stroke="{RED}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
 def build():
     os.makedirs(OUT, exist_ok=True)
     parts = []
     parts.append(f'<path d="{tp.path("I PUT KETCHUP", 430, W / 2, 720, "Inter-Black", tracking=-0.01)}" fill="{INK}"/>')
-    # lower bottle standing, tip at (lx, ly)
-    lbase = 4230
-    lx, ly = 1830, lbase - BLEN
-    parts.append(place(lx, ly))
-    # upper bottle lying almost flat, nozzle aimed down and left at the lower tip
-    ux, uy, ua, us = lx + 300, ly - 330, 250, 0.82
-    parts.append(place(ux, uy, ua, us))
-    # stream from upper nozzle down onto the lower nozzle
-    stream = f"M{ux - 30} {uy + 20} C{ux - 90} {uy + 90} {lx + 90} {ly - 160} {lx + 10} {ly - 40}"
-    parts.append(f'<path d="{stream}" fill="none" stroke="{INK}" stroke-width="{120 + LINE * 2}" stroke-linecap="round"/>')
-    parts.append(f'<path d="{stream}" fill="none" stroke="{RED}" stroke-width="120" stroke-linecap="round"/>')
-    # ketchup piled on the lower nozzle, dripping onto the cap
-    t = ly - 70
-    blob = (f"M{lx - 230} {t + 230} C{lx - 260} {t + 90} {lx - 130} {t - 30} {lx} {t - 30} "
-            f"C{lx + 140} {t - 30} {lx + 250} {t + 80} {lx + 235} {t + 220} "
-            f"C{lx + 228} {t + 290} {lx + 205} {t + 320} {lx + 200} {t + 400} "
-            f"C{lx + 196} {t + 470} {lx + 120} {t + 470} {lx + 120} {t + 400} "
-            f"C{lx + 120} {t + 330} {lx + 60} {t + 300} {lx - 10} {t + 300} "
-            f"C{lx - 80} {t + 300} {lx - 110} {t + 360} {lx - 140} {t + 450} "
-            f"C{lx - 170} {t + 530} {lx - 250} {t + 500} {lx - 240} {t + 420} "
-            f"C{lx - 235} {t + 350} {lx - 222} {t + 300} {lx - 230} {t + 230} Z")
-    parts.append(f'<path d="{blob}" fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    # squeeze marks around the upper bottle
-    for x, y, l in ((3820, 1540, 170), (3870, 1740, 140)):
-        parts.append(f'<path d="M{x} {y} l{l} 0" fill="none" stroke="{INK}" stroke-width="46" stroke-linecap="round"/>')
+    # first squiggle, already down
+    d1, _ = squiggle(520, 3980, 3330, 300, 3.0, phase=0.4)
+    parts.append(ketchup_line(d1))
+    # second squiggle going on top of it, still coming out of the bottle
+    d2, end = squiggle(700, 3380, 2950, 330, 2.5, phase=2.6)
+    parts.append(ketchup_line(d2))
+    # bottle squeezing, nozzle tip just past the end of the second squiggle
+    tipx, tipy = end[0] + 120, end[1] - 230
+    parts.append(f'<path d="M{end[0]:.0f} {end[1]:.0f} Q{end[0] + 70:.0f} {end[1] - 90:.0f} {tipx - 10:.0f} {tipy + 40:.0f}" fill="none" '
+                 f'stroke="{INK}" stroke-width="{130 + LINE * 2}" stroke-linecap="round"/>')
+    parts.append(f'<path d="M{end[0]:.0f} {end[1]:.0f} Q{end[0] + 70:.0f} {end[1] - 90:.0f} {tipx - 10:.0f} {tipy + 40:.0f}" fill="none" '
+                 f'stroke="{RED}" stroke-width="130" stroke-linecap="round"/>')
+    parts.append(place(tipx, tipy, 200, 0.78))
     a, b = "ON MY ", "KETCHUP."
-    size, base = 430, 4880
+    size, base = 430, 4560
     wa, wb = tp.width(a, size, "Inter-Black", -0.01), tp.width(b, size, "Inter-Black", -0.01)
     sx = W / 2 - (wa + wb) / 2
     parts.append(f'<path d="{tp.path(a, size, sx, base, "Inter-Black", "start", -0.01)}" fill="{INK}"/>')
