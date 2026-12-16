@@ -41,5 +41,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "tsa-not-gay",
+    "name": "It's Not Gay If It's TSA",
+    "stage": "draft",
+    "added": "2026-12-16",
+    "idea": "It's not gay if it's TSA. A pixel art blue glove with a navy cuff.",
+    "folder": "tsa-not-gay",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

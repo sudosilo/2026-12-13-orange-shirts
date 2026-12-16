@@ -1,3 +1,5 @@
+2026-12-16, v2026.12.16b. Added the It's Not Gay If It's TSA shirt, a pixel art blue glove, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-16, v2026.12.16. Added the If You Die In Canada shirt, a pixel maple leaf over a video game health bar with the last heart empty, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-14, v2026.12.14b. Urban Camel shirt now reads URBAN CAMELFLAGE, with the listing and design pack updated to match.
