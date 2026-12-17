@@ -1,3 +1,5 @@
+2026-12-16, v2026.12.16d. Added the Freak In The Weights shirt, an AI escalation of freak in the sheets ending in a temperature slider blown past max, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-16, v2026.12.16c. Added the Murphy's Slaw shirt, a tipped paper cup of coleslaw spilling slaw and dressing, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-16, v2026.12.16b. Added the It's Not Gay If It's TSA shirt, a pixel art blue glove, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
