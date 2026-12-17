@@ -52,5 +52,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "murphys-slaw",
+    "name": "Murphy's Slaw",
+    "stage": "draft",
+    "added": "2026-12-16",
+    "idea": "Murphy's Slaw, a Murphy's Law pun. A tipped paper cup of coleslaw spilling slaw and dressing. Anything that can go soggy will go soggy.",
+    "folder": "murphys-slaw",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
