@@ -7,6 +7,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
 Latest change
-2026-12-19, v2026.12.19d. Redesigned the shirt formerly called The T-Shirt Is Available On My Website as That's A Good Joke, type only: THAT'S A GOOD JOKE, IT'S ALSO AVAILABLE ON MY WEBSITE AS A T-SHIRT, and a web address, with the listing and design pack updated to match.
+2026-12-19, v2026.12.19f. Added What Do You Think Of That, type only: WHAT DO YOU THINK OF THAT? in big bold letters with OF THAT? in orange, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 See CHANGELOG.md for the full history.

@@ -239,5 +239,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "what-do-you-think",
+    "name": "What Do You Think Of That",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Type only. WHAT DO YOU THINK OF THAT? in big bold letters, the last line OF THAT? in orange.",
+    "folder": "what-do-you-think",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

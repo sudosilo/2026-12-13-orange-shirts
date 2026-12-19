@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "physical",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": false,
+  "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
+  "title": "What Do You Think Of That T-Shirt, Funny Question Shirt, Conversation Starter Tee, Bold Type Quote Shirt, Gift For Him Or Her",
+  "description": "Front: WHAT DO YOU THINK OF THAT? in big bold letters, the last line in orange.\n\nThe question for after you say something wild and wait.\n\nDetails\nUnisex classic fit tee, printed to order.\nTwo ink colors, dark navy and orange, made for light shirt colors.\nScreen print friendly two color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "what do you think",
+    "funny question",
+    "conversation starter",
+    "bold type shirt",
+    "funny quote shirt",
+    "sarcastic tee",
+    "witty shirt",
+    "funny gift shirt",
+    "typography tee",
+    "statement shirt",
+    "gift for him",
+    "gift for her",
+    "minimalist shirt"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "price": {
+    "amount": 22.0,
+    "currency": "USD"
+  },
+  "quantity": 999,
+  "variations": {
+    "colors": [
+      "White",
+      "Ash",
+      "Sport Grey",
+      "Light Blue",
+      "Natural"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "upcharge": {
+      "2XL": 2.0,
+      "3XL": 3.0
+    }
+  },
+  "print": {
+    "ink": "#1d2733 and #e8772e",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "what-do-you-think/front.png",
+      "svg": "what-do-you-think/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "images": {
+    "preview_page": "index.html",
+    "note": "Mockup photos for the Etsy listing come from the print provider's mockup generator using the PNG file above."
+  },
+  "publish": "Do not publish without the owner's yes. Create as an Etsy draft listing only.",
+  "screen_print_friendly": true
+}
