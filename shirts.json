@@ -250,5 +250,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "no-rocket-launchers",
+    "name": "No Rocket Launchers",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "A red prohibition sign over something you would never expect a sign for, a rocket launcher. Under it NO ROCKET LAUNCHERS, then WE HAD TO MAKE A SIGN in red.",
+    "folder": "no-rocket-launchers",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

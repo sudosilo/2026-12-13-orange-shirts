@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19g. Added No Rocket Launchers, a red prohibition sign over a rocket launcher with NO ROCKET LAUNCHERS and WE HAD TO MAKE A SIGN, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-19, v2026.12.19f. Added What Do You Think Of That, type only: WHAT DO YOU THINK OF THAT? in big bold letters with OF THAT? in orange, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-19, v2026.12.19e. Added Forced Browsing, the first infosec series shirt: an address bar with the user number changed at the end, CHANGING THE END OF A URL IS CALLED FORCED BROWSING, then IS IT HACKING IF THE DOOR WAS ALREADY OPEN?, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
