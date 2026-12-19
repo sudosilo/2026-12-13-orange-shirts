@@ -74,5 +74,71 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "cracked-open",
+    "name": "Cracked Open",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. CRACKED OPEN. A clay pot split down the side with a green sprout pushing up through the crack. Below: SOMETHING GREW THROUGH.",
+    "folder": "cracked-open",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "bad-week-good-idea",
+    "name": "Bad Week Good Idea",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. BAD WEEK. A storm cloud throws a lightning bolt straight into a light bulb that lights up. Below: GOOD IDEA.",
+    "folder": "bad-week-good-idea",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "sweet-spot",
+    "name": "The Sweet Spot",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. THE SWEET SPOT. A chart with HARDSHIP along the bottom marked NONE, SOME and TOO MUCH, and DOING FINE up the side. The curve peaks at SOME with a dot labeled YOU ARE HERE.",
+    "folder": "sweet-spot",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "easy-forget",
+    "name": "If It Was Easy",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. IF IT WAS EASY. A barbell loaded with stacks of books for plates, with a few drops of sweat. Below: YOU'D FORGET IT.",
+    "folder": "easy-forget",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "inside-the-box",
+    "name": "Think Inside The Box",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. THINK INSIDE. A light bulb shining inside a square box, its rays hitting the walls. Below: THE BOX, and LIMITS MAKE IT BRIGHTER.",
+    "folder": "inside-the-box",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "max-hp",
+    "name": "Take Damage Gain Max HP",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Growth series. TAKE DAMAGE. A pixel health bar with two full hearts and one lost heart, a pixel arrow down, then four full hearts and +1. Below: GAIN MAX HP.",
+    "folder": "max-hp",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

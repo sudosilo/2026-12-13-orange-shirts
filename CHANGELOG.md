@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19. Added the growth series, six shirts about hardship and growth: Cracked Open, Bad Week Good Idea, The Sweet Spot, If It Was Easy, Think Inside The Box and Take Damage Gain Max HP, each with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-16, v2026.12.16d. Added the Freak In The Weights shirt, an AI escalation of freak in the sheets ending in a temperature slider blown past max, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-16, v2026.12.16c. Added the Murphy's Slaw shirt, a tipped paper cup of coleslaw spilling slaw and dressing, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
