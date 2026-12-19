@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19e. Added Forced Browsing, the first infosec series shirt: an address bar with the user number changed at the end, CHANGING THE END OF A URL IS CALLED FORCED BROWSING, then IS IT HACKING IF THE DOOR WAS ALREADY OPEN?, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-19, v2026.12.19d. Redesigned the shirt formerly called The T-Shirt Is Available On My Website as That's A Good Joke, type only: THAT'S A GOOD JOKE, IT'S ALSO AVAILABLE ON MY WEBSITE AS A T-SHIRT, and a web address, with the listing and design pack updated to match.
 
 2026-12-19, v2026.12.19c. Added the answer series, seven shirts that state a fact and then the question it leaves you with, pulled from past question chats: Didyouknowthatyoucouldjustnamethem Lake, Some High Schools Sell Beer, Galaxy Or Neighborhood, You Can Just Do That, Nobody Claimed Fourteen, Buffalo Buffalo and Are We There Yet, each with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.

@@ -228,5 +228,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "forced-browsing",
+    "name": "Forced Browsing",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Infosec series, showing people the obvious holes. An address bar reading example.com/user/ with 1041 struck out and 1042 in red. CHANGING THE END OF A URL IS CALLED FORCED BROWSING. Below in red: IS IT HACKING IF THE DOOR WAS ALREADY OPEN?",
+    "folder": "forced-browsing",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
