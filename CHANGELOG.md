@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19b. Added The T-Shirt Is Available On My Website shirt, a questions and answers chip over two chat bubbles where the answer is the retort, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-19, v2026.12.19. Added the growth series, six shirts about hardship and growth: Cracked Open, Bad Week Good Idea, The Sweet Spot, If It Was Easy, Think Inside The Box and Take Damage Gain Max HP, each with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-16, v2026.12.16d. Added the Freak In The Weights shirt, an AI escalation of freak in the sheets ending in a temperature slider blown past max, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
