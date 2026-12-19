@@ -7,6 +7,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
 Latest change
-2026-12-19, v2026.12.19b. Added The T-Shirt Is Available On My Website shirt, a questions and answers chip over two chat bubbles where the answer is the retort, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+2026-12-19, v2026.12.19c. Added the answer series, seven shirts that state a fact and then the question it leaves you with, pulled from past question chats: Didyouknowthatyoucouldjustnamethem Lake, Some High Schools Sell Beer, Galaxy Or Neighborhood, You Can Just Do That, Nobody Claimed Fourteen, Buffalo Buffalo and Are We There Yet, each with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 See CHANGELOG.md for the full history.

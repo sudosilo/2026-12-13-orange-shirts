@@ -151,5 +151,82 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "just-name-them",
+    "name": "Didyouknowthatyoucouldjustnamethem Lake",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. CANADA HAS MORE THAN 100,000 LAKES. WHAT ARE ALL THEIR NAMES? Below, a big blue lake labeled DIDYOUKNOWTHATYOUCOULDJUSTNAMETHEM LAKE.",
+    "folder": "just-name-them",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "high-school-beer",
+    "name": "Some High Schools Sell Beer",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. SOME HIGH SCHOOLS SELL BEER AT FOOTBALL GAMES. WHERE WAS THIS WHEN I WAS IN HIGH SCHOOL?",
+    "folder": "high-school-beer",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "tiny-galaxy",
+    "name": "Galaxy Or Neighborhood",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. ONE OF THE SMALLEST KNOWN GALAXIES HAS A FEW DOZEN STARS. A small cluster of stars. IS THAT A GALAXY OR A NEIGHBORHOOD?",
+    "folder": "tiny-galaxy",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "backyard-country",
+    "name": "You Can Just Do That",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. A GUY IN NEVADA STARTED A COUNTRY IN HIS BACKYARD. WAIT, YOU CAN JUST DO THAT?",
+    "folder": "backyard-country",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "nobody-claimed-fourteen",
+    "name": "Nobody Claimed Fourteen",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. THERE IS A FAMOUS BRAND NAMED FOR EVERY NUMBER FROM ONE TO THIRTEEN. NOBODY CLAIMED FOURTEEN?",
+    "folder": "nobody-claimed-fourteen",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "buffalo-buffalo",
+    "name": "Buffalo Buffalo",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. BUFFALO BUFFALO BUFFALO BUFFALO BUFFALO BUFFALO BUFFALO BUFFALO IS A REAL ENGLISH SENTENCE. WHAT DID THE BUFFALO DO?",
+    "folder": "buffalo-buffalo",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "are-we-there-yet",
+    "name": "Are We There Yet",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Answer series, a fact then the question it leaves you with. THE NEAREST STAR IS 4.24 LIGHT YEARS AWAY. A single star. ARE WE THERE YET?",
+    "folder": "are-we-there-yet",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
