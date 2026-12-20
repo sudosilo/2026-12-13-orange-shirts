@@ -272,5 +272,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "train",
+    "name": "Train",
+    "stage": "draft",
+    "added": "2026-12-19",
+    "idea": "Just a train. A steam locomotive on the rails, navy with red wheels, cowcatcher, roof and stack cap, smoke rings. No words.",
+    "folder": "train",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

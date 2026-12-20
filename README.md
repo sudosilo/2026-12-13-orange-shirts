@@ -7,6 +7,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
 Latest change
-2026-12-19, v2026.12.19i. Added No Platysquids, a red prohibition sign over a platypus with squid tentacles out the bottom of its torso, no words, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+2026-12-19, v2026.12.19j. Added Train, a two ink steam locomotive on the rails with red wheels and smoke rings, no words, with an Etsy draft listing, a one dollar design pack and screen print vectors.
 
 See CHANGELOG.md for the full history.
