@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19l. Forced Browsing now shows only the address bar and the CWE-425 definition, with the bottom line removed.
+
 2026-12-19, v2026.12.19k. Forced Browsing now carries the definition: forced browsing is reaching pages the site never links to, but never locked.
 
 2026-12-19, v2026.12.19j. Added Train, a two ink steam locomotive on the rails with red wheels and smoke rings, no words, with an Etsy draft listing, a one dollar design pack and screen print vectors.

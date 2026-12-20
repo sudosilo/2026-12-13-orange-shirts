@@ -234,7 +234,7 @@
     "name": "Forced Browsing",
     "stage": "draft",
     "added": "2026-12-19",
-    "idea": "Infosec series, showing people the obvious holes. An address bar reading example.com/user/ with 1041 struck out and 1042 in red. FORCED BROWSING: REACHING PAGES THE SITE NEVER LINKS TO, BUT NEVER LOCKED. Below in red: IS IT HACKING IF THE DOOR WAS ALREADY OPEN?",
+    "idea": "Infosec series, showing people the obvious holes. An address bar reading example.com/user/ with 1041 struck out and 1042 in red. FORCED BROWSING: THE WEB APPLICATION DOES NOT ADEQUATELY ENFORCE APPROPRIATE AUTHORIZATION ON ALL RESTRICTED URLS, SCRIPTS, OR FILES.",
     "folder": "forced-browsing",
     "files": true,
     "screenprint": true,

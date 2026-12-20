@@ -18,8 +18,8 @@ SHIRTS = {
     "forced-browsing": dict(
         title="Forced Browsing", accent="#c8323a",
         url=("example.com/user/", "1041", "1042"),
-        fact=["FORCED BROWSING:", "REACHING PAGES THE SITE", "NEVER LINKS TO,", "BUT NEVER LOCKED."],
-        ask=["IS IT HACKING", "IF THE DOOR WAS", "ALREADY OPEN?"]),
+        fact=["FORCED BROWSING:", "THE WEB APPLICATION DOES NOT", "ADEQUATELY ENFORCE APPROPRIATE", "AUTHORIZATION ON ALL RESTRICTED", "URLS, SCRIPTS, OR FILES."],
+        ask=None),
 }
 
 
@@ -66,12 +66,15 @@ def build(sid):
     parts, y = url_bar(500, *s["url"], s["accent"])
     y += 380
     fp, y, _ = block(s["fact"], y, MAXW, INK, 300)
-    y += 260
     parts += fp
-    parts.append(f'<rect x="{W / 2 - 300}" y="{y}" width="600" height="60" rx="30" fill="{s["accent"]}"/>')
-    y += 300
-    qp, y, _ = block(s["ask"], y, MAXW, s["accent"], 620, gap=1.12)
-    parts += qp
+    if s.get("ask"):
+        y += 260
+        parts.append(f'<rect x="{W / 2 - 300}" y="{y}" width="600" height="60" rx="30" fill="{s["accent"]}"/>')
+        y += 300
+        qp, y, _ = block(s["ask"], y, MAXW, s["accent"], 620, gap=1.12)
+        parts += qp
+    shift = (H - (y - 500)) / 2 - 500
+    parts = [f'<g transform="translate(0 {shift:.0f})">'] + parts + ["</g>"]
     out = os.path.join(ROOT, sid)
     os.makedirs(out, exist_ok=True)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
