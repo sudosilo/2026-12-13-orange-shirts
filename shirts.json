@@ -283,5 +283,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "bird-walk",
+    "name": "Bird Walk",
+    "stage": "draft",
+    "added": "2026-12-20",
+    "idea": "A boardwalk for birds. Wooden boardwalk seen from behind running left to right, ocean past the rail, a crowd of seagulls on the handrail and a few flying. BIRD WALK underneath.",
+    "folder": "bird-walk",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
