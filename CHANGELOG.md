@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19h. No Rocket Launchers is now the sign only, with the text removed from the design, listing and design pack.
+
 2026-12-19, v2026.12.19g. Added No Rocket Launchers, a red prohibition sign over a rocket launcher with NO ROCKET LAUNCHERS and WE HAD TO MAKE A SIGN, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 2026-12-19, v2026.12.19f. Added What Do You Think Of That, type only: WHAT DO YOU THINK OF THAT? in big bold letters with OF THAT? in orange, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
