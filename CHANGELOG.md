@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19n. Forced Browsing now has IDOR at the bottom with Insecure Direct Object Reference underneath.
+
 2026-12-19, v2026.12.19m. Forced Browsing heading now includes CWE-425.
 
 2026-12-19, v2026.12.19l. Forced Browsing now shows only the address bar and the CWE-425 definition, with the bottom line removed.

@@ -19,7 +19,7 @@ SHIRTS = {
         title="Forced Browsing", accent="#c8323a",
         url=("example.com/user/", "1041", "1042"),
         fact=["FORCED BROWSING (CWE-425):", "THE WEB APPLICATION DOES NOT", "ADEQUATELY ENFORCE APPROPRIATE", "AUTHORIZATION ON ALL RESTRICTED", "URLS, SCRIPTS, OR FILES."],
-        ask=None),
+        ask=None, acro="IDOR", acro_words="INSECURE DIRECT OBJECT REFERENCE"),
 }
 
 
@@ -73,6 +73,13 @@ def build(sid):
         y += 300
         qp, y, _ = block(s["ask"], y, MAXW, s["accent"], 620, gap=1.12)
         parts += qp
+    if s.get("acro"):
+        y += 420
+        ap, y, _ = block([s["acro"]], y, MAXW, s["accent"], 900)
+        parts += ap
+        y += 180
+        wp, y, _ = block([s["acro_words"]], y, MAXW, INK, 240)
+        parts += wp
     shift = (H - (y - 500)) / 2 - 500
     parts = [f'<g transform="translate(0 {shift:.0f})">'] + parts + ["</g>"]
     out = os.path.join(ROOT, sid)

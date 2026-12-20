@@ -234,7 +234,7 @@
     "name": "Forced Browsing",
     "stage": "draft",
     "added": "2026-12-19",
-    "idea": "Infosec series, showing people the obvious holes. An address bar reading example.com/user/ with 1041 struck out and 1042 in red. FORCED BROWSING (CWE-425): THE WEB APPLICATION DOES NOT ADEQUATELY ENFORCE APPROPRIATE AUTHORIZATION ON ALL RESTRICTED URLS, SCRIPTS, OR FILES.",
+    "idea": "Infosec series, showing people the obvious holes. An address bar reading example.com/user/ with 1041 struck out and 1042 in red. FORCED BROWSING (CWE-425): THE WEB APPLICATION DOES NOT ADEQUATELY ENFORCE APPROPRIATE AUTHORIZATION ON ALL RESTRICTED URLS, SCRIPTS, OR FILES. At the bottom, IDOR in red with INSECURE DIRECT OBJECT REFERENCE underneath.",
     "folder": "forced-browsing",
     "files": true,
     "screenprint": true,
