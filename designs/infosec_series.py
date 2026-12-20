@@ -18,7 +18,7 @@ SHIRTS = {
     "forced-browsing": dict(
         title="Forced Browsing", accent="#c8323a",
         url=("example.com/user/", "1041", "1042"),
-        fact=["FORCED BROWSING:", "THE WEB APPLICATION DOES NOT", "ADEQUATELY ENFORCE APPROPRIATE", "AUTHORIZATION ON ALL RESTRICTED", "URLS, SCRIPTS, OR FILES."],
+        fact=["FORCED BROWSING (CWE-425):", "THE WEB APPLICATION DOES NOT", "ADEQUATELY ENFORCE APPROPRIATE", "AUTHORIZATION ON ALL RESTRICTED", "URLS, SCRIPTS, OR FILES."],
         ask=None),
 }
 

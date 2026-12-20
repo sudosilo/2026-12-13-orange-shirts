@@ -1,3 +1,5 @@
+2026-12-19, v2026.12.19m. Forced Browsing heading now includes CWE-425.
+
 2026-12-19, v2026.12.19l. Forced Browsing now shows only the address bar and the CWE-425 definition, with the bottom line removed.
 
 2026-12-19, v2026.12.19k. Forced Browsing now carries the definition: forced browsing is reaching pages the site never links to, but never locked.
