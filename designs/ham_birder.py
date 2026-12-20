@@ -70,10 +70,10 @@ def build():
     parts.append(f'<path d="M3620 2140 L3800 2200 L3615 2250 Z" fill="{BUN}" stroke="{INK}" stroke-width="{LINE * 0.7:.0f}" stroke-linejoin="round"/>')
 
     # tomato slice and bottom bun
-    parts.append(f'<path d="M1000 2960 C1500 2920 3000 2920 3500 2960 C3560 2970 3560 3080 3500 3090 '
-                 f'C3000 3120 1500 3120 1000 3090 C940 3080 940 2970 1000 2960 Z" fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    parts.append(f'<path d="M950 3110 L3550 3110 C3600 3110 3610 3160 3600 3200 C3560 3360 3400 3420 3200 3420 '
-                 f'L1300 3420 C1100 3420 940 3360 900 3200 C890 3160 900 3110 950 3110 Z" fill="{BUN}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
+    parts.append(f'<path d="M1060 2960 C1500 2925 2700 2925 3140 2960 C3200 2970 3200 3080 3140 3090 '
+                 f'C2700 3120 1500 3120 1060 3090 C1000 3080 1000 2970 1060 2960 Z" fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
+    parts.append(f'<path d="M1060 3110 L3140 3110 C3200 3110 3215 3150 3210 3200 C3190 3420 2850 3520 2100 3520 '
+                 f'C1350 3520 1010 3420 990 3200 C985 3150 1000 3110 1060 3110 Z" fill="{BUN}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
 
     # top bun with sesame seeds cut out
     top = sk("M1000 2320 C960 1950 1500 1680 2150 1680 C2800 1680 3250 1910 3200 2320 "
