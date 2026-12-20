@@ -294,5 +294,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "ham-birder",
+    "name": "Ham Birder",
+    "stage": "draft",
+    "added": "2026-12-20",
+    "idea": "A hamburger where the patty is a whole chicken sitting in the bun, because a chicken sandwich is a ham birder. HAM BIRDER underneath.",
+    "folder": "ham-birder",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
