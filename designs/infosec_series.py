@@ -18,7 +18,7 @@ SHIRTS = {
     "forced-browsing": dict(
         title="Forced Browsing", accent="#c8323a",
         url=("example.com/user/", "1041", "1042"),
-        fact=["CHANGING THE END OF A URL", "IS CALLED FORCED BROWSING."],
+        fact=["FORCED BROWSING:", "REACHING PAGES THE SITE", "NEVER LINKS TO,", "BUT NEVER LOCKED."],
         ask=["IS IT HACKING", "IF THE DOOR WAS", "ALREADY OPEN?"]),
 }
 
