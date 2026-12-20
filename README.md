@@ -6,7 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change
-2026-12-19, v2026.12.19j. Added Train, a two ink steam locomotive on the rails with red wheels and smoke rings, no words, with an Etsy draft listing, a one dollar design pack and screen print vectors.
+Latest change. 2026-12-19, v2026.12.19n. Forced Browsing now has IDOR at the bottom with Insecure Direct Object Reference underneath.
 
 See CHANGELOG.md for the full history.
