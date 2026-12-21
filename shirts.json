@@ -326,5 +326,27 @@
     "files": false,
     "screenprint": false,
     "back": false
+  },
+  {
+    "id": "usb-c-to-shining-c",
+    "name": "USB C To Shining C",
+    "stage": "design",
+    "added": "2026-12-21",
+    "idea": "A short USB C cable with a C plug on both ends. USB C to shining C underneath.",
+    "folder": "usb-c-to-shining-c",
+    "files": false,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "oh-really",
+    "name": "Oh Really",
+    "stage": "design",
+    "added": "2026-12-21",
+    "idea": "A sweating person with red skin thinks man, it's hot outside. A broken thermometer in a puddle of red mercury thinks oh really? You don't say...",
+    "folder": "oh-really",
+    "files": false,
+    "screenprint": false,
+    "back": false
   }
 ]
