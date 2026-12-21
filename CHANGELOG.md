@@ -1,3 +1,5 @@
+2026-12-20, v2026.12.20d. Added The 1990s Called They Want Their Statistics Back, type only, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-20, v2026.12.20c. Ham Birder bottom bun and tomato now match the top bun width, and the bottom bun is taller and rounder.
 
 2026-12-20, v2026.12.20b. Added Ham Birder, a hamburger where the patty is a whole chicken sitting in the bun, HAM BIRDER underneath, with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.

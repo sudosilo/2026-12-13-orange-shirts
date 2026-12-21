@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-19, v2026.12.19n. Forced Browsing now has IDOR at the bottom with Insecure Direct Object Reference underneath.
+Latest change. 2026-12-20, v2026.12.20d. Added The 1990s Called They Want Their Statistics Back, type only, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 See CHANGELOG.md for the full history.

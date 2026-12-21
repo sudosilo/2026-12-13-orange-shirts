@@ -305,5 +305,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "statistics-back",
+    "name": "The 1990s Called They Want Their Statistics Back",
+    "stage": "draft",
+    "added": "2026-12-20",
+    "idea": "The 1990s called they want their statistics back.",
+    "folder": "statistics-back",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

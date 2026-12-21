@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "physical",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": false,
+  "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
+  "title": "The 1990s Called They Want Their Statistics Back T-Shirt, Statistics Shirt, Bold Type Quote Shirt",
+  "description": "Front: THE 1990s CALLED THEY WANT THEIR STATISTICS BACK in big bold letters, the first two lines in blue.\n\nDetails\nUnisex classic fit tee, printed to order.\nTwo ink colors, dark navy and blue, made for light shirt colors.\nScreen print friendly two color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "1990s shirt",
+    "1990s called",
+    "statistics shirt",
+    "statistics tee",
+    "statistics gift",
+    "data shirt",
+    "math shirt",
+    "funny quote shirt",
+    "bold type shirt",
+    "typography tee",
+    "gift for him",
+    "gift for her",
+    "funny gift shirt"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "price": {
+    "amount": 22.0,
+    "currency": "USD"
+  },
+  "quantity": 999,
+  "variations": {
+    "colors": [
+      "White",
+      "Ash",
+      "Sport Grey",
+      "Light Blue",
+      "Natural"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "upcharge": {
+      "2XL": 2.0,
+      "3XL": 3.0
+    }
+  },
+  "print": {
+    "ink": "#1d2733 and #1f5fbf",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "statistics-back/front.png",
+      "svg": "statistics-back/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "images": {
+    "preview_page": "index.html",
+    "note": "Mockup photos for the Etsy listing come from the print provider's mockup generator using the PNG file above."
+  },
+  "publish": "Do not publish without the owner's yes. Create as an Etsy draft listing only.",
+  "screen_print_friendly": true
+}
