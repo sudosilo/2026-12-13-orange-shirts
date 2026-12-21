@@ -316,5 +316,15 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "rotisserie-merry-go-round",
+    "name": "Rotisserie Chicken Merry-Go-Round",
+    "stage": "idea",
+    "added": "2026-12-20",
+    "idea": "A rotisserie chicken as a chicken on a merry-go-round, going around in circles.",
+    "files": false,
+    "screenprint": false,
+    "back": false
   }
 ]

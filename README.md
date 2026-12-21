@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-20, v2026.12.20d. Added The 1990s Called They Want Their Statistics Back, type only, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+Latest change. 2026-12-20, v2026.12.20e. Added Rotisserie Chicken Merry-Go-Round as an idea: a rotisserie chicken as a chicken on a merry-go-round, going around in circles.
 
 See CHANGELOG.md for the full history.
