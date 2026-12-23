@@ -370,5 +370,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "one-of-them",
+    "name": "One Of Them Technology Companies Of The World",
+    "stage": "draft",
+    "added": "2026-12-22",
+    "idea": "The Mohave Technology Group seal and wordmark, and underneath, One of them technology companies of the world.",
+    "folder": "one-of-them",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

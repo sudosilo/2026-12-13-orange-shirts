@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One of the world's blank technology companies, and the most blank version.
+"""One of the world's blank technology companies, the most blank version, and one of them.
 Front only, one ink. The seal and wordmark, then the line with a real blank to fill in."""
 # ORANGE PHONE EDIT
 import os, sys
@@ -24,26 +24,28 @@ S = 2.98          # page units to print pixels
 TOP = 327.8       # top of the outer ring
 LEFT, RIGHT = 320, 1366
 
-# folder, first line before the blank, statement size in page units
-VARIANTS = [("one-of-the-worlds", "One of the world\u2019s", 84),
-            ("one-of-the-worlds-most", "One of the world\u2019s most", 70)]
+# folder, first line, second line, statement size in page units, blank after the first line
+VARIANTS = [("one-of-the-worlds", "One of the world\u2019s", "technology companies", 84, True),
+            ("one-of-the-worlds-most", "One of the world\u2019s most", "technology companies", 70, True),
+            ("one-of-them", "One of them technology", "companies of the world", 90, False)]
 
 
-def build(folder, line1, SIZE):
+def build(folder, line1, line2, SIZE, blank):
     OUT = os.path.join(ROOT, folder)
     os.makedirs(OUT, exist_ok=True)
-    line2 = "technology companies"
     y1 = 1866
     y2 = y1 + SIZE * 9 / 7
     x0 = LEFT + tp.width(line1, SIZE, F, 0.012) + SIZE * 0.24
     art = "".join(f'<circle cx="{CX}" cy="{CY}" r="{r}" fill="none" stroke="{INK}" stroke-width="{w}"/>' for r, w in RINGS)
     art += f'<path d="{LOGO}" fill="{INK}" fill-rule="evenodd"/>'
     art += "".join(f'<rect x="{x}" y="{y}" width="34.4" height="34.4" fill="{INK}"/>' for x, y in SQUARES)
-    art += f'<path d="{tp.path(line1, SIZE, LEFT, y1, F, "start", 0.012)}" fill="{INK}"/>'
-    art += f'<rect x="{x0:.1f}" y="{y1 + 4}" width="{RIGHT - x0:.1f}" height="9" fill="{INK}"/>'
+    a1 = (LEFT, "start") if blank else ((LEFT + RIGHT) / 2, "middle")
+    art += f'<path d="{tp.path(line1, SIZE, a1[0], y1, F, a1[1], 0.012)}" fill="{INK}"/>'
+    if blank:
+        art += f'<rect x="{x0:.1f}" y="{y1 + 4}" width="{RIGHT - x0:.1f}" height="9" fill="{INK}"/>'
     art += f'<path d="{tp.path(line2, SIZE, (LEFT + RIGHT) / 2, y2, F, "middle", 0.012)}" fill="{INK}"/>'
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
-           f'<title>{line1} blank technology companies, front</title>'
+           f'<title>{line1}{" blank" if blank else ""} {line2}, front</title>'
            f'<g transform="translate({W / 2 - CX * S:.1f} {200 - TOP * S:.1f}) scale({S})">{art}</g></svg>')
     open(os.path.join(OUT, "front.svg"), "w").write(svg)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=os.path.join(OUT, "front.png"), output_width=W, output_height=H, dpi=300)
