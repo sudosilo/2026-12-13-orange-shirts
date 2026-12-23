@@ -348,5 +348,16 @@
     "files": false,
     "screenprint": false,
     "back": false
+  },
+  {
+    "id": "one-of-the-worlds",
+    "name": "One Of The World's ______ Technology Companies",
+    "stage": "draft",
+    "added": "2026-12-22",
+    "idea": "The Mohave Technology Group seal and wordmark, and underneath, One of the world's ______ technology companies, with an open line where the word goes.",
+    "folder": "one-of-the-worlds",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
