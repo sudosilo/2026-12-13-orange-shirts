@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-22, v2026.12.22e. Added the company slogan series, eleven Mohave Technology Group shirts where the brag is missing, each with an Etsy draft listing, a one dollar design pack and one ink screen print vectors.
+Latest change. 2026-12-22, v2026.12.22f. Added Old MacDonald's URL, eiei.io in an address bar with a red barn, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
 
 See CHANGELOG.md for the full history.

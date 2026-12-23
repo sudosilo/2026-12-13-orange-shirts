@@ -1,3 +1,5 @@
+2026-12-22, v2026.12.22f. Added Old MacDonald's URL, eiei.io in an address bar with a red barn, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.
+
 2026-12-22, v2026.12.22e. Added the company slogan series, eleven Mohave Technology Group shirts where the brag is missing, each with an Etsy draft listing, a one dollar design pack and one ink screen print vectors.
 
 2026-12-22, v2026.12.22d. Corrected the third Mohave Technology Group shirt to One of the ______ technology companies of the world, with an open line to fill in, and rebuilt its listing, design pack and screen print vectors.
