@@ -1,3 +1,5 @@
+2026-12-22, v2026.12.22d. Corrected the third Mohave Technology Group shirt to One of the ______ technology companies of the world, with an open line to fill in, and rebuilt its listing, design pack and screen print vectors.
+
 2026-12-22, v2026.12.22c. Added One Of Them Technology Companies Of The World, the Mohave Technology Group seal and wordmark with the line underneath, with an Etsy draft listing, a one dollar design pack and one ink screen print vectors.
 
 2026-12-22, v2026.12.22b. Added One Of The World's Most Blank Technology Companies, the second fill in the blank shirt with the same seal and wordmark, with an Etsy draft listing, a one dollar design pack and one ink screen print vectors.

@@ -6,10 +6,10 @@
   "when_made": "made_to_order",
   "is_supply": false,
   "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
-  "title": "One Of Them Technology Companies Of The World T-Shirt, Funny Tech Company Shirt, Office Humor Tee",
-  "description": "Front: The Mohave Technology Group seal and wordmark, and underneath, One of them technology companies of the world.\n\nDetails\nUnisex classic fit tee, printed to order.\nOne ink color, brick red, made for light shirt colors.\nScreen print friendly one color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "title": "One Of The Blank Technology Companies Of The World T-Shirt, Funny Tech Company Shirt, Fill In The Blank Shirt",
+  "description": "Front: The Mohave Technology Group seal and wordmark, and underneath, One of the ______ technology companies of the world. Fill in the blank yourself, out loud or with a fabric marker.\n\nDetails\nUnisex classic fit tee, printed to order.\nOne ink color, brick red, made for light shirt colors.\nScreen print friendly one color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
   "tags": [
-    "tech humor tee",
+    "fill in the blank",
     "funny tech shirt",
     "tech company shirt",
     "startup shirt",
@@ -61,8 +61,8 @@
     ],
     "background": "transparent",
     "front": {
-      "png": "one-of-them/front.png",
-      "svg": "one-of-them/front.svg",
+      "png": "one-of-the-blank/front.png",
+      "svg": "one-of-the-blank/front.svg",
       "placement": "front center chest"
     }
   },

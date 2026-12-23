@@ -372,12 +372,12 @@
     "back": false
   },
   {
-    "id": "one-of-them",
-    "name": "One Of Them Technology Companies Of The World",
+    "id": "one-of-the-blank",
+    "name": "One Of The ______ Technology Companies Of The World",
     "stage": "draft",
     "added": "2026-12-22",
-    "idea": "The Mohave Technology Group seal and wordmark, and underneath, One of them technology companies of the world.",
-    "folder": "one-of-them",
+    "idea": "The Mohave Technology Group seal and wordmark, and underneath, One of the ______ technology companies of the world.",
+    "folder": "one-of-the-blank",
     "files": true,
     "screenprint": true,
     "back": false
