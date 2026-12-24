@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "physical",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": false,
+  "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
+  "title": "Truck Best Friends T-Shirt, Funny Pickup Truck Shirt, Truck Rivalry Tee, BF1 BF2 Plates, Truck Guy Gift, Gift For Dad Or Him",
+  "description": "Front: a red pickup and a blue pickup parked side by side in the same driveway. Each one has a giant windshield sticker peeing on the other one's logo, and the plates say BF1 and BF2, because they're best friends.\n\nDetails\nUnisex classic fit tee, printed to order.\nFour ink colors, navy, red, blue and yellow, made for light shirt colors.\nScreen print friendly four color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "truck shirt",
+    "pickup truck",
+    "truck guy gift",
+    "truck rivalry",
+    "best friends tee",
+    "funny truck tee",
+    "redneck humor",
+    "mechanic gift",
+    "gift for dad",
+    "car guy shirt",
+    "funny shirt",
+    "country humor",
+    "gift for him"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "price": {
+    "amount": 22.0,
+    "currency": "USD"
+  },
+  "quantity": 999,
+  "variations": {
+    "colors": [
+      "White",
+      "Ash",
+      "Natural",
+      "Light Blue",
+      "Sport Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "upcharge": {
+      "2XL": 2.0,
+      "3XL": 3.0
+    }
+  },
+  "print": {
+    "ink": "#1d2733, #c8202a, #2f7fb5 and #f5b81f",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "truck-bffs/front.png",
+      "svg": "truck-bffs/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "images": {
+    "preview_page": "index.html",
+    "note": "Mockup photos for the Etsy listing come from the print provider's mockup generator using the PNG file above."
+  },
+  "publish": "Do not publish without the owner's yes. Create as an Etsy draft listing only.",
+  "screen_print_friendly": true
+}

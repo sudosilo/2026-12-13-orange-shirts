@@ -790,12 +790,12 @@
     "back": false
   },
   {
-    "id": "truck-feud",
-    "name": "Truck Feud",
+    "id": "truck-bffs",
+    "name": "Truck BFFs",
     "stage": "draft",
     "added": "2026-12-24",
-    "idea": "Two rival pickups on leashes peeing in each other's beds, and the same guy owns both. No words.",
-    "folder": "truck-feud",
+    "idea": "House with a driveway and two rival trucks side by side. Each windshield has a gigantic sticker peeing on the other truck's logo, and the plates say BF1 and BF2 because they're best friends.",
+    "folder": "truck-bffs",
     "files": true,
     "screenprint": true,
     "back": false
