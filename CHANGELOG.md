@@ -1,3 +1,5 @@
+2026-12-23, v2026.12.23. Added Plug Nuke, a mushroom cloud over a plug headed into a wall outlet, no words, with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
+
 2026-12-22, v2026.12.22g. Old MacDonald's URL now reads ee-eye-ee.io, with the listing, design pack and screen print vectors rebuilt to match.
 
 2026-12-22, v2026.12.22f. Added Old MacDonald's URL, eiei.io in an address bar with a red barn, with an Etsy draft listing, a one dollar design pack and two ink screen print vectors.

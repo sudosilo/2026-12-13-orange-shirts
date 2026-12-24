@@ -513,5 +513,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "plug-nuke",
+    "name": "Plug Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "A mushroom cloud, and under it a plug headed into a wall outlet, the moment before it goes in. No words.",
+    "folder": "plug-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
