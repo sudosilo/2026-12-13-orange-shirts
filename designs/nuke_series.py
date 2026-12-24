@@ -51,64 +51,79 @@ def P(d):
 
 
 def switch_parts():
-    diff = skia.PathOp.kDifference_PathOp
+    """Profile view: wall on the right, plate and toggle seen edge on, finger pushing the lever up."""
+    import math
     p = []
-    ox, oy, ow, oh = cx - 330, 3300, 660, 1100
-    # finger from below, slightly angled, pushing the lever up
-    fx, fy = cx, oy + 560
-    finger = P(f"M{fx - 95} {fy + 40} C{fx - 95} {fy - 80} {fx + 95} {fy - 80} {fx + 95} {fy + 40} "
-               f"L{fx + 120} {fy + 760} C{fx + 125} {fy + 820} {fx - 165} {fy + 820} {fx - 160} {fy + 760} Z")
-    cut = union([finger, stroked(finger, LINE + 40)])
-    ink = []
-    ink.append(stroked(rrect(ox, oy, ox + ow, oy + oh, 60), LINE))
-    for sy in (oy + 110, oy + oh - 110):
-        ink.append(stroked(circle(cx, sy, 32), 22))
-        ink.append(stroked(P(f"M{cx - 20} {sy} L{cx + 20} {sy}"), 14))
-    ink.append(stroked(rrect(cx - 120, oy + 330, cx + 120, oy + oh - 330, 40), 30))
-    for r in (230, 310):
-        ink.append(stroked(P(f"M{cx + r * 0.5} {oy + 560 - r * 0.2} A{r} {r} 0 0 0 {cx + r * 0.75} {oy + 300}"), 26))
-    lever = P(f"M{cx - 70} {oy + 560} L{cx - 55} {oy + 400} C{cx - 50} {oy + 350} {cx + 50} {oy + 350} {cx + 55} {oy + 400} L{cx + 70} {oy + 560} Z")
-    ink.append(stroked(lever, 30))
-    p.append(f'<path d="{svg_d(skia.Op(lever, cut, diff))}" fill="{RED}"/>')
-    p.append(f'<path d="{svg_d(skia.Op(union(ink), cut, diff))}" fill="{INK}"/>')
-    # finger outline, nail, knuckle creases
-    p.append(f'<path d="{svg_d(finger)}" fill="none" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    p.append(f'<path d="M{fx - 55} {fy + 10} C{fx - 50} {fy - 45} {fx + 50} {fy - 45} {fx + 55} {fy + 10} L{fx + 50} {fy + 110} L{fx - 50} {fy + 110} Z" fill="none" stroke="{INK}" stroke-width="22" stroke-linejoin="round"/>')
-    for k, y in enumerate((fy + 290, fy + 340, fy + 560)):
-        w = 50 if k < 2 else 70
-        p.append(line(f"M{fx - w} {y} C{fx - w / 2} {y + 20} {fx + w / 2} {y + 20} {fx + w} {y}", 18))
+    wx = cx + 300
+    # wall with hatching
+    p.append(f'<rect x="{wx}" y="3250" width="60" height="1500" fill="{INK}"/>')
+    for y in range(3300, 4750, 120):
+        p.append(line(f"M{wx + 60} {y} L{wx + 160} {y - 80}", 20))
+    # plate edge on, switch body, lever angled down (off)
+    p.append(f'<rect x="{wx - 60}" y="3500" width="60" height="1000" rx="14" fill="none" stroke="{INK}" stroke-width="30"/>')
+    p.append(f'<rect x="{wx - 120}" y="3930" width="60" height="140" rx="10" fill="{RED}" stroke="{INK}" stroke-width="26"/>')
+    ang = math.radians(25)
+    lx0, ly0 = wx - 120, 4000
+    L = 300
+    lx1, ly1 = lx0 - L * math.cos(ang), ly0 + L * math.sin(ang)
+    p.append(f'<path d="M{lx0} {ly0}L{lx1:.0f} {ly1:.0f}" stroke="{INK}" stroke-width="120" stroke-linecap="round" fill="none"/>')
+    p.append(f'<path d="M{lx0} {ly0}L{lx1:.0f} {ly1:.0f}" stroke="{RED}" stroke-width="60" stroke-linecap="round" fill="none"/>')
+    # finger from lower left, tip under the lever end
+    tx, ty = lx1 + 40, ly1 + 95
+    fa = math.radians(-50)  # pointing up and to the right
+    ux, uy = math.cos(fa), math.sin(fa)
+    nx, ny = -uy, ux
+    w = 95
+    bx, by = tx - ux * 900, ty - uy * 900
+    finger = (f"M{bx + nx * w:.0f} {by + ny * w:.0f} L{tx + nx * w:.0f} {ty + ny * w:.0f} "
+              f"A{w} {w} 0 0 0 {tx - nx * w:.0f} {ty - ny * w:.0f} L{bx - nx * w:.0f} {by - ny * w:.0f}")
+    p.append(f'<path d="{finger}" fill="none" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round" stroke-linecap="round"/>')
+    # nail on the top side of the tip
+    n0x, n0y = tx - ux * 40 - nx * 70, ty - uy * 40 - ny * 70
+    n1x, n1y = tx - ux * 200 - nx * 70, ty - uy * 200 - ny * 70
+    p.append(line(f"M{n0x:.0f} {n0y:.0f} L{n1x:.0f} {n1y:.0f}", 22))
+    for k in (330, 380, 620):
+        kx, ky = tx - ux * k, ty - uy * k
+        p.append(line(f"M{kx + nx * 60:.0f} {ky + ny * 60:.0f} L{kx + nx * 10:.0f} {ky + ny * 10:.0f}", 18))
+    # motion arcs showing the lever about to flip up
+    for r in (360, 440):
+        a0, a1 = math.radians(160), math.radians(125)
+        p.append(line(f"M{lx0 + r * math.cos(a0):.0f} {ly0 - r * math.sin(a0) + 200:.0f} A{r} {r} 0 0 1 {lx0 + r * math.cos(a1):.0f} {ly0 - r * math.sin(a1) + 40:.0f}", 26))
     return p
 
 
 def bulb_parts():
+    """Bulb hanging from a ceiling socket, pull string hanging down being tugged."""
     p = []
-    by = 3350
-    # bulb glass, base pointing down
-    glass = (f"M{cx} {by} C{cx + 330} {by} {cx + 420} {by + 300} {cx + 340} {by + 520} "
-             f"C{cx + 280} {by + 680} {cx + 160} {by + 740} {cx + 150} {by + 860} L{cx - 150} {by + 860} "
-             f"C{cx - 160} {by + 740} {cx - 280} {by + 680} {cx - 340} {by + 520} C{cx - 420} {by + 300} {cx - 330} {by} {cx} {by} Z")
+    top = 3180
+    # ceiling line and socket
+    p.append(f'<rect x="{cx - 420}" y="{top}" width="840" height="50" rx="12" fill="{INK}"/>')
+    p.append(f'<path d="M{cx - 200} {top + 50} L{cx + 200} {top + 50} L{cx + 200} {top + 300} C{cx + 200} {top + 360} {cx + 150} {top + 380} {cx + 120} {top + 380} '
+             f'L{cx - 120} {top + 380} C{cx - 150} {top + 380} {cx - 200} {top + 360} {cx - 200} {top + 300} Z" fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
+    # screw base
+    b0 = top + 380
+    p.append(f'<path d="M{cx - 150} {b0} L{cx + 150} {b0} L{cx + 150} {b0 + 200} L{cx - 150} {b0 + 200} Z" fill="{ORANGE}" stroke="{INK}" stroke-width="30" stroke-linejoin="round"/>')
+    for k in range(3):
+        y = b0 + 45 + k * 55
+        p.append(line(f"M{cx - 150} {y} L{cx + 150} {y + 25}", 18))
+    # glass hanging down
+    g0 = b0 + 200
+    glass = (f"M{cx - 150} {g0} C{cx - 160} {g0 + 110} {cx - 280} {g0 + 170} {cx - 340} {g0 + 330} "
+             f"C{cx - 420} {g0 + 550} {cx - 330} {g0 + 860} {cx} {g0 + 860} C{cx + 330} {g0 + 860} {cx + 420} {g0 + 550} {cx + 340} {g0 + 330} "
+             f"C{cx + 280} {g0 + 170} {cx + 160} {g0 + 110} {cx + 150} {g0} Z")
     p.append(f'<path d="{glass}" fill="none" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    p.append(line(f"M{cx - 70} {by + 860} L{cx - 70} {by + 560} C{cx - 70} {by + 450} {cx + 70} {by + 450} {cx + 70} {by + 560} L{cx + 70} {by + 860}", 22))
-    p.append(line(f"M{cx - 70} {by + 560} C{cx - 40} {by + 500} {cx - 20} {by + 620} {cx} {by + 560} C{cx + 20} {by + 500} {cx + 40} {by + 620} {cx + 70} {by + 560}", 18))
-    p.append(line(f"M{cx - 220} {by + 230} C{cx - 200} {by + 150} {cx - 140} {by + 100} {cx - 80} {by + 90}", 26))
-    # screw base with threads
-    p.append(f'<path d="M{cx - 160} {by + 860} L{cx + 160} {by + 860} L{cx + 160} {by + 1090} L{cx - 160} {by + 1090} Z" fill="{ORANGE}" stroke="{INK}" stroke-width="30" stroke-linejoin="round"/>')
-    for k in range(4):
-        y = by + 900 + k * 55
-        p.append(line(f"M{cx - 160} {y} L{cx + 160} {y + 25}", 18))
-    p.append(f'<path d="M{cx - 90} {by + 1090} L{cx + 90} {by + 1090} L{cx + 50} {by + 1160} L{cx - 50} {by + 1160} Z" fill="{INK}"/>')
-    # socket below, bulb just above it
-    sy = by + 1210
-    p.append(f'<path d="M{cx - 230} {sy} L{cx + 230} {sy} L{cx + 230} {sy + 330} C{cx + 230} {sy + 420} {cx + 120} {sy + 450} {cx} {sy + 450} '
-             f'C{cx - 120} {sy + 450} {cx - 230} {sy + 420} {cx - 230} {sy + 330} Z" fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    p.append(f'<path d="M{cx - 180} {sy} L{cx + 180} {sy} L{cx + 180} {sy + 70} L{cx - 180} {sy + 70} Z" fill="{INK}"/>')
-    p.append(line(f"M{cx} {sy + 450} L{cx} {sy + 620}", 70))
-    # twist arrows around the base
-    for s in (1, -1):
-        x0 = cx + s * 300
-        p.append(line(f"M{x0} {by + 880} C{x0 + s * 90} {by + 940} {x0 + s * 90} {by + 1040} {x0} {by + 1100}", 30))
-        tip = (x0, by + 1100)
-        p.append(f'<path d="M{tip[0] - s * 10} {tip[1] + 40} L{tip[0] + s * 70} {tip[1] - 40} L{tip[0] - s * 60} {tip[1] - 30} Z" fill="{INK}"/>')
+    p.append(line(f"M{cx - 70} {g0} L{cx - 70} {g0 + 300} C{cx - 70} {g0 + 410} {cx + 70} {g0 + 410} {cx + 70} {g0 + 300} L{cx + 70} {g0}", 22))
+    p.append(line(f"M{cx - 70} {g0 + 300} C{cx - 40} {g0 + 360} {cx - 20} {g0 + 240} {cx} {g0 + 300} C{cx + 20} {g0 + 360} {cx + 40} {g0 + 240} {cx + 70} {g0 + 300}", 18))
+    p.append(line(f"M{cx + 220} {g0 + 640} C{cx + 200} {g0 + 720} {cx + 140} {g0 + 770} {cx + 80} {g0 + 780}", 26))
+    # pull string from the socket side, hanging down past the bulb, pulled taut
+    sx = cx + 480
+    p.append(line(f"M{cx + 200} {top + 250} L{sx} {top + 250} L{sx} {top + 1700}", 24))
+    p.append(f'<path d="M{sx - 55} {top + 1700} L{sx + 55} {top + 1700} L{sx + 75} {top + 1860} L{sx - 75} {top + 1860} Z" fill="{RED}" stroke="{INK}" stroke-width="26" stroke-linejoin="round"/>')
+    # tug lines and a down arrow beside the pull
+    for dx in (-160, 160):
+        p.append(line(f"M{sx + dx} {top + 1560} L{sx + dx} {top + 1800}", 26))
+    p.append(f'<path d="M{sx + 220} {top + 1790} L{sx + 100} {top + 1790} L{sx + 160} {top + 1880} Z" fill="{INK}"/>')
+    p.append(f'<path d="M{sx - 220} {top + 1790} L{sx - 100} {top + 1790} L{sx - 160} {top + 1880} Z" fill="{INK}"/>')
     return p
 
 

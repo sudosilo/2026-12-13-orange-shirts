@@ -1,3 +1,5 @@
+2026-12-23, v2026.12.23c. Bulb Nuke is now a bulb hanging from a ceiling socket with its pull string being tugged, and Switch Nuke now shows the switch from the side with the finger flipping the lever.
+
 2026-12-23, v2026.12.23b. Added Switch Nuke and Bulb Nuke to the Plug Nuke series, the same mushroom cloud over a finger flipping a light switch and over a bulb being screwed into a socket, no words, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
 
 2026-12-23, v2026.12.23. Added Plug Nuke, a mushroom cloud over a plug headed into a wall outlet, no words, with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
