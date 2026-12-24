@@ -546,5 +546,82 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "key-nuke",
+    "name": "Key Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a key turning in a car ignition underneath.",
+    "folder": "key-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "lighter-nuke",
+    "name": "Lighter Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a thumb wheel lighter being struck underneath.",
+    "folder": "lighter-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "answer-nuke",
+    "name": "Answer Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a phone ringing with the answer button being swiped right underneath.",
+    "folder": "answer-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "play-nuke",
+    "name": "Play Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a radio faceplate with the play button being pressed underneath.",
+    "folder": "play-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "elevator-nuke",
+    "name": "Elevator Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with an elevator call panel with the up button being pressed underneath.",
+    "folder": "elevator-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "not-a-nuke",
+    "name": "Definitely Not A Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a big red button on a box labeled DEFINITELY NOT AN EXPLOSION underneath.",
+    "folder": "not-a-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "doorbell-nuke",
+    "name": "Doorbell Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a doorbell being pressed underneath.",
+    "folder": "doorbell-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
