@@ -788,5 +788,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "truck-feud",
+    "name": "Truck Feud",
+    "stage": "draft",
+    "added": "2026-12-24",
+    "idea": "Two rival pickups on leashes peeing in each other's beds, and the same guy owns both. No words.",
+    "folder": "truck-feud",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

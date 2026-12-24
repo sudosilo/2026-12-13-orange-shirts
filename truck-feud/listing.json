@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "physical",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": false,
+  "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
+  "title": "Funny Pickup Truck T-Shirt, Truck Rivalry Shirt, Truck Guy Gift, Two Trucks Peeing Tee, Redneck Humor Shirt, Gift For Dad Or Him",
+  "description": "Front: a red pickup and a blue pickup, both on leashes, lifting a wheel and peeing in each other's beds. The tired guy holding the leashes owns both of them. No words.\n\nDetails\nUnisex classic fit tee, printed to order.\nFour ink colors, navy, red, blue and yellow, made for light shirt colors.\nScreen print friendly four color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "truck shirt",
+    "pickup truck",
+    "truck guy gift",
+    "truck rivalry",
+    "funny truck tee",
+    "redneck humor",
+    "mechanic gift",
+    "gift for dad",
+    "car guy shirt",
+    "peeing truck",
+    "funny shirt",
+    "country humor",
+    "gift for him"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "price": {
+    "amount": 22.0,
+    "currency": "USD"
+  },
+  "quantity": 999,
+  "variations": {
+    "colors": [
+      "White",
+      "Ash",
+      "Natural",
+      "Light Blue",
+      "Sport Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "upcharge": {
+      "2XL": 2.0,
+      "3XL": 3.0
+    }
+  },
+  "print": {
+    "ink": "#1d2733, #c8202a, #2f7fb5 and #f5b81f",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "truck-feud/front.png",
+      "svg": "truck-feud/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "images": {
+    "preview_page": "index.html",
+    "note": "Mockup photos for the Etsy listing come from the print provider's mockup generator using the PNG file above."
+  },
+  "publish": "Do not publish without the owner's yes. Create as an Etsy draft listing only.",
+  "screen_print_friendly": true
+}
