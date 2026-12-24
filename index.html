@@ -171,6 +171,14 @@ async function renderDetail(s) {
         <a href="${s.folder}/front.png">front.png</a><a href="${s.folder}/front.svg">front.svg</a>
         <a href="${s.folder}/back.png">back.png</a><a href="${s.folder}/back.svg">back.svg</a>
         <a href="${s.folder}/listing.json">listing.json</a></div>`;
+    // ORANGE PHONE EDIT: every saved file gets its own name, shirt plus side plus date and time
+    document.querySelectorAll("#listing .files a").forEach(a => {
+      const file = a.textContent.trim();
+      const name = () => { const d = new Date(), z = n => String(n).padStart(2, "0"), dot = file.lastIndexOf(".");
+        return `${s.id}-${file.slice(0, dot)}-v${d.getFullYear()}${z(d.getMonth() + 1)}${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}${file.slice(dot)}`; };
+      a.download = name();
+      a.addEventListener("click", () => { a.download = name(); });
+    });
   } catch (e) { document.getElementById("listing").textContent = "Listing file not found."; }
 }
 

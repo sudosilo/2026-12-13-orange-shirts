@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24e. Print file links on the site now save with the shirt name plus date and time, so downloads stop piling up as front.png.
+
 2026-12-24, v2026.12.24d. Truck BFFs logos redrawn as proper truck emblems, a winged shield with a cactus and a chrome plate with a fish.
 
 2026-12-24, v2026.12.24c. Truck BFFs windshield stickers now show a guy in a cap seen from behind, in place of the little truck.
