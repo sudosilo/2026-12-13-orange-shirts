@@ -8,6 +8,7 @@ import textpath as tp
 from nuke_series import cloud_parts, line, write, cx
 from nuke_series2 import ol, rr, circ, press_lines, arrowhead, Y
 from plug_nuke import INK, RED, ORANGE, LINE
+from hand import hand
 
 
 def buzz(x, y, w, h, n=3, gap=70):
@@ -32,6 +33,7 @@ def dryer_parts():
     p.append(ol(circ(cx + 230, (y0 + y1) / 2, 150), "none", 28))
     p.append(ol(circ(cx + 230, (y0 + y1) / 2, 95), RED, 28))
     p += press_lines(cx + 230, (y0 + y1) / 2, 230, (-130, -90, -50), 100)
+    p.append(hand(cx + 260, (y0 + y1) / 2 + 30, -40, 0.65))
     for k in range(3):
         p.append(line(f"M{cx - 120 + k * 120} {y1 + 260} C{cx - 160 + k * 120} {y1 + 340} {cx - 80 + k * 120} {y1 + 400} {cx - 120 + k * 120} {y1 + 480}", 24))
     return p
@@ -50,14 +52,14 @@ def fountain_parts():
     # push button on the front lip
     bx, by = cx - 560, top + 260
     p.append(ol(rr(bx - 150, by - 90, bx + 30, by + 90, 40), RED, 28))
-    p += press_lines(bx - 60, by, 180, (150, 180, 210), 110)
+    p.append(hand(bx - 160, by, 90, 0.7))
     p.append(line(f"M{wx} {top + 640} L{cx + 120} {top + 1000}", 30))
     return p
 
 
 def canteen_parts():
     p = []
-    x0, x1, y0, y1 = cx - 300, cx + 300, Y + 450, Y + 1550
+    x0, x1, y0, y1 = cx - 300, cx + 300, Y + 700, Y + 1750
     p.append(ol(rr(x0, y0, x1, y1, 140), ORANGE))
     for k in range(3):
         p.append(line(f"M{x0 + 60} {y0 + 380 + k * 150} L{x1 - 60} {y0 + 380 + k * 150}", 22))
@@ -65,9 +67,8 @@ def canteen_parts():
     p.append(ol(rr(x0 + 20, y0 - 260, x1 - 20, y0 + 10, 60), "none", 30))
     p.append(ol(f"M{x0 + 60} {y0 - 260} C{x0 + 60} {y0 - 420} {cx - 40} {y0 - 420} {cx - 40} {y0 - 260} Z", "none", 26))
     p.append(ol(rr(cx + 40, y0 - 360, cx + 230, y0 - 260, 30), RED, 26))
-    p.append(line(f"M{cx + 135} {y0 - 640} L{cx + 135} {y0 - 450}", 30))
-    p.append(arrowhead(cx + 135, y0 - 390, math.pi / 2, 100))
-    p += press_lines(cx + 135, y0 - 310, 200, (-170, -150, -30, -10), 100)
+    p += press_lines(cx + 135, y0 - 310, 200, (-170, -150), 100)
+    p.append(hand(cx + 150, y0 - 370, 150, 0.6))
     return p
 
 
@@ -85,7 +86,7 @@ def fuel_parts():
         p.append(ol(rr(bx - bw / 2, by, bx + bw / 2, by + 420, 40), fill, 30))
         size = 230
         p.append(f'<path d="{tp.path(g, size, bx, by + 290, "Inter-Black", "middle")}" fill="{INK}"/>')
-    p += press_lines(cx - (bw + 70), by + 210, 290, (180, 210, 240, 270), 110)
+    p.append(hand(cx - (bw + 70) + 120, by + 380, -15, 0.75))
     return p
 
 
@@ -119,7 +120,8 @@ def fob_parts():
     p.append(ol(rr(cx - 45, ys[1] - 20, cx + 45, ys[1] + 60, 10), INK, 0))
     p.append(line(f"M{cx - 30} {ys[1] - 20} L{cx - 30} {ys[1] - 50} A30 30 0 0 1 {cx + 30} {ys[1] - 60}", 18))
     p.append(f'<path d="M{cx - 60} {ys[2] + 40} L{cx + 60} {ys[2] + 40} L{cx + 40} {ys[2] - 10} L{cx - 40} {ys[2] - 10} Z" fill="{INK}"/>')
-    p += press_lines(cx, ys[0], 230, (180, 210, -30, 0), 110)
+    p += press_lines(cx, ys[0], 230, (180, 210), 110)
+    p.append(hand(cx + 60, ys[0] + 20, -80, 0.7))
     return p
 
 

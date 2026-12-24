@@ -7,6 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textpath as tp
 from nuke_series import cloud_parts, line, write, cx
 from plug_nuke import INK, RED, ORANGE, LINE
+from hand import hand
 
 Y = 3300  # top of the trigger area
 
@@ -97,7 +98,7 @@ def lighter_parts():
         r = math.radians(t)
         p.append(line(f"M{x0 + 60 + 70 * math.cos(r):.0f} {top - 420 + 70 * math.sin(r):.0f} L{x0 + 60 + 115 * math.cos(r):.0f} {top - 420 + 115 * math.sin(r):.0f}", 18))
     p.append(ol(rr(x1 - 160, top - 460, x1 - 40, top - 330, 20), INK, 20))
-    p += arc_arrow(x0 + 60, top - 420, 230, 160, 260)
+    p.append(hand(x0 - 90, top - 420, 90, 0.7))
     # sparks
     for a in (-80, -55, -30):
         t = math.radians(a)
@@ -127,8 +128,7 @@ def answer_parts():
     p.append(line(f"M{kx - 35} {ty - 10} C{kx - 20} {ty + 30} {kx + 20} {ty + 30} {kx + 35} {ty - 10}", 18))
     p.append(line(f"M{kx + 120} {ty} L{x1 - 210} {ty}", 26))
     p.append(arrowhead(x1 - 160, ty, 0, 80))
-    for dy in (-60, 0, 60):
-        p.append(line(f"M{x0 + 150} {ty + dy} L{x0 + 210} {ty + dy}", 20))
+    p.append(hand(kx, ty + 20, -10, 0.7))
     return p
 
 
@@ -159,7 +159,7 @@ def play_parts():
             p.append(f'<rect x="{bx - 45}" y="{c - 50}" width="30" height="100" fill="{INK}"/><rect x="{bx + 15}" y="{c - 50}" width="30" height="100" fill="{INK}"/>')
         else:
             p.append(f'<path d="M{bx - 10} {c - 50} L{bx + 50} {c} L{bx - 10} {c + 50} Z M{bx - 70} {c - 50} L{bx - 10} {c} L{bx - 70} {c + 50} Z" fill="{INK}"/>')
-    p += press_lines(cx, by + 110, 230, (60, 90, 120), 120)
+    p.append(hand(cx + 70, by + 200, -15, 0.75))
     return p
 
 
@@ -175,6 +175,7 @@ def elevator_parts():
     p.append(ol(circ(cx, dn, 170), "none", 30))
     p.append(f'<path d="M{cx} {dn + 80} L{cx + 85} {dn - 60} L{cx - 85} {dn - 60} Z" fill="{INK}"/>')
     p += press_lines(cx, up, 230, (-160, -130, -50, -20), 110)
+    p.append(hand(cx + 40, up + 40, -35, 0.7))
     return p
 
 
@@ -187,7 +188,8 @@ def notabutton_parts():
     p.append(ol(f"M{cx - 330} {by0 - 60} C{cx - 330} {by0 - 140} {cx + 330} {by0 - 140} {cx + 330} {by0 - 60} Z", INK, 0))
     p.append(ol(f"M{cx - 280} {by0 - 120} C{cx - 280} {by0 - 520} {cx + 280} {by0 - 520} {cx + 280} {by0 - 120} Z", RED))
     p.append(line(f"M{cx - 170} {by0 - 300} C{cx - 140} {by0 - 380} {cx - 80} {by0 - 410} {cx - 20} {by0 - 420}", 26))
-    p += press_lines(cx, by0 - 230, 360, (-160, -125, -90, -55, -20), 120)
+    p += press_lines(cx, by0 - 230, 360, (-160, -125, -90), 120)
+    p.append(hand(cx + 120, by0 - 400, 200, 0.6))
     # label plate
     lx0, lx1, ly0, ly1 = bx0 + 110, bx1 - 110, by0 + 140, by1 - 140
     p.append(ol(rr(lx0, ly0, lx1, ly1, 30), ORANGE, 26))
@@ -210,7 +212,8 @@ def doorbell_parts():
     p.append(ol(circ(cx, by, 150), "none", 28))
     p.append(ol(circ(cx, by, 95), RED, 28))
     p.append(ol(rr(cx - 110, y0 + 120, cx + 110, y0 + 230, 20), ORANGE, 22))
-    p += press_lines(cx, by, 300, (-170, -140, -40, -10, 150, 180), 120)
+    p += press_lines(cx, by, 300, (-170, -140, 150, 180), 120)
+    p.append(hand(cx + 40, by, -75, 0.7))
     return p
 
 

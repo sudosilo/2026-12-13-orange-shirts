@@ -24,10 +24,6 @@
 <rect x="2430.0" y="3930" width="60" height="140" rx="10" fill="#c8202a" stroke="#1d2733" stroke-width="26"/>
 <path d="M2430.0 4000L2158 4127" stroke="#1d2733" stroke-width="120" stroke-linecap="round" fill="none"/>
 <path d="M2430.0 4000L2158 4127" stroke="#c8202a" stroke-width="60" stroke-linecap="round" fill="none"/>
-<path d="M1692 4972 L2271 4283 A95 95 0 0 0 2125 4161 L1547 4850" fill="none" stroke="#1d2733" stroke-width="46" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M2119 4207 L2016 4330" fill="none" stroke="#1d2733" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M2032 4513 L1994 4481" fill="none" stroke="#1d2733" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M2000 4551 L1962 4519" fill="none" stroke="#1d2733" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1846 4735 L1807 4703" fill="none" stroke="#1d2733" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(2178.107663889005 4196.78547852221) rotate(35) scale(0.75 0.75)"><path d="M-150 690 L360 690 L360 830 L-150 830 Z" fill="#c8202a" stroke="#1d2733" stroke-width="61" stroke-linejoin="round"/><path d="M-62 50 C-62 -18 62 -18 62 50 L62 300 C70 262 175 262 182 318 C190 290 280 296 284 350 C296 330 360 350 352 420 L336 560 C326 650 262 700 180 700 L20 700 C-60 700 -112 660 -128 600 L-150 500 C-240 470 -270 380 -210 345 C-160 318 -110 352 -62 400 Z" fill="#f08c1a" stroke="#1d2733" stroke-width="61" stroke-linejoin="round"/><path d="M62 300 C66 340 66 360 60 392 M182 318 C186 356 182 380 172 410 M284 350 C288 380 282 410 270 438 M-62 400 C-20 430 30 432 62 392 M-30 150 C-10 160 10 160 30 150 M-30 190 C-10 200 10 200 30 190" fill="none" stroke="#1d2733" stroke-width="32" stroke-linecap="round"/><path d="M-34 40 C-34 8 34 8 34 40 L30 96 C10 104 -10 104 -30 96 Z" fill="none" stroke="#1d2733" stroke-width="27" stroke-linejoin="round"/></g>
 <path d="M2092 4077 A360 360 0 0 1 2224 3745" fill="none" stroke="#1d2733" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M2017 4050 A440 440 0 0 1 2178 3680" fill="none" stroke="#1d2733" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

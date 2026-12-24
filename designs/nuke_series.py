@@ -9,6 +9,7 @@ import skia
 import svgelements as se
 from screenprint import svg_d, union, to_skia
 from plug_nuke import circle, rrect, puffs, W, H, INK, RED, ORANGE, LINE
+from hand import hand
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cx = W / 2
@@ -35,6 +36,10 @@ def cloud_parts():
     for x, y, r in ((cx - 420, 930, 170), (cx + 60, 820, 210), (cx + 470, 960, 160), (cx - 120, 1180, 140)):
         p.append(f'<path d="M{x - r} {y} A{r} {r} 0 0 1 {x + r} {y}" fill="none" stroke="{INK}" stroke-width="26" stroke-linecap="round"/>')
     return p
+
+
+def arrowhead_down(x, y, s=100):
+    return f'<path d="M{x} {y} L{x - s * 0.6} {y - s} L{x + s * 0.6} {y - s} Z" fill="{INK}"/>'
 
 
 def line(d, w=30, color=INK):
@@ -68,23 +73,7 @@ def switch_parts():
     lx1, ly1 = lx0 - L * math.cos(ang), ly0 + L * math.sin(ang)
     p.append(f'<path d="M{lx0} {ly0}L{lx1:.0f} {ly1:.0f}" stroke="{INK}" stroke-width="120" stroke-linecap="round" fill="none"/>')
     p.append(f'<path d="M{lx0} {ly0}L{lx1:.0f} {ly1:.0f}" stroke="{RED}" stroke-width="60" stroke-linecap="round" fill="none"/>')
-    # finger from lower left, tip under the lever end
-    tx, ty = lx1 + 40, ly1 + 95
-    fa = math.radians(-50)  # pointing up and to the right
-    ux, uy = math.cos(fa), math.sin(fa)
-    nx, ny = -uy, ux
-    w = 95
-    bx, by = tx - ux * 900, ty - uy * 900
-    finger = (f"M{bx + nx * w:.0f} {by + ny * w:.0f} L{tx + nx * w:.0f} {ty + ny * w:.0f} "
-              f"A{w} {w} 0 0 0 {tx - nx * w:.0f} {ty - ny * w:.0f} L{bx - nx * w:.0f} {by - ny * w:.0f}")
-    p.append(f'<path d="{finger}" fill="none" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round" stroke-linecap="round"/>')
-    # nail on the top side of the tip
-    n0x, n0y = tx - ux * 40 - nx * 70, ty - uy * 40 - ny * 70
-    n1x, n1y = tx - ux * 200 - nx * 70, ty - uy * 200 - ny * 70
-    p.append(line(f"M{n0x:.0f} {n0y:.0f} L{n1x:.0f} {n1y:.0f}", 22))
-    for k in (330, 380, 620):
-        kx, ky = tx - ux * k, ty - uy * k
-        p.append(line(f"M{kx + nx * 60:.0f} {ky + ny * 60:.0f} L{kx + nx * 10:.0f} {ky + ny * 10:.0f}", 18))
+    p.append(hand(lx1 + 20, ly1 + 70, 35, 0.75))
     # motion arcs showing the lever about to flip up
     for r in (360, 440):
         a0, a1 = math.radians(160), math.radians(125)
@@ -117,13 +106,13 @@ def bulb_parts():
     p.append(line(f"M{cx + 220} {g0 + 640} C{cx + 200} {g0 + 720} {cx + 140} {g0 + 770} {cx + 80} {g0 + 780}", 26))
     # pull string from the socket side, hanging down past the bulb, pulled taut
     sx = cx + 480
-    p.append(line(f"M{cx + 200} {top + 250} L{sx} {top + 250} L{sx} {top + 1700}", 24))
-    p.append(f'<path d="M{sx - 55} {top + 1700} L{sx + 55} {top + 1700} L{sx + 75} {top + 1860} L{sx - 75} {top + 1860} Z" fill="{RED}" stroke="{INK}" stroke-width="26" stroke-linejoin="round"/>')
-    # tug lines and a down arrow beside the pull
-    for dx in (-160, 160):
-        p.append(line(f"M{sx + dx} {top + 1560} L{sx + dx} {top + 1800}", 26))
-    p.append(f'<path d="M{sx + 220} {top + 1790} L{sx + 100} {top + 1790} L{sx + 160} {top + 1880} Z" fill="{INK}"/>')
-    p.append(f'<path d="M{sx - 220} {top + 1790} L{sx - 100} {top + 1790} L{sx - 160} {top + 1880} Z" fill="{INK}"/>')
+    p.append(line(f"M{cx + 200} {top + 250} L{sx} {top + 250} L{sx} {top + 1300}", 24))
+    p.append(f'<path d="M{sx - 55} {top + 1300} L{sx + 55} {top + 1300} L{sx + 75} {top + 1460} L{sx - 75} {top + 1460} Z" fill="{RED}" stroke="{INK}" stroke-width="26" stroke-linejoin="round"/>')
+    # hand gripping the pull and yanking down
+    p.append(hand(sx, top + 1440, 0, 0.6))
+    for dx in (-330, 330):
+        p.append(line(f"M{sx + dx} {top + 1350} L{sx + dx} {top + 1650}", 30))
+        p.append(arrowhead_down(sx + dx, top + 1760))
     return p
 
 

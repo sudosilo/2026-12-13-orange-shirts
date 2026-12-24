@@ -1,3 +1,5 @@
+2026-12-23, v2026.12.23f. Nuke series now shows a hand doing the action on the switch, pull string, lighter, phone swipe, play button, elevator, red button, doorbell, hand dryer, drinking fountain, water bottle, 87 button and key fob.
+
 2026-12-23, v2026.12.23e. Added seven more to the Nuke series: a hand dryer, a drinking fountain button, a water bottle lid button, the 87 button at the gas pump, a pager going off, a key fob and a ringing red phone, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors. Key Nuke now shows a steering wheel beside the ignition with the key mid turn and a turn arrow.
 
 2026-12-23, v2026.12.23d. Added seven more to the Nuke series with the same mushroom cloud: a key turning in the ignition, a lighter being struck, a phone call being swiped to answer, a radio play button, an elevator up button, a big red button labeled DEFINITELY NOT AN EXPLOSION, and a doorbell, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
