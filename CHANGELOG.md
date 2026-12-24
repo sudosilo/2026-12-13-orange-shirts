@@ -1,3 +1,5 @@
+2026-12-23, v2026.12.23b. Added Switch Nuke and Bulb Nuke to the Plug Nuke series, the same mushroom cloud over a finger flipping a light switch and over a bulb being screwed into a socket, no words, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
+
 2026-12-23, v2026.12.23. Added Plug Nuke, a mushroom cloud over a plug headed into a wall outlet, no words, with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
 
 2026-12-22, v2026.12.22g. Old MacDonald's URL now reads ee-eye-ee.io, with the listing, design pack and screen print vectors rebuilt to match.

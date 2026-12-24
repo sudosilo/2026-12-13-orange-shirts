@@ -524,5 +524,27 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "switch-nuke",
+    "name": "Switch Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a finger flipping up a light switch underneath. No words.",
+    "folder": "switch-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "bulb-nuke",
+    "name": "Bulb Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a light bulb being screwed into a socket underneath. No words.",
+    "folder": "bulb-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
