@@ -82,7 +82,7 @@ def build():
         parts.append(f'<rect x="{ox + ow - 314}" y="{sy - 110}" width="44" height="140" rx="12" fill="{INK}"/>')
         parts.append(f'<path d="M{ox + ow / 2 - 40} {sy + 120} L{ox + ow / 2 - 40} {sy + 90} A40 40 0 0 1 {ox + ow / 2 + 40} {sy + 90} L{ox + ow / 2 + 40} {sy + 120} Z" fill="{INK}"/>')
     parts.append(f'<circle cx="{ox + ow / 2}" cy="{oy + oh / 2}" r="34" fill="none" stroke="{INK}" stroke-width="22"/>')
-    parts.append(f'<path d="M{ox + ow / 2 - 22} {oy + oh / 2} L{ox + ow / 2 + 22} {oy + oh / 2}" stroke="{INK}" stroke-width="14"/>')
+    parts.append(f'<path d="M{ox + ow / 2 - 22} {oy + oh / 2} L{ox + ow / 2 + 22} {oy + oh / 2}" stroke="{INK}" stroke-width="14" fill="none"/>')
 
     # plug headed for the top outlet, side view, prongs pointing right
     py = oy + 300
@@ -94,7 +94,7 @@ def build():
                  f'L{body_x1 - 380} {py - 100} C{body_x1 - 300} {py - 160} {body_x1 - 120} {py - 190} {body_x1} {py - 190} Z" '
                  f'fill="{RED}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
     for gx in (body_x1 - 110, body_x1 - 200):
-        parts.append(f'<path d="M{gx} {py - 120} L{gx} {py + 90}" stroke="{INK}" stroke-width="22" stroke-linecap="round"/>')
+        parts.append(f'<path d="M{gx} {py - 120} L{gx} {py + 90}" stroke="{INK}" stroke-width="22" stroke-linecap="round" fill="none"/>')
     cord = (f"M{body_x1 - 380} {py - 20} C{body_x1 - 560} {py - 20} {body_x1 - 600} {py + 400} {body_x1 - 1000} {py + 480} "
             f"C{body_x1 - 1400} {py + 540} {body_x1 - 1300} {py + 900} {body_x1 - 1000} {py + 900} "
             f"C{body_x1 - 700} {py + 900} {body_x1 - 900} {py + 1250} {body_x1 - 1250} {py + 1250}")
@@ -102,7 +102,7 @@ def build():
     parts.append(f'<path d="{cord}" fill="none" stroke="{RED}" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>')
     # motion lines behind the plug
     for dy in (-200, -110):
-        parts.append(f'<path d="M{body_x1 - 760} {py + dy} L{body_x1 - 470} {py + dy}" stroke="{INK}" stroke-width="30" stroke-linecap="round"/>')
+        parts.append(f'<path d="M{body_x1 - 760} {py + dy} L{body_x1 - 470} {py + dy}" stroke="{INK}" stroke-width="30" stroke-linecap="round" fill="none"/>')
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">'
            f'<title>Plug Nuke, front</title><g transform="translate(0 150)">' + "\n".join(parts) + "</g></svg>")

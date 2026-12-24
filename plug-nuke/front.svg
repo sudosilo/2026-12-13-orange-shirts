@@ -16,13 +16,13 @@
 <rect x="2756.0" y="4070" width="44" height="140" rx="12" fill="#1d2733"/>
 <path d="M2650.0 4300 L2650.0 4270 A40 40 0 0 1 2730.0 4270 L2730.0 4300 Z" fill="#1d2733"/>
 <circle cx="2690.0" cy="3890.0" r="34" fill="none" stroke="#1d2733" stroke-width="22"/>
-<path d="M2668.0 3890.0 L2712.0 3890.0" stroke="#1d2733" stroke-width="14"/>
+<path d="M2668.0 3890.0 L2712.0 3890.0" stroke="#1d2733" stroke-width="14" fill="none"/>
 <rect x="1940.0" y="3485" width="250" height="44" rx="10" fill="#1d2733"/>
 <rect x="1940.0" y="3605" width="250" height="44" rx="10" fill="#1d2733"/>
 <path d="M1940.0 3410 L1940.0 3750 C1820.0 3750 1640.0 3720 1560.0 3660 L1560.0 3500 C1640.0 3440 1820.0 3410 1940.0 3410 Z" fill="#c8202a" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
-<path d="M1830.0 3480 L1830.0 3690" stroke="#1d2733" stroke-width="22" stroke-linecap="round"/>
-<path d="M1740.0 3480 L1740.0 3690" stroke="#1d2733" stroke-width="22" stroke-linecap="round"/>
+<path d="M1830.0 3480 L1830.0 3690" stroke="#1d2733" stroke-width="22" stroke-linecap="round" fill="none"/>
+<path d="M1740.0 3480 L1740.0 3690" stroke="#1d2733" stroke-width="22" stroke-linecap="round" fill="none"/>
 <path d="M1560.0 3580 C1380.0 3580 1340.0 4000 940.0 4080 C540.0 4140 640.0 4500 940.0 4500 C1240.0 4500 1040.0 4850 690.0 4850" fill="none" stroke="#1d2733" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M1560.0 3580 C1380.0 3580 1340.0 4000 940.0 4080 C540.0 4140 640.0 4500 940.0 4500 C1240.0 4500 1040.0 4850 690.0 4850" fill="none" stroke="#c8202a" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1180.0 3400 L1470.0 3400" stroke="#1d2733" stroke-width="30" stroke-linecap="round"/>
-<path d="M1180.0 3490 L1470.0 3490" stroke="#1d2733" stroke-width="30" stroke-linecap="round"/></g></svg>
+<path d="M1180.0 3400 L1470.0 3400" stroke="#1d2733" stroke-width="30" stroke-linecap="round" fill="none"/>
+<path d="M1180.0 3490 L1470.0 3490" stroke="#1d2733" stroke-width="30" stroke-linecap="round" fill="none"/></g></svg>
