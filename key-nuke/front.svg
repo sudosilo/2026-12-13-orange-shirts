@@ -6,11 +6,24 @@
 <path d="M2100.0 820 A210 210 0 0 1 2520.0 820" fill="none" stroke="#1d2733" stroke-width="26" stroke-linecap="round"/>
 <path d="M2560.0 960 A160 160 0 0 1 2880.0 960" fill="none" stroke="#1d2733" stroke-width="26" stroke-linecap="round"/>
 <path d="M1990.0 1180 A140 140 0 0 1 2270.0 1180" fill="none" stroke="#1d2733" stroke-width="26" stroke-linecap="round"/>
-<path d="M2300.0 3770 L3250.0 3690 L3250.0 4410 L2300.0 4330 Z" fill="#f08c1a" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
-<path d="M2300.0 3770 C2190.0 3770 2190.0 4330 2300.0 4330 C2410.0 4330 2410.0 3770 2300.0 3770 Z" fill="#f08c1a" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
-<path d="M2300.0 3890 C2240.0 3890 2240.0 4210 2300.0 4210 C2360.0 4210 2360.0 3890 2300.0 3890 Z" fill="none" stroke="#1d2733" stroke-width="26" stroke-linejoin="round"/>
-<path d="M1920.0 4005 L2300.0 4005 L2300.0 4095 L1920.0 4095 Z" fill="#1d2733" stroke="#1d2733" stroke-width="0" stroke-linejoin="round"/>
-<path d="M1630.0 3800 L1750.0 3800 Q1950.0 3800 1950.0 4000 L1950.0 4100 Q1950.0 4300 1750.0 4300 L1630.0 4300 Q1430.0 4300 1430.0 4100 L1430.0 4000 Q1430.0 3800 1630.0 3800 Z M1520.0 4050 A70 70 0 1 0 1660.0 4050 A70 70 0 1 0 1520.0 4050 Z" fill="#c8202a" fill-rule="evenodd" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
-<path d="M1780.0 3900 L1780.0 4200" fill="none" stroke="#1d2733" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1350.0 4200 C1290.0 3800 1610.0 3630 1920.0 3690" fill="none" stroke="#1d2733" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M2020 3720 L1885 3758 L1923 3619 Z" fill="#1d2733"/></g></svg>
+<path d="M1110.0 4100 A620 620 0 1 0 2350.0 4100 A620 620 0 1 0 1110.0 4100 Z M1240.0 4100 A490 490 0 1 0 2220.0 4100 A490 490 0 1 0 1240.0 4100 Z" fill="#f08c1a" fill-rule="evenodd" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L1220 4100" fill="none" stroke="#1d2733" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L1220 4100" fill="none" stroke="#f08c1a" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L2240 4100" fill="none" stroke="#1d2733" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L2240 4100" fill="none" stroke="#f08c1a" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L1730 4610" fill="none" stroke="#1d2733" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1730.0 4100 L1730 4610" fill="none" stroke="#f08c1a" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1540.0 4100 A190 190 0 1 0 1920.0 4100 A190 190 0 1 0 1540.0 4100 Z" fill="#c8202a" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
+<path d="M2650.0 4250 A250 250 0 1 0 3150.0 4250 A250 250 0 1 0 2650.0 4250 Z" fill="none" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
+<path d="M2730.0 4250 A170 170 0 1 0 3070.0 4250 A170 170 0 1 0 2730.0 4250 Z" fill="none" stroke="#1d2733" stroke-width="24" stroke-linejoin="round"/>
+<path d="M2649 4105 L2588 4070" fill="none" stroke="#1d2733" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2825 3970 L2807 3902" fill="none" stroke="#1d2733" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3045 3999 L3080 3938" fill="none" stroke="#1d2733" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3180 4175 L3248 4157" fill="none" stroke="#1d2733" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(35 2900.0 4250)">
+<path d="M2870.0 4130 L2930.0 4130 Q2950.0 4130 2950.0 4150 L2950.0 4350 Q2950.0 4370 2930.0 4370 L2870.0 4370 Q2850.0 4370 2850.0 4350 L2850.0 4150 Q2850.0 4130 2870.0 4130 Z" fill="#f08c1a" stroke="#1d2733" stroke-width="24" stroke-linejoin="round"/>
+<path d="M2880.0 3690 L2920.0 3690 Q3070.0 3690 3070.0 3840 L3070.0 3980 Q3070.0 4130 2920.0 4130 L2880.0 4130 Q2730.0 4130 2730.0 3980 L2730.0 3840 Q2730.0 3690 2880.0 3690 Z M2845.0 3830 A55 55 0 1 0 2955.0 3830 A55 55 0 1 0 2845.0 3830 Z" fill="#c8202a" fill-rule="evenodd" stroke="#1d2733" stroke-width="46" stroke-linejoin="round"/>
+<path d="M2810.0 4020 L2990.0 4020" fill="none" stroke="#1d2733" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M2521 3709 A660 660 0 0 1 3460 3901" fill="none" stroke="#1d2733" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3511 3998 L3405 3926 L3524 3871 Z" fill="#1d2733"/></g></svg>

@@ -53,21 +53,33 @@ def press_lines(x, y, r, angles=(-150, -120, -90, -60, -30), ln=110, w=28):
 
 
 def key_parts():
-    """Side view: key in the ignition on the steering column, twist arrow around the key."""
+    """Steering wheel on the left, ignition on the right with the key mid turn and an arrow showing the turn."""
     p = []
-    k = Y + 750
-    # steering column running off to the right, ignition face on its left end
-    p.append(ol(f"M{cx + 50} {k - 280} L{cx + 1000} {k - 360} L{cx + 1000} {k + 360} L{cx + 50} {k + 280} Z", ORANGE))
-    p.append(ol(f"M{cx + 50} {k - 280} C{cx - 60} {k - 280} {cx - 60} {k + 280} {cx + 50} {k + 280} C{cx + 160} {k + 280} {cx + 160} {k - 280} {cx + 50} {k - 280} Z", ORANGE))
-    p.append(ol(f"M{cx + 50} {k - 160} C{cx - 10} {k - 160} {cx - 10} {k + 160} {cx + 50} {k + 160} C{cx + 110} {k + 160} {cx + 110} {k - 160} {cx + 50} {k - 160} Z", "none", 26))
-    # key: bow on the left, blade into the cylinder
-    p.append(ol(f"M{cx - 330} {k - 45} L{cx + 50} {k - 45} L{cx + 50} {k + 45} L{cx - 330} {k + 45} Z", INK, 0))
-    bow = rr(cx - 820, k - 250, cx - 300, k + 250, 200)
-    p.append(f'<path d="{bow} {circ(cx - 660, k, 70)}" fill="{RED}" fill-rule="evenodd" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
-    p.append(line(f"M{cx - 470} {k - 150} L{cx - 470} {k + 150}", 22))
-    # twist arrow wrapping around the bow
-    p.append(line(f"M{cx - 900} {k + 150} C{cx - 960} {k - 250} {cx - 640} {k - 420} {cx - 330} {k - 360}", 34))
-    p.append(arrowhead(cx - 230, k - 330, math.radians(15), 120))
+    # steering wheel
+    wx, wy, R = cx - 520, Y + 800, 620
+    p.append(f'<path d="{circ(wx, wy, R)} {circ(wx, wy, R - 130)}" fill="{ORANGE}" fill-rule="evenodd" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
+    for a_ in (180, 0, 90):
+        t = math.radians(a_)
+        x2, y2 = wx + (R - 110) * math.cos(t), wy + (R - 110) * math.sin(t)
+        p.append(line(f"M{wx} {wy} L{x2:.0f} {y2:.0f}", 150))
+        p.append(line(f"M{wx} {wy} L{x2:.0f} {y2:.0f}", 70, ORANGE))
+    p.append(ol(circ(wx, wy, 190), RED))
+    # ignition: bezel with position ticks
+    ix, iy = cx + 650, Y + 950
+    p.append(ol(circ(ix, iy, 250)))
+    p.append(ol(circ(ix, iy, 170), "none", 24))
+    for a_ in (-150, -105, -60, -15):
+        t = math.radians(a_)
+        w = 34 if a_ == -15 else 24
+        p.append(line(f"M{ix + 290 * math.cos(t):.0f} {iy + 290 * math.sin(t):.0f} L{ix + 360 * math.cos(t):.0f} {iy + 360 * math.sin(t):.0f}", w))
+    # key head standing out of the cylinder, turned toward start
+    p.append(f'<g transform="rotate(35 {ix} {iy})">')
+    p.append(ol(rr(ix - 50, iy - 120, ix + 50, iy + 120, 20), ORANGE, 24))
+    bow = rr(ix - 170, iy - 560, ix + 170, iy - 120, 150)
+    p.append(f'<path d="{bow} {circ(ix, iy - 420, 55)}" fill="{RED}" fill-rule="evenodd" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
+    p.append(line(f"M{ix - 90} {iy - 230} L{ix + 90} {iy - 230}", 22))
+    p.append('</g>')
+    p += arc_arrow(ix, iy, 660, -125, -25)
     return p
 
 
