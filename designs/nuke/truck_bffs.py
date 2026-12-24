@@ -7,20 +7,30 @@ from kit import *
 BLU, YEL = "#2f7fb5", "#f5b81f"
 
 
-def cactus(a, x, y, k, c):
-    g = Art()
-    g.f(join([limb(0, -95, 34, 0, 110, 34.1), stroke(P("M0 40 L-72 40 L-72 -25"), 42), stroke(P("M0 10 L72 10 L72 -60"), 42)]), c)
-    g.f(R(-110, 100, 110, 128, 12), c); a.add(g, x, y - 8 * k, 0, k)
+def cactus(a, c):
+    """Made up truck brand one: winged shield with a saguaro."""
+    for q in (-1, 1):
+        for i, (w, y) in enumerate(((262, -92), (228, -36), (190, 20))):
+            a.o(P(f"M{q*60} {y} L{q*w} {y} L{q*(w-34)} {y+46} L{q*60} {y+46} Z"), "W", 20)
+    sh = "M-128 -150 C-70 -150 -30 -160 0 -182 C30 -160 70 -150 128 -150 L128 10 C128 95 60 145 0 178 C-60 145 -128 95 -128 10 Z"
+    a.o(sh, "W", 30)
+    g = Art(); g.f(P(sh), c); a.add(g, 0, 0, 0, .8)
+    a.f(join([limb(0, -88, 21, 0, 92, 21.1), stroke(P("M0 32 L-46 32 L-46 -18"), 27), stroke(P("M0 6 L46 6 L46 -46"), 27)]), "W")
 
 
-def fish(a, x, y, k, c):
-    g = Art()
-    g.f(join([P("M-125 0 C-80 -85 30 -90 75 -8 L135 -72 C118 -25 118 25 135 72 L75 8 C30 90 -80 85 -125 0 Z")]), c)
-    g.f(C(-65, -16, 15), "W"); g.l("M-22 -44 C2 -16 2 16 -22 44", 13, "W"); a.add(g, x, y, 0, k)
+def fish(a, c):
+    """Made up truck brand two: wide chrome plate with a leaping fish cut into a bar."""
+    hx = "M-190 -122 L190 -122 L258 0 L190 122 L-190 122 L-258 0 Z"
+    a.o(hx, "W", 30)
+    g = Art(); g.f(P("M-184 -96 L184 -96 L240 0 L184 96 L-184 96 L-240 0 Z"), c); a.add(g, 0, 0, 0, .93)
+    f = Art()
+    f.f(P("M-158 6 C-110 -66 10 -78 84 -14 L158 -62 L132 4 L158 66 L84 24 C10 78 -110 72 -158 6 Z"), "W")
+    f.f(C(-96, -8, 13), c); f.l("M-52 -40 C-28 -12 -28 16 -52 44", 13, c); f.l("M-8 0 L62 0", 13, c)
+    a.add(f)
 
 
 def badge(a, x, y, r, glyph, c, w=34):
-    a.o(C(x, y, r), "W", w); a.l(C(x, y, r * .82), w * .4, c); glyph(a, x, y, r / 185, c)
+    g = Art(); glyph(g, c); a.add(g, x, y, 0, r / 185)
 
 
 def dude(c):
@@ -50,11 +60,11 @@ def dude(c):
 def sticker(own, glyph, other):
     """Guy in the truck's own colour on the left with his back to us, stream landing on the rival badge."""
     a = Art()
-    badge(a, 345, -205, 185, glyph, other, 28)
+    badge(a, 352, -205, 178, glyph, other, 28)
     a.o(E(255, -10, 200, 24), YEL, 18)
     d = "M-270 -178 C-130 -205 70 -345 222 -205"
     a.l(d, 58); a.l(d, 30, YEL)
-    for x, y in ((165, -160), (262, -290), (300, -245)): a.f(C(x, y, 23), INK); a.f(C(x, y, 11), YEL)
+    for x, y in ((196, -285), (262, -318), (150, -262)): a.f(C(x, y, 23), INK); a.f(C(x, y, 11), YEL)
     a.add(dude(own), -290, 0, 0, .9)
     return a
 
@@ -80,7 +90,8 @@ def pickup(c, glyph, plate, st):
     for y in (-835, -745, -655): a.l(f"M-470 {y} L470 {y}", 28, "W")
     for s in (-1, 1):
         a.o(C(s * 705, -745, 140), YEL, 34); a.f(op(op(C(s * 705, -745, 100), C(s * 705 + 22, -723, 100), DI), R(s * 705 - 110, -860, s * 705 + 20, -725), IN), "W")
-    badge(a, 0, -765, 190, glyph, c)
+    a.f(R(-330, -890, 330, -600), INK)  # clear the bars behind the emblem
+    badge(a, 0, -755, 205, glyph, c)
     a.o(R(-990, -510, 990, -270, 70), "W", 46, (0, -46, c))
     a.o(R(-370, -560, 370, -200, 40), YEL, 38)
     for x in (-310, 310): a.f(C(x, -505, 16), INK)
