@@ -1,3 +1,5 @@
+2026-12-23, v2026.12.23g. Added eight more to the Nuke series, each with a hand doing the action under the same mushroom cloud: microwave start, toaster lever, garage door remote, TV remote power, car horn, vending machine button, crosswalk button and toilet flush, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors.
+
 2026-12-23, v2026.12.23f. Nuke series now shows a hand doing the action on the switch, pull string, lighter, phone swipe, play button, elevator, red button, doorbell, hand dryer, drinking fountain, water bottle, 87 button and key fob.
 
 2026-12-23, v2026.12.23e. Added seven more to the Nuke series: a hand dryer, a drinking fountain button, a water bottle lid button, the 87 button at the gas pump, a pager going off, a key fob and a ringing red phone, each with an Etsy draft listing, a one dollar design pack and three ink screen print vectors. Key Nuke now shows a steering wheel beside the ignition with the key mid turn and a turn arrow.

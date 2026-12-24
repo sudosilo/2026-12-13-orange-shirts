@@ -700,5 +700,93 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "microwave-nuke",
+    "name": "Microwave Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand pressing start on a microwave underneath. No words.",
+    "folder": "microwave-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "toaster-nuke",
+    "name": "Toaster Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand pushing down the lever on a toaster underneath. No words.",
+    "folder": "toaster-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "garage-nuke",
+    "name": "Garage Door Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a thumb pressing a garage door remote in front of a garage door underneath. No words.",
+    "folder": "garage-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "tvremote-nuke",
+    "name": "TV Remote Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a thumb pressing the power button on a TV remote underneath. No words.",
+    "folder": "tvremote-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "horn-nuke",
+    "name": "Car Horn Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand honking the horn in the middle of a steering wheel underneath. No words.",
+    "folder": "horn-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "vending-nuke",
+    "name": "Vending Machine Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand pressing a vending machine button underneath. No words.",
+    "folder": "vending-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "crosswalk-nuke",
+    "name": "Crosswalk Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand pressing a crosswalk button on a pole underneath. No words.",
+    "folder": "crosswalk-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
+  },
+  {
+    "id": "toilet-nuke",
+    "name": "Toilet Flush Nuke",
+    "stage": "draft",
+    "added": "2026-12-23",
+    "idea": "Same mushroom cloud as Plug Nuke, with a hand pushing down a toilet flush handle underneath. No words.",
+    "folder": "toilet-nuke",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
