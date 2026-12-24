@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24c. Truck BFFs windshield stickers now show a guy in a cap seen from behind, in place of the little truck.
+
 2026-12-24, v2026.12.24b. Added Truck BFFs, two rival trucks in one driveway with giant windshield stickers peeing on each other's logo and plates BF1 and BF2, with an Etsy draft listing, a one dollar design pack and screen print vectors. Took Truck Feud off the shirt list, its files stay in the truck-feud folder.
 
 2026-12-24, v2026.12.24. Added Truck Feud, two rival pickups on leashes peeing in each other's beds while the guy who owns both holds on, no words, four inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.

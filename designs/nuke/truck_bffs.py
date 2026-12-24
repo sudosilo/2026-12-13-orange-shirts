@@ -23,28 +23,39 @@ def badge(a, x, y, r, glyph, c, w=34):
     a.o(C(x, y, r), "W", w); a.l(C(x, y, r * .82), w * .4, c); glyph(a, x, y, r / 185, c)
 
 
-def mini(c):
-    """Little pickup cocking its back wheel, faces left, rear near x=0, ground y=0."""
-    b = Art()
-    body = P("M-600 -120 L-600 -215 C-600 -250 -580 -262 -550 -266 L-455 -276 L-405 -395 C-398 -412 -385 -418 -368 -418 L-262 -418 C-242 -418 -232 -408 -232 -388 L-232 -268 L0 -268 L0 -120 Z")
-    b.o(body, c, 30); b.o("M-412 -282 L-376 -370 L-272 -370 L-272 -282 Z", "W", 20)
-    b.f(R(-590, -148, -10, -112), INK); b.f(C(-150, -112, 82), INK); b.f(C(-570, -205, 20), YEL)
-    a = Art(); a.add(Art().add(b, 505, 85), -505, -85, -11)
-    for x, y in ((-505, -88), (5, -335)):
-        if x > 0: a.l(f"M-150 -200 L{x} {y}", 40)
-        a.f(C(x, y, 88), INK); a.f(C(x, y, 40), "W")
+def dude(c):
+    """Grown man in a cap seen square from behind, hands out of sight in front. Feet at y=0."""
+    a = Art()
+    # elbows out, forearms going round the front
+    for q in (-1, 1): a.o(join([limb(q * 88, -392, 44, q * 158, -282, 36), limb(q * 158, -282, 36, q * 80, -232, 30)]), c, 24)
+    # legs in a wide stance, boots
+    for q in (-1, 1):
+        a.o(f"M{q*4} -230 L{q*104} -230 L{q*138} -34 L{q*52} -34 L{q*4} -150 Z", INK, 16)
+        a.o(R(min(q * 40, q * 160), -46, max(q * 40, q * 160), 0, 18), YEL, 20)
+    for q in (-1, 1): a.l(f"M{q*26} -196 L{q*78} -196 L{q*78} -152 L{q*52} -134 L{q*26} -152 Z", 9, "W")
+    # shirt back
+    a.o("M-60 -446 C-108 -436 -124 -408 -120 -370 L-104 -222 L104 -222 L120 -370 C124 -408 108 -436 60 -446 Z", c, 26)
+    a.l("M-84 -372 C-40 -352 40 -352 84 -372", 13, "W")
+    a.f(R(-100, -238, 100, -212), INK)
+    # neck, ears, hair, cap from the back with its strap gap
+    a.o(R(-48, -500, 48, -424, 10), "W", 20)
+    for q in (-1, 1): a.o(E(q * 80, -528, 18, 26), "W", 18)
+    a.o("M-76 -548 L76 -548 C80 -510 74 -492 60 -480 L-60 -480 C-74 -492 -80 -510 -76 -548 Z", INK, 12)
+    a.o("M-84 -534 C-92 -640 -52 -668 0 -668 C52 -668 92 -640 84 -534 Z", c, 24)
+    a.f(P("M-40 -546 C-40 -602 40 -602 40 -546 Z"), INK); a.l("M-78 -532 L78 -532", 26); a.l("M-76 -532 L76 -532", 12, c)
+    a.f(C(0, -668, 15), INK)
     return a
 
 
 def sticker(own, glyph, other):
-    """Own colour pickup on the left, peeing on the rival badge on the right."""
+    """Guy in the truck's own colour on the left with his back to us, stream landing on the rival badge."""
     a = Art()
-    a.o(E(215, -12, 210, 26), YEL, 20)
-    badge(a, 365, -215, 185, glyph, other, 28)
-    d = "M-150 -150 C-40 -235 110 -250 222 -150"
-    a.l(d, 58); a.l(d, 28, YEL)
-    a.add(mini(own), -60, 0)
-    for x, y in ((120, -275), (175, -330)): a.f(C(x, y, 24), INK); a.f(C(x, y, 11), YEL)
+    badge(a, 345, -205, 185, glyph, other, 28)
+    a.o(E(255, -10, 200, 24), YEL, 18)
+    d = "M-270 -178 C-130 -205 70 -345 222 -205"
+    a.l(d, 58); a.l(d, 30, YEL)
+    for x, y in ((165, -160), (262, -290), (300, -245)): a.f(C(x, y, 23), INK); a.f(C(x, y, 11), YEL)
+    a.add(dude(own), -290, 0, 0, .9)
     return a
 
 
