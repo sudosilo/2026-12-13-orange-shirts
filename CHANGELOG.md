@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24f. Added Do Not Use Ranch Dressing As Lubricant, a knee mill over a shop sign with small print under it, two inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
+
 2026-12-24, v2026.12.24e. Print file links on the site now save with the shirt name plus date and time, so downloads stop piling up as front.png.
 
 2026-12-24, v2026.12.24d. Truck BFFs logos redrawn as proper truck emblems, a winged shield with a cactus and a chrome plate with a fish.

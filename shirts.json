@@ -799,5 +799,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "ranch-lubricant",
+    "name": "Do Not Use Ranch Dressing As Lubricant",
+    "stage": "draft",
+    "added": "2026-12-24",
+    "idea": "Do not use ranch dressing as lubricant. I can't believe we had to make the sign, in small print. Knee mill above that.",
+    "folder": "ranch-lubricant",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
