@@ -832,5 +832,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "code-block",
+    "name": "Code Block",
+    "stage": "draft",
+    "added": "2026-12-24",
+    "idea": "Looks exactly like a chat code block. It says code block at the top and code below that, in a block.",
+    "folder": "code-block",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
