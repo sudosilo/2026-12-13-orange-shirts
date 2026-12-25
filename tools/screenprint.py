@@ -86,9 +86,13 @@ def process(src_svg, out_base):
     doc = se.SVG.parse(src_svg)
     w, h = float(doc.width), float(doc.height)
     acc, thinnest = {}, None
+    separated = 'data-separated="yes"' in raw
 
     def lay(color, shape):
         """Paint order knockout: a new shape clears every other ink under it."""
+        if separated:  # ORANGE PHONE EDIT: art already split into clean ink layers
+            acc[color] = shape
+            return
         for c in list(acc):
             if c != color:
                 acc[c] = skia.Op(acc[c], shape, skia.PathOp.kDifference_PathOp) or skia.Path()

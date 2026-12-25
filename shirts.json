@@ -854,5 +854,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "animals-with-pockets",
+    "name": "Animals With Pockets",
+    "stage": "draft",
+    "added": "2026-12-24",
+    "idea": "All the animals that have pockets, on one shirt.",
+    "folder": "animals-with-pockets",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
