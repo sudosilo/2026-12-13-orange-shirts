@@ -843,5 +843,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "shes-a-hunker",
+    "name": "She's A Hunker",
+    "stage": "draft",
+    "added": "2026-12-24",
+    "idea": "A Canadian goose, and under it says she's a hunker.",
+    "folder": "shes-a-hunker",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

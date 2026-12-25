@@ -1,0 +1,75 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "physical",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": false,
+  "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
+  "title": "She's A Hunker T-Shirt, Funny Canada Goose Shirt, Goose Pun Tee, Honking Goose Shirt, Bird Lover Gift, Gift For Him Or Her",
+  "description": "Front: a Canada goose with a bad attitude, beak wide open, mid honk. Underneath it says SHE'S A HUNKER.\n\nDetails\nUnisex classic fit tee, printed to order.\nThree ink colors, navy, red and goose brown, made for light shirt colors.\nScreen print friendly three color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "canada goose",
+    "goose shirt",
+    "funny goose shirt",
+    "goose pun",
+    "honking goose",
+    "bird pun shirt",
+    "bird lover gift",
+    "silly goose",
+    "canadian humor",
+    "goose gift",
+    "funny animal tee",
+    "gift for him",
+    "gift for her"
+  ],
+  "materials": [
+    "cotton"
+  ],
+  "price": {
+    "amount": 22.0,
+    "currency": "USD"
+  },
+  "quantity": 999,
+  "variations": {
+    "colors": [
+      "White",
+      "Ash",
+      "Natural",
+      "Light Blue",
+      "Sport Grey"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "upcharge": {
+      "2XL": 2.0,
+      "3XL": 3.0
+    }
+  },
+  "print": {
+    "ink": "#1d2733, #c8202a and #9a6a3c",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "shes-a-hunker/front.png",
+      "svg": "shes-a-hunker/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "images": {
+    "preview_page": "index.html",
+    "note": "Mockup photos for the Etsy listing come from the print provider's mockup generator using the PNG file above."
+  },
+  "publish": "Do not publish without the owner's yes. Create as an Etsy draft listing only.",
+  "screen_print_friendly": true
+}

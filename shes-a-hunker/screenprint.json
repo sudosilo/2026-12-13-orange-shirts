@@ -1,0 +1,28 @@
+{
+  "sides": {
+    "front": {
+      "ink_colors": [
+        "#1d2733",
+        "#9a6a3c",
+        "#c8202a"
+      ],
+      "ink_count": 3,
+      "thinnest_line_in": null,
+      "print_size_in": [
+        15.0,
+        18.0
+      ],
+      "issues": []
+    }
+  },
+  "screen_print_friendly": true,
+  "ink_colors": [
+    "#1d2733",
+    "#9a6a3c",
+    "#c8202a"
+  ],
+  "screens_needed": {
+    "front": 3
+  },
+  "summary": "Screen print friendly. 3 ink colors, strokes outlined, shapes merged, overlapping inks knocked out, no gradients or halftones."
+}
