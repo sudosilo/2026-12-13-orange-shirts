@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24l. She's A Hunker goose has a new face, bloodshot side eye, saw tooth beak and tongue out mid honk.
+
 2026-12-24, v2026.12.24k. Added She's A Hunker, a honking Canada goose over the words, three inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
 
 2026-12-24, v2026.12.24j. Added Code Block, a chat code block that says code block at the top and code inside it, three inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
