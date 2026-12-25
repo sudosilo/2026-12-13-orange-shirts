@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24i. Stealth Fighter Motorcycle now has a rider in a helmet and a bright sporty coat who could be anybody, five inks, with the listing, design pack and screen print vectors rebuilt to match.
+
 2026-12-24, v2026.12.24h. Added Stealth Fighter Motorcycle, a crotch rocket crossed with a combat jet flying over traffic, no words, four inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
 
 2026-12-24, v2026.12.24g. Added Okra Wind-Free, an okra with a face saying wow there's no wind today, two inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.

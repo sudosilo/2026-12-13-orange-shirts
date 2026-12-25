@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-24, v2026.12.24h. Added Stealth Fighter Motorcycle, a crotch rocket crossed with a combat jet flying over traffic, no words, four inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
+Latest change. 2026-12-24, v2026.12.24i. Stealth Fighter Motorcycle now has a rider in a helmet and a bright sporty coat who could be anybody, five inks, with the listing, design pack and screen print vectors rebuilt to match.
 
 See CHANGELOG.md for the full history.

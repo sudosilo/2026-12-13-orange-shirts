@@ -5,9 +5,10 @@
         "#1d2733",
         "#2f7de1",
         "#64778c",
-        "#f0782a"
+        "#f0782a",
+        "#ffd023"
       ],
-      "ink_count": 4,
+      "ink_count": 5,
       "thinnest_line_in": null,
       "print_size_in": [
         15.0,
@@ -21,10 +22,11 @@
     "#1d2733",
     "#2f7de1",
     "#64778c",
-    "#f0782a"
+    "#f0782a",
+    "#ffd023"
   ],
   "screens_needed": {
-    "front": 4
+    "front": 5
   },
-  "summary": "Screen print friendly. 4 ink colors, strokes outlined, shapes merged, overlapping inks knocked out, no gradients or halftones."
+  "summary": "Screen print friendly. 5 ink colors, strokes outlined, shapes merged, overlapping inks knocked out, no gradients or halftones."
 }

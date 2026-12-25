@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Stealth fighter motorcycle. A crotch rocket crossed with a combat jet, wings out, flying over traffic. No words.
-Front only, four inks. The bike and cars are modeled as faceted solids, projected, then traced into flat ink shapes."""
+Front only, five inks. A rider in a helmet and bright riding coat, face hidden, could be anybody. The bike, rider and cars are modeled as faceted solids, projected, then traced into flat ink shapes."""
 import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 import cairosvg
@@ -10,8 +10,8 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "stealth-fighter-motorcycle")
 W, H = 4500, 5400
-INKS = {1: "#1d2733", 2: "#64778c", 3: "#2f7de1", 4: "#f0782a"}
-INK, STEEL, BLUE, FIRE, OPEN = 1, 2, 3, 4, 0
+INKS = {1: "#1d2733", 2: "#64778c", 3: "#2f7de1", 4: "#f0782a", 5: "#ffd023"}
+INK, STEEL, BLUE, FIRE, SUN, OPEN = 1, 2, 3, 4, 5, 0
 BIKE = (21, 50, 11, 0)  # bank, camera angle around, camera height angle, picture roll
 V = lambda *a: np.array(a, float)
 
@@ -135,7 +135,68 @@ def bike():
         s.beam((-1.02, .115 * y, .56), (-1.14, .117 * y, .575), .10, "dark", 8, .075)
         s.beam((-1.14, .117 * y, .575), (-1.45, .12 * y, .61), .062, "flame", 8, .085)
         s.beam((-1.45, .12 * y, .61), (-2.55, .13 * y, .74), .085, "flame", 8, .004)
+    rider(s)
     return s
+
+
+def rider(s):
+    """Tucked in behind the windscreen, full face helmet, sporty coat, gloves and boots."""
+    def tube(a, b, r1, r2, mats, n=12):
+        """Limb split along its length, one material per piece."""
+        a, b = V(*a), V(*b)
+        cuts = np.linspace(0, 1, len(mats) + 1)
+        d = (b - a) / np.linalg.norm(b - a)
+        u = np.cross(d, V(0, 0, 1)); u /= np.linalg.norm(u); v = np.cross(d, u)
+        rings = [[a + (b - a) * t + (r1 + (r2 - r1) * t) * (math.cos(q) * u + math.sin(q) * v)
+                  for q in np.arange(n) * 2 * math.pi / n] for t in cuts]
+        s.loft(rings, lambda i, j: mats[min(i, len(mats) - 1)])
+        join()
+    limb = [None, 0]
+    def join():
+        """Give everything added since the last call the current limb number."""
+        if limb[0] is not None:
+            s.faces[limb[1]:] = [(p, m, limb[0]) for p, m, _ in s.faces[limb[1]:]]
+        limb[1] = len(s.faces)
+    def ball(c, rx, ry, rz, mat, pitch=0, n=28, m=18):
+        s.new()
+        cp, sp = math.cos(pitch), math.sin(pitch)
+        def pt(i, j):
+            t, q = math.pi * i / m - math.pi / 2, 2 * math.pi * j / n
+            x, y, z = rx * math.cos(t) * math.cos(q), ry * math.cos(t) * math.sin(q), rz * math.sin(t)
+            return (c[0] + x * cp + z * sp, c[1] + y, c[2] - x * sp + z * cp)
+        for i in range(m):
+            for j in range(n):
+                q = (j + .5) * 360 / n; q = q - 360 if q > 180 else q
+                e = (i + .5) * 180 / m - 90
+                s.add([pt(i, j), pt(i, j + 1), pt(i + 1, j + 1), pt(i + 1, j)], mat(abs(q), e) if callable(mat) else mat)
+        join()
+    # torso
+    N = 16
+    ring = lambda x, z, w, h: [(x + .35 * h * math.sin(t), w * math.cos(t), z + h * math.sin(t)) for t in np.arange(N) * 2 * math.pi / N]
+    st = [(-.50, .80, .11, .08), (-.42, .84, .15, .11), (-.26, .93, .165, .125), (-.16, .98, .175, .13), (-.09, 1.015, .18, .13),
+          (.06, 1.08, .19, .125), (.18, 1.12, .17, .11), (.28, 1.15, .08, .07)]
+    s.loft([ring(*q) for q in st], lambda i, j: ("pants", "coat", "coat", "stripe", "coat", "coat", "coat")[min(i, 6)])
+    for y in (-1, 1):
+        s.new(); limb[:] = [1000 + y, len(s.faces)]
+        ball((.13, .17 * y, 1.09), .10, .09, .095, "sun")
+        tube((.13, .19 * y, 1.08), (.24, .37 * y, .93), .078, .066, ("coat", "stripe", "coat"))
+        ball((.24, .37 * y, .93), .068, .068, .068, "sun", n=16, m=10)
+        tube((.24, .37 * y, .93), (.43, .33 * y, .825), .064, .048, ("coat", "coat", "band"))
+        ball((.455, .325 * y, .82), .066, .052, .052, "stripe", n=14, m=8)
+        limb[0] = 1010 + y
+        tube((-.34, .10 * y, .80), (.06, .285 * y, .755), .105, .080, ("pants", "pants", "stripe", "pants"))
+        ball((.06, .285 * y, .755), .082, .082, .082, "sun", n=16, m=10)
+        tube((.06, .285 * y, .755), (-.34, .315 * y, .60), .074, .056, ("pants", "stripe", "band"))
+        ball((-.31, .325 * y, .565), .125, .052, .055, "fire", n=16, m=8)
+    limb[0] = 1020
+    # helmet, visor across the front, stripe over the crown
+    def shell(q, e):
+        if q < 78 and -14 < e < 30: return "dark"
+        if q < 86 and -22 < e < 38: return "band"
+        if e > 38 and (q < 28 or q > 152): return "stripe"
+        if q >= 152 and e > -10: return "stripe"
+        return "sun" if e > -24 else "fire"
+    ball((.40, 0, 1.285), .185, .140, .155, shell, math.radians(8), 40, 30)
 
 
 def car(s, x, y, mat, van=False):
@@ -168,6 +229,12 @@ def rot(ax, deg):
 
 def tone(mat, l):
     """Pick a flat ink from the facet brightness, zero to one."""
+    if mat == "coat": return SUN if l > .66 else FIRE
+    if mat == "stripe": return BLUE
+    if mat == "sun": return SUN
+    if mat == "fire": return FIRE
+    if mat == "band": return OPEN
+    if mat == "pants": return STEEL if l > .72 else INK
     if mat == "body": return OPEN if l > .93 else STEEL if l > .62 else INK
     if mat in ("wing", "fin"): return STEEL if l > .45 else INK
     if mat == "wingedge": return BLUE
@@ -234,7 +301,7 @@ def layer(canvas, res):
 def trace(canvas, k):
     out = []
     kern = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (max(9 // k, 1) | 1,) * 2)
-    for ink in (STEEL, BLUE, FIRE, INK):  # dark ink last, colors tuck under it so no gaps show
+    for ink in (STEEL, BLUE, FIRE, SUN, INK):  # dark ink last, colors tuck under it so no gaps show
         hexc = INKS[ink]
         m = cv2.morphologyEx((canvas == ink).astype(np.uint8), cv2.MORPH_OPEN, kern)
         if ink != INK:
