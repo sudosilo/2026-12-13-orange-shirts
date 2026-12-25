@@ -1,3 +1,5 @@
+2026-12-24, v2026.12.24m. She's A Hunker mouth is dark inside now, so the only red in the beak is the tongue.
+
 2026-12-24, v2026.12.24l. She's A Hunker goose has a new face, bloodshot side eye, saw tooth beak and tongue out mid honk.
 
 2026-12-24, v2026.12.24k. Added She's A Hunker, a honking Canada goose over the words, three inks, with an Etsy draft listing, a one dollar design pack and screen print vectors.
