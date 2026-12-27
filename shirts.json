@@ -887,5 +887,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "foil-potato",
+    "name": "Foil Potato",
+    "stage": "draft",
+    "added": "2026-12-27",
+    "idea": "Drawing only, no words. A burrito wrapped in tin foil, but the open end is a baked potato with butter, chives and bacon bits. Same food series as the banana dogs.",
+    "folder": "foil-potato",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]

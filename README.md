@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-27, v2026.12.27. Added Banana Peel Dog, drawing only: a banana with its peel pulled down and a hot dog with chili and beans inside, no words, with an Etsy draft listing, a one dollar design pack and four ink screen print vectors.
+Latest change. 2026-12-27, v2026.12.27b. Added Foil Potato, drawing only: a burrito wrapped in tin foil whose open end is a baked potato with butter, chives and bacon bits, no words, with an Etsy draft listing, a one dollar design pack and six ink screen print vectors.
 
 See CHANGELOG.md for the full history.

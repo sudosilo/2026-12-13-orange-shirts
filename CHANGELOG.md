@@ -1,3 +1,5 @@
+2026-12-27, v2026.12.27b. Added Foil Potato, drawing only: a burrito wrapped in tin foil whose open end is a baked potato with butter, chives and bacon bits, no words, with an Etsy draft listing, a one dollar design pack and six ink screen print vectors.
+
 2026-12-27, v2026.12.27. Added Banana Peel Dog, drawing only: a banana with its peel pulled down and a hot dog with chili and beans inside, no words, with an Etsy draft listing, a one dollar design pack and four ink screen print vectors.
 
 2026-12-26, v2026.12.26. Added Banana Chili Dog, drawing only: a banana lying in a hot dog bun heaped with chili and beans, no words, with an Etsy draft listing, a one dollar design pack and four ink screen print vectors.

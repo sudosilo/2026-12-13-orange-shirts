@@ -1,0 +1,34 @@
+{
+  "sides": {
+    "front": {
+      "ink_colors": [
+        "#1d2733",
+        "#4f8f3a",
+        "#a8703f",
+        "#a9b3bc",
+        "#b5432a",
+        "#f4cf5d"
+      ],
+      "ink_count": 6,
+      "thinnest_line_in": 0.112,
+      "print_size_in": [
+        15.0,
+        18.0
+      ],
+      "issues": []
+    }
+  },
+  "screen_print_friendly": true,
+  "ink_colors": [
+    "#1d2733",
+    "#4f8f3a",
+    "#a8703f",
+    "#a9b3bc",
+    "#b5432a",
+    "#f4cf5d"
+  ],
+  "screens_needed": {
+    "front": 6
+  },
+  "summary": "Screen print friendly. 6 ink colors, strokes outlined, shapes merged, overlapping inks knocked out, no gradients or halftones."
+}
