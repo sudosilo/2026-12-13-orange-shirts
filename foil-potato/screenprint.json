@@ -4,13 +4,13 @@
       "ink_colors": [
         "#1d2733",
         "#4f8f3a",
+        "#9aa5af",
         "#a8703f",
-        "#a9b3bc",
-        "#b5432a",
+        "#dde3e8",
         "#f4cf5d"
       ],
       "ink_count": 6,
-      "thinnest_line_in": 0.112,
+      "thinnest_line_in": 0.041,
       "print_size_in": [
         15.0,
         18.0
@@ -22,9 +22,9 @@
   "ink_colors": [
     "#1d2733",
     "#4f8f3a",
+    "#9aa5af",
     "#a8703f",
-    "#a9b3bc",
-    "#b5432a",
+    "#dde3e8",
     "#f4cf5d"
   ],
   "screens_needed": {

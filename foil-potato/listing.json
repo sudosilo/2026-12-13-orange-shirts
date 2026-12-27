@@ -7,7 +7,7 @@
   "is_supply": false,
   "taxonomy_hint": "Clothing > Unisex Adult Clothing > Tops & Tees > T-shirts",
   "title": "Foil Potato T-Shirt, Burrito Baked Potato Shirt, Funny Food Tee, Loaded Potato Gift, Absurd Food Humor Shirt",
-  "description": "Front: a burrito wrapped in tin foil, but the open end is a baked potato with butter, chives and bacon bits. No words.\n\nUnwrap it and find out.\n\nDetails\nUnisex classic fit tee, printed to order.\nSix ink colors, dark navy, foil gray, potato brown, butter yellow, chive green and bacon red, made for light shirt colors.\nScreen print friendly six color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "description": "Front: a burrito wrapped in crinkled tin foil, twisted shut on one end and torn open on the other, where a steaming baked potato sits instead, split open with melting butter, chives and bacon bits. No words.\n\nUnwrap it and find out.\n\nDetails\nUnisex classic fit tee, printed to order.\nSix ink colors, dark navy, foil gray, foil highlight, potato brown, butter yellow and chive green, made for light shirt colors.\nScreen print friendly six color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
   "tags": [
     "foil potato",
     "baked potato shirt",
@@ -53,7 +53,7 @@
     }
   },
   "print": {
-    "ink": "#1d2733, #a9b3bc, #a8703f, #f4cf5d, #4f8f3a and #b5432a",
+    "ink": "#1d2733, #9aa5af, #dde3e8, #a8703f, #f4cf5d and #4f8f3a",
     "dpi": 300,
     "pixels": [
       4500,
