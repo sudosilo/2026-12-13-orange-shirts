@@ -1,3 +1,5 @@
+2026-12-27, v2026.12.27. Added Banana Peel Dog, drawing only: a banana with its peel pulled down and a hot dog with chili and beans inside, no words, with an Etsy draft listing, a one dollar design pack and four ink screen print vectors.
+
 2026-12-26, v2026.12.26. Added Banana Chili Dog, drawing only: a banana lying in a hot dog bun heaped with chili and beans, no words, with an Etsy draft listing, a one dollar design pack and four ink screen print vectors.
 
 2026-12-24, v2026.12.24n. Added Animals With Pockets, thirteen pouched animals each wearing a jeans pocket, four inks, no words, with an Etsy draft listing, a one dollar design pack and screen print vectors.

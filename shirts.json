@@ -876,5 +876,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "banana-peel-dog",
+    "name": "Banana Peel Dog",
+    "stage": "draft",
+    "added": "2026-12-27",
+    "idea": "Drawing only, no words. A banana standing up with its peel pulled down, and inside is a hot dog with chili and beans on top. Companion to Banana Chili Dog.",
+    "folder": "banana-peel-dog",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
