@@ -865,5 +865,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "banana-chili-dog",
+    "name": "Banana Chili Dog",
+    "stage": "draft",
+    "added": "2026-12-26",
+    "idea": "Drawing only, no words. A banana lying in a hot dog bun, heaped with chili and beans.",
+    "folder": "banana-chili-dog",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
