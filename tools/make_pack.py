@@ -44,7 +44,7 @@ def guide_pdf(name, listing, sides, sp=None):
     spots = [f"the {sd} file at " + p.get(sd, {}).get("placement", "front center chest" if sd == "front" else "back upper center") for sd in sides]
     line("Upload the PNG file" + ("s" if len(sides) > 1 else "") + " to your print shop. Place " + " and ".join(spots) + ".")
     inks = sp.get("ink_colors", []) if sp else [p.get("ink", "dark")]
-    line(("The ink colors are " if len(inks) > 1 else "The ink color is ") + ", ".join(inks) + ". It is made for light shirt colors such as white, ash, sport grey, light blue and natural.")
+    line(("The ink colors are " if len(inks) > 1 else "The ink color is ") + ", ".join(inks) + ". It is made for " + p.get("shirts", "light shirt colors such as white, ash, sport grey, light blue and natural") + ".")
     if sp:
         y -= 8
         line("Screen printing", 13, 20, True)
@@ -54,7 +54,7 @@ def guide_pdf(name, listing, sides, sp=None):
         line("The separations folder has one SVG per ink, in black on a transparent background, ready to print as film positives. Each file has the same three registration marks so the screens line up. The file name tells you which ink it is.")
         line("The screen-print folder has vector files where every line is outlined into a solid shape and all shapes are merged into one path per ink color, with overlapping inks knocked out so each screen prints only where its color shows. No gradients, no halftones, no transparency. Give the EPS, PDF or SVG to the printer.")
         for k, v in sp.get("sides", {}).items():
-            line(f"{k}: print area {v['print_size_in'][0]} by {v['print_size_in'][1]} in, thinnest line {v['thinnest_line_in']} in.")
+            line(f"{k}: print area {v['print_size_in'][0]} by {v['print_size_in'][1]} in." if not v["thinnest_line_in"] else f"{k}: print area {v['print_size_in'][0]} by {v['print_size_in'][1]} in, thinnest line {v['thinnest_line_in']} in.")
     y -= 8
     line("Use", 13, 20, True)
     line("You may print this design on shirts for yourself, for gifts, and for your own small runs. Reselling or sharing the design files themselves is not allowed.")

@@ -991,5 +991,83 @@
     "screenprint": true,
     "back": true,
     "bundle": "dime-design-next"
+  },
+  {
+    "id": "blue-screen-door-submarine",
+    "name": "Screen Door Submarine",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a submarine with its screen door standing open and the fish already moving in, sun going down on the water, SCREEN DOOR in window mesh on top and SUBMARINE underneath.",
+    "folder": "blue-screen-door-submarine",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f3ead8",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-cold-soup",
+    "name": "Cold Soup",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a swordsman in a straw hat clearing the whole crowd with one swing while the bowl of soup in his other hand never spills, over a huge red sun, with COLD SOUP on a paper card.",
+    "folder": "blue-cold-soup",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f5f0e4",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-coffee-crust",
+    "name": "Coffee's For Coders, Crust Is For Closers",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a steaming mug of coffee next to a bitten pizza crust over the words COFFEE'S FOR CODERS, CRUST IS FOR CLOSERS.",
+    "folder": "blue-coffee-crust",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f7efdf",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-boaty-mcboat",
+    "name": "Boaty McBoat Game",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a little red boat thrown clean off a wave with its crates and its soup going overboard, BOATY above and McBOAT GAME below in chunky pixel letters.",
+    "folder": "blue-boaty-mcboat",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f7f1e1",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-floor-scrubber",
+    "name": "Floor Scrubber Simulator",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a ride on floor scrubber tearing through the store with bowling pins and groceries in the air, leaving a trail of racing stripes, FLOOR SCRUBBER SIMULATOR underneath.",
+    "folder": "blue-floor-scrubber",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f4efe2",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-ore-hauler",
+    "name": "Ore Hauler",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a neon mining ship burning hard with three chunks of ore swinging on its rope past a faceted asteroid, ORE HAULER in glitched arcade letters.",
+    "folder": "blue-ore-hauler",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#101018",
+    "set": "blue-game-shirts"
   }
 ]

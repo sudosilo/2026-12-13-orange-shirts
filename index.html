@@ -98,7 +98,7 @@ const STAGES = [
   { key:"draft",  label:"Etsy draft" },
   { key:"live",   label:"Listed" }
 ];
-const COLORS = { "White":"#ffffff", "Ash":"#e9e8e3", "Sport Grey":"#c9cacc", "Light Blue":"#c7dcef", "Natural":"#efe6d2" };
+const COLORS = { "White":"#ffffff", "Ash":"#e9e8e3", "Sport Grey":"#c9cacc", "Light Blue":"#c7dcef", "Natural":"#efe6d2", "Black":"#101018" }; // BLUE PHONE EDIT: black for neon prints
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 const label = k => (STAGES.find(s => s.key === k) || STAGES[0]).label;
 let SHIRTS = [], filter = null, color = "White";
@@ -124,7 +124,7 @@ function renderHome() {
   const grid = document.getElementById("grid");
   grid.innerHTML = list.map(s => `
     <div class="card" data-id="${esc(s.id)}">
-      <div class="shirt ${hasArt(s) ? "" : "blank"}">${shirtSVG("front", hasArt(s) ? `${s.folder}/front.png` : "", "#ffffff")}</div>
+      <div class="shirt ${hasArt(s) ? "" : "blank"}">${shirtSVG("front", hasArt(s) ? `${s.folder}/front.png` : "", s.shirt || "#ffffff")}</div>
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
@@ -135,7 +135,10 @@ function renderHome() {
   grid.querySelectorAll(".card").forEach(el => el.onclick = () => { location.hash = el.dataset.id; });
 }
 
+let lastShirt = "";
 async function renderDetail(s) {
+  // BLUE PHONE EDIT: a shirt opens on the color it was drawn for
+  if (lastShirt !== s.id) { lastShirt = s.id; color = s.shirt === "#101018" ? "Black" : s.shirt ? "Natural" : "White"; }
   const d = document.getElementById("detail");
   const idx = STAGES.findIndex(x => x.key === s.stage);
   d.innerHTML = `<button class="back" onclick="location.hash=''">All shirts</button>
