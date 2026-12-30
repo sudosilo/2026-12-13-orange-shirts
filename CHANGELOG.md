@@ -1,3 +1,5 @@
+2026-12-30, v2026.12.30c. Started the Orange game shirt series: one pixel art shirt per video game, each with the game's title and a gag line in one of six layouts (badge, poster, game cartridge, retro screen, road sign, ticket stub), three inks, with an Etsy draft listing, a design pack and screen print vectors. Added Coffee's For Coders, front and back. The first 43 game shirts are in, the rest follow.
+
 2026-12-30, v2026.12.30d. Added four Blue game shirts from the bottom of the game list: Welcome to the Madness, Topo Wars, Topdown Pixeltown and Tanks & Zombies. Drafts, nothing for sale.
 
 2026-12-30, v2026.12.30c. Started the Blue game shirts, a set with full scenes, custom lettering and four flat inks each: Screen Door Submarine, Boaty McBoat Game, Cold Soup, Floor Scrubber Simulator and Ore Hauler, plus Coffee's For Coders, Crust Is For Closers. All drafts, nothing for sale. The board now shows a shirt on the color it was drawn for, and black is a shirt color. The art builds from designs/blue_games.

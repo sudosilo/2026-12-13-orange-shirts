@@ -81,6 +81,7 @@
 <main>
   <section id="home">
     <div class="bundle" id="bundle"></div>
+    <div class="bundle" id="bundle2"></div>
     <div class="board" id="board"></div>
     <div class="grid" id="grid"></div>
   </section>
@@ -128,7 +129,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
-      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
+      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
@@ -254,14 +255,17 @@ async function loadScreen(s) {
   } catch (e) { el.textContent = "Screen print check not run yet."; }
 }
 async function loadBundle() {
-  const el = document.getElementById("bundle");
-  try {
-    const B = await (await fetch("listing.json", { cache:"no-store" })).json();
-    el.innerHTML = `<img src="${esc(B.photos[0])}" alt="Dime Design bundle cover">
-      <div><div class="bt">${esc(B.brand)}, volume ${esc(B.volume)}</div>
-      <div class="bp">${B.designs.length} designs for $${Number(B.price.amount).toFixed(0)}</div>
-      <div class="bd">A dime a design. Every design comes with a 300 DPI PNG, vector SVG and PDF, screen print vectors, one separation per ink, a 3D printable STL and a print guide. Sold as ${B.digital_files.length} download files. ${B.stores && B.stores.etsy ? "" : "Etsy listing not live yet."}</div></div>`;
-  } catch (e) { el.style.display = "none"; }
+  // ORANGE PHONE EDIT: one banner per Dime Design volume
+  for (const [id, file] of [["bundle", "listing.json"], ["bundle2", "listing-vol2.json"]]) {
+    const el = document.getElementById(id);
+    try {
+      const B = await (await fetch(file, { cache:"no-store" })).json();
+      el.innerHTML = `<img src="${esc(B.photos[0])}" alt="Dime Design bundle cover">
+        <div><div class="bt">${esc(B.brand)}, volume ${esc(B.volume)}</div>
+        <div class="bp">${B.designs.length} designs for $${Number(B.price.amount).toFixed(0)}</div>
+        <div class="bd">A dime a design. Every design comes with a 300 DPI PNG, vector SVG and PDF, screen print vectors, one separation per ink, a 3D printable STL and a print guide. Sold as ${B.digital_files.length} download files. ${B.stores && B.stores.etsy ? "" : "Etsy listing not live yet."}</div></div>`;
+    } catch (e) { el.style.display = "none"; }
+  }
 }
 async function loadDigital(s) {
   const el = document.getElementById("digital");

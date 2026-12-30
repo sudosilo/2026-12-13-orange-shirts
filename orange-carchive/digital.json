@@ -1,0 +1,58 @@
+{
+  "status": "bundle_member",
+  "product": "Carchive Game Shirt shirt design files",
+  "price": null,
+  "file": "packs/orange-carchive-design-pack.zip",
+  "includes": [
+    "Front print PNG, 4500 by 5400 pixels, 300 DPI, transparent",
+    "Vector SVG and PDF",
+    "Screen print ready vectors in EPS, PDF and SVG, 3 inks, lines outlined",
+    "One separation SVG per ink with registration marks",
+    "3D printable STL relief plaque, about 100 mm wide",
+    "Print guide PDF"
+  ],
+  "description": "This design is sold only in the Dime Design T shirts bundle, a dime a design. It is design files, not a shirt. Nothing ships.\n\nFront: a pixel art a fan of three playing cards with a sword icon on the front card, on a game cartridge label, with CARCHIVE and the line SHUFFLE UP AND DUEL\nMade for fans of Carchive, an indie browser game.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size.\nScreen print ready vectors in SVG, PDF and EPS, 3 inks, every line outlined, no gradients or halftones.\nOne separation SVG per ink, black on transparent, with registration marks, ready to print as film positives.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement, ink colors and screen count.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, hand the separations to a screen printer, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "carchive shirt",
+    "video game shirt",
+    "gamer gift",
+    "retro game shirt",
+    "cartridge design",
+    "shirt design",
+    "digital download",
+    "screen print file",
+    "svg png pdf",
+    "stl file",
+    "print your own tee",
+    "pixel art shirt"
+  ],
+  "stores": {
+    "itch": "",
+    "gumroad": "",
+    "etsy": ""
+  },
+  "buy_url": "",
+  "publish": "Not listed on its own. Sold inside a Dime Design T shirts bundle listing.",
+  "store": "itch.io",
+  "screen_print_friendly": true,
+  "itch": {
+    "kind": "digital download, not a game",
+    "classification": "Other / Assets",
+    "revenue_share": "set itch.io share to 0% to keep the most"
+  },
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "screen-print/front-screenprint.svg",
+    "screen-print/front-screenprint.pdf",
+    "screen-print/front-screenprint.eps",
+    "separations/front-ink-1-1d2733.svg",
+    "separations/front-ink-2-7a4fbf.svg",
+    "separations/front-ink-3-9aa5af.svg",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Sold inside Dime Design T shirts volume 2. Not sold on its own.",
+  "bundle": "dime-design-vol2"
+}
