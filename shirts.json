@@ -898,5 +898,16 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "caution-meal",
+    "name": "Caution Meal",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "A food warning label. Front: Caution. This meal may cause death. Back: Risk of choking. Risk of diabetes. Risk of, I don't know, the gout.",
+    "folder": "caution-meal",
+    "files": true,
+    "screenprint": true,
+    "back": true
   }
 ]
