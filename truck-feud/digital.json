@@ -38,7 +38,6 @@
   "itch": {
     "kind": "digital download, not a game",
     "classification": "Other / Assets",
-    "pricing": "$1.00 minimum, buyers can pay more",
     "revenue_share": "set itch.io share to 0% to keep the most"
   },
   "screen_print_friendly": true,

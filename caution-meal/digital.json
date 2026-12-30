@@ -1,18 +1,18 @@
 {
-  "status": "draft",
+  "status": "bundle_member",
   "product": "Caution Meal shirt design files",
-  "price": {
-    "amount": 1.0,
-    "currency": "USD"
-  },
+  "price": null,
   "file": "packs/caution-meal-design-pack.zip",
   "includes": [
-    "Front and back print PNGs, 4500 by 5400 pixels, 300 DPI, transparent",
+    "Front print PNG, 4500 by 5400 pixels, 300 DPI, transparent",
+    "Back print PNG, 4500 by 5400 pixels, 300 DPI, transparent",
     "Front and back vector SVG and PDF",
     "Screen print ready vectors in EPS, PDF and SVG, two inks, lines outlined",
+    "One separation SVG per ink with registration marks, 2 per side",
+    "3D printable STL relief plaque, about 100 mm wide",
     "Print guide PDF"
   ],
-  "description": "This is the design only, not a shirt. You get the print ready files for Caution Meal shirt: a food warning label. Front: CAUTION. This meal may cause death. Back: Risk of choking. Risk of diabetes. Risk of, I don't know, the gout. Send the files to any print on demand shop or local screen printer and order your own shirt. The PNGs are 4500 by 5400 pixels at 300 DPI with a transparent background, the size most print shops ask for. SVG and PDF vector files are included for any size. Screen print friendly: two ink colors, every line outlined into solid shapes, ready to burn screens from the EPS, PDF or SVG. A print guide explains placement and ink colors. Instant digital download. For personal use and your own small runs.",
+  "description": "This design is sold only in the Dime Design T shirts bundle, a dime a design. It is design files, not a shirt. Nothing ships.\n\nFront: a yellow caution label with a warning triangle. CAUTION. This meal may cause death.\nBack: a warning label, one row per risk. Risk of choking. Risk of diabetes. Risk of, I don't know, the gout.\n\nFor the person who orders it anyway.\n\nWhat is in the download\nThe front and back print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size.\nScreen print ready vectors in SVG, PDF and EPS, two inks, every line outlined, no gradients or halftones.\nOne separation SVG per ink, black on transparent, with registration marks, ready to print as film positives.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement, ink colors and screen count.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, hand the separations to a screen printer, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
   "tags": [
     "shirt design",
     "svg",
@@ -26,7 +26,8 @@
     "warning sign",
     "funny food",
     "gout",
-    "food humor"
+    "food humor",
+    "stl"
   ],
   "stores": {
     "itch": "",
@@ -34,13 +35,35 @@
     "etsy": ""
   },
   "buy_url": "",
-  "publish": "Do not publish without the owner's yes.",
+  "publish": "Not listed on its own. Sold inside the bundle listing at the repo root.",
   "store": "itch.io",
   "screen_print_friendly": true,
   "itch": {
     "kind": "digital download, not a game",
     "classification": "Other / Assets",
-    "pricing": "$1.00 minimum, buyers can pay more",
     "revenue_share": "set itch.io share to 0% to keep the most"
-  }
+  },
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "screen-print/front-screenprint.svg",
+    "screen-print/front-screenprint.pdf",
+    "screen-print/front-screenprint.eps",
+    "separations/front-ink-1-f2c230.svg",
+    "separations/front-ink-2-1d2733.svg",
+    "3d/front-relief.stl",
+    "back.png",
+    "back.svg",
+    "back.pdf",
+    "screen-print/back-screenprint.svg",
+    "screen-print/back-screenprint.pdf",
+    "screen-print/back-screenprint.eps",
+    "separations/back-ink-1-f2c230.svg",
+    "separations/back-ink-2-1d2733.svg",
+    "3d/back-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Held for the next Dime Design T shirts bundle. Not sold on its own.",
+  "bundle": "dime-design-next"
 }

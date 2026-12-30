@@ -66,6 +66,12 @@
   .match { font-size:12px; font-weight:700; color:var(--live); }
   .remix { align-self:flex-start; border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:8px; padding:6px 12px; font-size:13px; cursor:pointer; }
   .overlap .lcard { border-left:4px solid var(--live); }
+  /* ORANGE PHONE EDIT: Dime Design bundle banner */
+  .bundle { background:var(--card); border:1px solid var(--line); border-left:6px solid var(--accent); border-radius:14px; padding:14px; margin:10px 0 16px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .bundle img { width:150px; height:150px; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
+  .bundle .bt { font-size:20px; font-weight:700; }
+  .bundle .bp { font-size:26px; font-weight:700; color:var(--accent); margin:4px 0; }
+  .bundle .bd { font-size:14px; color:var(--muted); line-height:1.45; max-width:620px; }
 </style>
 <script src="https://2026-10-30-orange-scores.vercel.app/visit.js" defer></script>
 </head>
@@ -74,6 +80,7 @@
 <nav class="tabs"><button class="tab" data-v="">My shirts</button><button class="tab" data-v="library">Library</button></nav>
 <main>
   <section id="home">
+    <div class="bundle" id="bundle"></div>
     <div class="board" id="board"></div>
     <div class="grid" id="grid"></div>
   </section>
@@ -121,7 +128,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
-      ${s.files ? `<span class="pill s-design">Design files $1</span>` : ""}
+      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
@@ -162,11 +169,10 @@ async function renderDetail(s) {
     document.getElementById("listing").innerHTML = `
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <h3 style="margin-top:8px">${esc(L.title)}</h3>
-      <div class="price">$${Number(L.price?.amount || 0).toFixed(2)}</div>
+      <div class="row">${esc(L.sold_as || "")}</div>
       <div class="desc">${esc(L.description)}</div>
       <div class="row">Tags<br>${chips(L.tags)}</div>
-      <div class="row">Colors<br>${chips(L.variations?.colors)}</div>
-      <div class="row">Sizes<br>${chips(L.variations?.sizes)}</div>
+      ${L.pack_contents ? `<div class="row">Files in this design's pack<br>${chips(L.pack_contents)}</div>` : ""}
       <div class="row files">Print files<br>
         <a href="${s.folder}/front.png">front.png</a><a href="${s.folder}/front.svg">front.svg</a>
         <a href="${s.folder}/back.png">back.png</a><a href="${s.folder}/back.svg">back.svg</a>
@@ -244,16 +250,24 @@ async function loadScreen(s) {
         ["eps","pdf","svg"].map(x => `<a href="${s.folder}/${k}-screenprint.${x}">${k}.${x}</a>`).join("")).join("")}</div>`;
   } catch (e) { el.textContent = "Screen print check not run yet."; }
 }
+async function loadBundle() {
+  const el = document.getElementById("bundle");
+  try {
+    const B = await (await fetch("listing.json", { cache:"no-store" })).json();
+    el.innerHTML = `<img src="${esc(B.photos[0])}" alt="Dime Design bundle cover">
+      <div><div class="bt">${esc(B.brand)}, volume ${esc(B.volume)}</div>
+      <div class="bp">${B.designs.length} designs for $${Number(B.price.amount).toFixed(0)}</div>
+      <div class="bd">A dime a design. Every design comes with a 300 DPI PNG, vector SVG and PDF, screen print vectors, one separation per ink, a 3D printable STL and a print guide. Sold as ${B.digital_files.length} download files. ${B.stores && B.stores.etsy ? "" : "Etsy listing not live yet."}</div></div>`;
+  } catch (e) { el.style.display = "none"; }
+}
 async function loadDigital(s) {
   const el = document.getElementById("digital");
   try {
     const D = await (await fetch(`${s.folder}/digital.json`, { cache:"no-store" })).json();
     el.innerHTML = `<span class="pill s-${D.buy_url ? "live" : "draft"}">${D.buy_url ? "On sale" : "Draft for " + esc(D.store || "itch.io") + ", not published"}</span>
       <h3 style="margin-top:8px">${esc(D.product)}</h3>
-      <div class="price">$${Number(D.price.amount).toFixed(2)}</div>
-      <div class="desc">${esc(D.description)}</div>
-      <div class="row">What they get<br>${D.includes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
-      <div class="row">${D.buy_url ? `<a class="remix" style="display:inline-block;text-decoration:none" href="${esc(D.buy_url)}">Buy the files for $${Number(D.price.amount).toFixed(2)}</a>` : "Store link not added yet."}</div>`;
+      <div class="row">${esc(D.sold_as || "")}</div>
+      <div class="row">What they get<br>${D.includes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
   } catch (e) { el.textContent = "Design file listing not found."; }
 }
 function route() {
@@ -268,6 +282,7 @@ function route() {
   window.scrollTo(0, 0);
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { location.hash = t.dataset.v; });
+loadBundle(); // ORANGE PHONE EDIT
 
 Promise.all([
   fetch("shirts.json", { cache:"no-store" }).then(r => r.json()),

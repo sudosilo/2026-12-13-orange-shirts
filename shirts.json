@@ -7,7 +7,8 @@
     "idea": "Front says Embedded Developer. Back says I do most of my work in bed.",
     "folder": "embedded-developer",
     "files": true,
-    "screenprint": true
+    "screenprint": true,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "ketchup-on-ketchup",
@@ -18,7 +19,8 @@
     "folder": "ketchup-on-ketchup",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "urban-camel",
@@ -29,7 +31,8 @@
     "folder": "urban-camel",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "die-in-canada",
@@ -40,7 +43,8 @@
     "folder": "die-in-canada",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "tsa-not-gay",
@@ -51,7 +55,8 @@
     "folder": "tsa-not-gay",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "murphys-slaw",
@@ -62,7 +67,8 @@
     "folder": "murphys-slaw",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "freak-in-the-weights",
@@ -73,7 +79,8 @@
     "folder": "freak-in-the-weights",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "cracked-open",
@@ -84,7 +91,8 @@
     "folder": "cracked-open",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "bad-week-good-idea",
@@ -95,7 +103,8 @@
     "folder": "bad-week-good-idea",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "sweet-spot",
@@ -106,7 +115,8 @@
     "folder": "sweet-spot",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "easy-forget",
@@ -117,7 +127,8 @@
     "folder": "easy-forget",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "inside-the-box",
@@ -128,7 +139,8 @@
     "folder": "inside-the-box",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "max-hp",
@@ -139,7 +151,8 @@
     "folder": "max-hp",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "tshirt-on-my-website",
@@ -150,7 +163,8 @@
     "folder": "tshirt-on-my-website",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "just-name-them",
@@ -161,7 +175,8 @@
     "folder": "just-name-them",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "high-school-beer",
@@ -172,7 +187,8 @@
     "folder": "high-school-beer",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "tiny-galaxy",
@@ -183,7 +199,8 @@
     "folder": "tiny-galaxy",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "backyard-country",
@@ -194,7 +211,8 @@
     "folder": "backyard-country",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "nobody-claimed-fourteen",
@@ -205,7 +223,8 @@
     "folder": "nobody-claimed-fourteen",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "buffalo-buffalo",
@@ -216,7 +235,8 @@
     "folder": "buffalo-buffalo",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "are-we-there-yet",
@@ -227,7 +247,8 @@
     "folder": "are-we-there-yet",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "forced-browsing",
@@ -238,7 +259,8 @@
     "folder": "forced-browsing",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "what-do-you-think",
@@ -249,7 +271,8 @@
     "folder": "what-do-you-think",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "no-rocket-launchers",
@@ -260,7 +283,8 @@
     "folder": "no-rocket-launchers",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "no-platysquids",
@@ -271,7 +295,8 @@
     "folder": "no-platysquids",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "train",
@@ -282,7 +307,8 @@
     "folder": "train",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "bird-walk",
@@ -293,7 +319,8 @@
     "folder": "bird-walk",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "ham-birder",
@@ -304,7 +331,8 @@
     "folder": "ham-birder",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "statistics-back",
@@ -315,7 +343,8 @@
     "folder": "statistics-back",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "rotisserie-merry-go-round",
@@ -334,9 +363,10 @@
     "added": "2026-12-21",
     "idea": "A short USB C cable with a C plug on both ends. USB C to shining C underneath.",
     "folder": "usb-c-to-shining-c",
-    "files": false,
+    "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "oh-really",
@@ -345,9 +375,10 @@
     "added": "2026-12-21",
     "idea": "A sweating person with red skin thinks man, it's hot outside. A broken thermometer in a puddle of red mercury thinks oh really? You don't say...",
     "folder": "oh-really",
-    "files": false,
+    "files": true,
     "screenprint": false,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "one-of-the-worlds",
@@ -358,7 +389,8 @@
     "folder": "one-of-the-worlds",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "one-of-the-worlds-most",
@@ -369,7 +401,8 @@
     "folder": "one-of-the-worlds-most",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "one-of-the-blank",
@@ -380,7 +413,8 @@
     "folder": "one-of-the-blank",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "a-leading-provider-of",
@@ -391,7 +425,8 @@
     "folder": "a-leading-provider-of",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "voted-number-one-by",
@@ -402,7 +437,8 @@
     "folder": "voted-number-one-by",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "trusted-by-blank",
@@ -413,7 +449,8 @@
     "folder": "trusted-by-blank",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "ask-me-about-our",
@@ -424,7 +461,8 @@
     "folder": "ask-me-about-our",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "our-people-are-our",
@@ -435,7 +473,8 @@
     "folder": "our-people-are-our",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "established",
@@ -446,7 +485,8 @@
     "folder": "established",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "award-eligible",
@@ -457,7 +497,8 @@
     "folder": "award-eligible",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "serving-since-earlier",
@@ -468,7 +509,8 @@
     "folder": "serving-since-earlier",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "now-with-technology",
@@ -479,7 +521,8 @@
     "folder": "now-with-technology",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "over-one-customer",
@@ -490,7 +533,8 @@
     "folder": "over-one-customer",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "technically-a-group",
@@ -501,7 +545,8 @@
     "folder": "technically-a-group",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "old-macdonald-url",
@@ -512,7 +557,8 @@
     "folder": "old-macdonald-url",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "plug-nuke",
@@ -523,7 +569,8 @@
     "folder": "plug-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "switch-nuke",
@@ -534,7 +581,8 @@
     "folder": "switch-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "bulb-nuke",
@@ -545,7 +593,8 @@
     "folder": "bulb-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "key-nuke",
@@ -556,7 +605,8 @@
     "folder": "key-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "lighter-nuke",
@@ -567,7 +617,8 @@
     "folder": "lighter-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "answer-nuke",
@@ -578,7 +629,8 @@
     "folder": "answer-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "play-nuke",
@@ -589,7 +641,8 @@
     "folder": "play-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "elevator-nuke",
@@ -600,7 +653,8 @@
     "folder": "elevator-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "not-a-nuke",
@@ -611,7 +665,8 @@
     "folder": "not-a-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "doorbell-nuke",
@@ -622,7 +677,8 @@
     "folder": "doorbell-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "dryer-nuke",
@@ -633,7 +689,8 @@
     "folder": "dryer-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "fountain-nuke",
@@ -644,7 +701,8 @@
     "folder": "fountain-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "canteen-nuke",
@@ -655,7 +713,8 @@
     "folder": "canteen-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "fuel-nuke",
@@ -666,7 +725,8 @@
     "folder": "fuel-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "pager-nuke",
@@ -677,7 +737,8 @@
     "folder": "pager-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "fob-nuke",
@@ -688,7 +749,8 @@
     "folder": "fob-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "redphone-nuke",
@@ -699,7 +761,8 @@
     "folder": "redphone-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "microwave-nuke",
@@ -710,7 +773,8 @@
     "folder": "microwave-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "toaster-nuke",
@@ -721,7 +785,8 @@
     "folder": "toaster-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "garage-nuke",
@@ -732,7 +797,8 @@
     "folder": "garage-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "tvremote-nuke",
@@ -743,7 +809,8 @@
     "folder": "tvremote-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "horn-nuke",
@@ -754,7 +821,8 @@
     "folder": "horn-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "vending-nuke",
@@ -765,7 +833,8 @@
     "folder": "vending-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "crosswalk-nuke",
@@ -776,7 +845,8 @@
     "folder": "crosswalk-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "toilet-nuke",
@@ -787,7 +857,8 @@
     "folder": "toilet-nuke",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "truck-bffs",
@@ -798,7 +869,8 @@
     "folder": "truck-bffs",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "ranch-lubricant",
@@ -809,7 +881,8 @@
     "folder": "ranch-lubricant",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "okra-wind-free",
@@ -820,7 +893,8 @@
     "folder": "okra-wind-free",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "stealth-fighter-motorcycle",
@@ -831,7 +905,8 @@
     "folder": "stealth-fighter-motorcycle",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "code-block",
@@ -842,7 +917,8 @@
     "folder": "code-block",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "shes-a-hunker",
@@ -853,7 +929,8 @@
     "folder": "shes-a-hunker",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "animals-with-pockets",
@@ -864,7 +941,8 @@
     "folder": "animals-with-pockets",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "banana-chili-dog",
@@ -875,7 +953,8 @@
     "folder": "banana-chili-dog",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "banana-peel-dog",
@@ -886,7 +965,8 @@
     "folder": "banana-peel-dog",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-vol1"
   },
   {
     "id": "foil-potato",
@@ -897,7 +977,8 @@
     "folder": "foil-potato",
     "files": true,
     "screenprint": true,
-    "back": false
+    "back": false,
+    "bundle": "dime-design-next"
   },
   {
     "id": "caution-meal",
@@ -908,6 +989,7 @@
     "folder": "caution-meal",
     "files": true,
     "screenprint": true,
-    "back": true
+    "back": true,
+    "bundle": "dime-design-next"
   }
 ]

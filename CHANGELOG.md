@@ -1,3 +1,5 @@
+2026-12-30, v2026.12.30b. Started Dime Design T shirts: the first 80 designs are sold together as one digital download bundle for $8, a dime a design, with its listing.json at the repo root, four download parts under 20 MB each, a contents PDF and three listing photos in bundles. Single design prices are gone. Every design pack now also has a 300 DPI PNG, one separation SVG per ink with registration marks and a 3D printable STL relief plaque. Foil Potato and Caution Meal wait for the next bundle.
+
 2026-12-30, v2026.12.30. Added Caution Meal, a food warning label front and back, two inks: CAUTION, this meal may cause death on the front, and risk of choking, risk of diabetes, risk of, I don't know, the gout on the back, with an Etsy draft listing, a one dollar design pack and screen print vectors.
 
 2026-12-27, v2026.12.27c. Redrew Foil Potato: crinkled foil with shine, a proper twisted end, a torn open end, steam rising off the potato, melting butter and cleaner toppings, with the listing, design pack and six ink screen print vectors updated to match.
