@@ -21,10 +21,10 @@ WHERE = {"badge": "in a round badge", "poster": "as a poster", "cartridge": "on 
          "screen": "on a retro game screen", "sign": "on a diamond road sign", "ticket": "on a ticket stub"}
 
 
-def sprites():
+def sprites(kind="batch"):
     out = {}
     for n in range(1, 5):
-        p = os.path.join(ROOT, "designs", "game_sprites", f"batch{n}.py")
+        p = os.path.join(ROOT, "designs", "game_sprites", f"{kind}{n}.py")
         s = importlib.util.spec_from_file_location(f"b{n}", p)
         m = importlib.util.module_from_spec(s)
         s.loader.exec_module(m)
@@ -60,7 +60,7 @@ def listing_for(folder, name, desc_lines, tags, inks, sides, bundle):
     title = f"{name} Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL, Print Your Own Tee"
     if len(title) > 140:
         title = f"{name} Shirt Design, Digital Download, Screen Print PNG SVG PDF STL"
-    sold = "Sold inside Dime Design T shirts volume 2. Not sold on its own." if bundle == "dime-design-vol2" else "Held for the next Dime Design T shirts bundle. Not sold on its own."
+    sold = f"Sold inside Dime Design T shirts volume {bundle[-1]}. Not sold on its own." if bundle in ("dime-design-vol2", "dime-design-vol3") else "Held for the next Dime Design T shirts bundle. Not sold on its own."
     L = {"status": "bundle_member", "marketplace": "etsy", "listing_type": "download", "type": "digital",
          "who_made": "i_did", "when_made": "made_to_order", "is_supply": True,
          "taxonomy_hint": "Craft Supplies and Tools, digital design files for shirts", "design_name": name,
@@ -115,7 +115,7 @@ def set_bundle(folder, bundle):
         p = os.path.join(ROOT, folder, f)
         d = json.load(open(p))
         d["bundle"] = bundle
-        d["sold_as"] = "Sold inside Dime Design T shirts volume 2. Not sold on its own." if bundle == "dime-design-vol2" else d.get("sold_as")
+        d["sold_as"] = f"Sold inside Dime Design T shirts volume {bundle[-1]}. Not sold on its own." if bundle in ("dime-design-vol2", "dime-design-vol3") else d.get("sold_as")
         json.dump(d, open(p, "w"), indent=2)
 
 
@@ -132,6 +132,18 @@ def game(k, sp, spr):
     return finish(folder, sp["name"], desc, tags, idea, bundle, ["front"])
 
 
+def extra(sp, spr):
+    """ORANGE PHONE EDIT: the 41 new volume 3 shirts, not tied to a game."""
+    folder = sp["id"]
+    t = nice(sp["title"])
+    sp = dict(sp, name=t)
+    gamekit.render(sp, spr, os.path.join(ROOT, folder))
+    desc = [f"Front: a pixel art {sp['brief']}, {WHERE[sp['layout']]}, with {sp['title']} and the line {sp['tagline']}"]
+    tags = [tagify(t + " shirt"), "funny shirt", "gift idea", "retro pixel shirt", tagify(sp["layout"] + " design")]
+    idea = f"{t}. A pixel art {sp['brief']}, {WHERE[sp['layout']]}, with the line {sp['tagline']}"
+    return finish(folder, t, desc, tags, idea, "dime-design-vol3", ["front"])
+
+
 def coffee():
     import coffee_for_coders
     os.makedirs(coffee_for_coders.OUT, exist_ok=True)
@@ -146,7 +158,18 @@ def coffee():
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "coffee":
+    if sys.argv[1] == "extra":
+        import extra_specs
+        SP, S = sprites("extra"), extra_specs.specs()
+        for k in range(int(sys.argv[2]), min(int(sys.argv[3]), len(S))):
+            r = extra(S[k], SP[S[k]["game"]])
+            print(k, S[k]["game"], r["summary"][:60])
+    elif sys.argv[1] == "vol3":
+        S = json.load(open(os.path.join(ROOT, "shirts.json")))
+        for x in S:
+            if x.get("bundle") == "dime-design-next" and x["id"].startswith(PREFIX):
+                set_bundle(x["id"], "dime-design-vol3")
+    elif sys.argv[1] == "coffee":
         print(json.dumps(coffee()["summary"]))
         for f in ("foil-potato", "caution-meal"):
             set_bundle(f, "dime-design-vol2")

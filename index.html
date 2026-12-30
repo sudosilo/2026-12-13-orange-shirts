@@ -82,6 +82,7 @@
   <section id="home">
     <div class="bundle" id="bundle"></div>
     <div class="bundle" id="bundle2"></div>
+    <div class="bundle" id="bundle3"></div>
     <div class="board" id="board"></div>
     <div class="grid" id="grid"></div>
   </section>
@@ -129,7 +130,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
-      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
+      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle === "dime-design-vol3" ? `<span class="pill s-design">In Dime Design volume 3</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
@@ -256,7 +257,7 @@ async function loadScreen(s) {
 }
 async function loadBundle() {
   // ORANGE PHONE EDIT: one banner per Dime Design volume
-  for (const [id, file] of [["bundle", "listing.json"], ["bundle2", "listing-vol2.json"]]) {
+  for (const [id, file] of [["bundle", "listing.json"], ["bundle2", "listing-vol2.json"], ["bundle3", "listing-vol3.json"]]) {
     const el = document.getElementById(id);
     try {
       const B = await (await fetch(file, { cache:"no-store" })).json();

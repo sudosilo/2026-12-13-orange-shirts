@@ -22,7 +22,9 @@ VOL_BLURB = {
     1: "The designs run from mushroom clouds set off by everyday buttons to food warning labels, puns, pixel art and fake corporate slogans.",
     2: "Most of the designs are chunky pixel art shirts for a run of indie browser video games, each with the game's title and a gag line, set as badges, posters, game cartridges, retro screens, road signs and ticket stubs. The rest are a foil wrapped baked potato, a caution meal warning label and Coffee's For Coders.",
 }
-VOL_TAG = {1: "mushroom cloud", 2: "video game shirt"}
+VOL_BLURB[3] = ("Half of the designs are chunky pixel art shirts for indie browser video games, each with the game's title and a gag line. "
+                "The other half are new pixel art gag shirts about coding, field tech work, desert life, naps, food and gaming habits.")
+VOL_TAG = {1: "mushroom cloud", 2: "video game shirt", 3: "pixel art shirt"}
 
 
 def font(size):
