@@ -1,3 +1,5 @@
+2026-12-30, v2026.12.30d. Added four Blue game shirts from the bottom of the game list: Welcome to the Madness, Topo Wars, Topdown Pixeltown and Tanks & Zombies. Drafts, nothing for sale.
+
 2026-12-30, v2026.12.30c. Started the Blue game shirts, a set with full scenes, custom lettering and four flat inks each: Screen Door Submarine, Boaty McBoat Game, Cold Soup, Floor Scrubber Simulator and Ore Hauler, plus Coffee's For Coders, Crust Is For Closers. All drafts, nothing for sale. The board now shows a shirt on the color it was drawn for, and black is a shirt color. The art builds from designs/blue_games.
 
 2026-12-30, v2026.12.30b. Started Dime Design T shirts: the first 80 designs are sold together as one digital download bundle for $8, a dime a design, with its listing.json at the repo root, four download parts under 20 MB each, a contents PDF and three listing photos in bundles. Single design prices are gone. Every design pack now also has a 300 DPI PNG, one separation SVG per ink with registration marks and a 3D printable STL relief plaque. Foil Potato and Caution Meal wait for the next bundle.

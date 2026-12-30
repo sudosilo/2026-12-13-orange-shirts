@@ -1,0 +1,45 @@
+{
+  "status": "draft",
+  "design_name": "Welcome to the Madness",
+  "title": "Welcome to the Madness Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL",
+  "description": "This is a set of design files, not a shirt. Nothing ships.\n\nFront: a flaming wok with noodles, broccoli and carrots flying out of it under a rail of order tickets, WELCOME TO THE on a red ribbon and a shaky MADNESS below.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF.\nScreen print ready vectors in SVG, PDF and EPS, four inks, no gradients.\nOne separation SVG per ink with registration marks.\nA 3D printable STL relief plaque of the art.\nA print guide PDF.\n\nMade for white, natural, light grey shirts.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "chef shirt",
+    "line cook shirt",
+    "kitchen humor",
+    "noodle shirt",
+    "restaurant worker gift",
+    "shirt design",
+    "digital download",
+    "screen print file",
+    "svg png pdf",
+    "video game shirt"
+  ],
+  "price": null,
+  "publish": "Draft. Not for sale yet.",
+  "screen_print_friendly": true,
+  "marketplace": "etsy",
+  "listing_type": "download",
+  "type": "digital",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": true,
+  "digital_files": [
+    "packs/blue-welcome-to-the-madness-design-pack.zip"
+  ],
+  "print": {
+    "ink": "#1f1d2b, #3c8c46, #e23a24, #f7b52f",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "shirts": "white, natural, light grey shirts",
+    "front": {
+      "png": "blue-welcome-to-the-madness/front.png",
+      "svg": "blue-welcome-to-the-madness/front.svg",
+      "placement": "front center chest"
+    }
+  }
+}

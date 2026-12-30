@@ -1,0 +1,45 @@
+{
+  "status": "draft",
+  "design_name": "Topo Wars",
+  "title": "Topo Wars Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL",
+  "description": "This is a set of design files, not a shirt. Nothing ships.\n\nFront: blue and red armies fighting over a real looking contour map with two peaks, a river and a road, flags on both commanders, TOPO WARS underneath with contour lines running through the letters.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF.\nScreen print ready vectors in SVG, PDF and EPS, four inks, no gradients.\nOne separation SVG per ink with registration marks.\nA 3D printable STL relief plaque of the art.\nA print guide PDF.\n\nMade for natural, white, light grey shirts.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "map shirt",
+    "topographic map shirt",
+    "strategy game shirt",
+    "wargamer gift",
+    "cartography shirt",
+    "shirt design",
+    "digital download",
+    "screen print file",
+    "svg png pdf",
+    "video game shirt"
+  ],
+  "price": null,
+  "publish": "Draft. Not for sale yet.",
+  "screen_print_friendly": true,
+  "marketplace": "etsy",
+  "listing_type": "download",
+  "type": "digital",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": true,
+  "digital_files": [
+    "packs/blue-topo-wars-design-pack.zip"
+  ],
+  "print": {
+    "ink": "#17293a, #2674c8, #8fae5d, #e2452d",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "shirts": "natural, white, light grey shirts",
+    "front": {
+      "png": "blue-topo-wars/front.png",
+      "svg": "blue-topo-wars/front.svg",
+      "placement": "front center chest"
+    }
+  }
+}

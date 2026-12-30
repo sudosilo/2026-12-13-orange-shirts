@@ -1,0 +1,38 @@
+{
+  "status": "draft",
+  "design_name": "Welcome to the Madness",
+  "title": "Welcome to the Madness Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL",
+  "description": "This is a set of design files, not a shirt. Nothing ships.\n\nFront: a flaming wok with noodles, broccoli and carrots flying out of it under a rail of order tickets, WELCOME TO THE on a red ribbon and a shaky MADNESS below.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF.\nScreen print ready vectors in SVG, PDF and EPS, four inks, no gradients.\nOne separation SVG per ink with registration marks.\nA 3D printable STL relief plaque of the art.\nA print guide PDF.\n\nMade for white, natural, light grey shirts.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "chef shirt",
+    "line cook shirt",
+    "kitchen humor",
+    "noodle shirt",
+    "restaurant worker gift",
+    "shirt design",
+    "digital download",
+    "screen print file",
+    "svg png pdf",
+    "video game shirt"
+  ],
+  "price": null,
+  "publish": "Draft. Not for sale yet.",
+  "screen_print_friendly": true,
+  "store": "itch.io",
+  "product": "Welcome to the Madness shirt design files",
+  "file": "packs/blue-welcome-to-the-madness-design-pack.zip",
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "screen-print/front-screenprint.svg",
+    "screen-print/front-screenprint.pdf",
+    "screen-print/front-screenprint.eps",
+    "separations/front-ink-1-1f1d2b.svg",
+    "separations/front-ink-2-e23a24.svg",
+    "separations/front-ink-3-3c8c46.svg",
+    "separations/front-ink-4-f7b52f.svg",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ]
+}

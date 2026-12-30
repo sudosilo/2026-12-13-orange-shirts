@@ -1069,5 +1069,31 @@
     "back": false,
     "shirt": "#101018",
     "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-welcome-to-the-madness",
+    "name": "Welcome to the Madness",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a flaming wok with noodles, broccoli and carrots flying out of it under a rail of order tickets, WELCOME TO THE on a red ribbon and a shaky MADNESS below.",
+    "folder": "blue-welcome-to-the-madness",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f6f0e2",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-topo-wars",
+    "name": "Topo Wars",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: blue and red armies fighting over a real looking contour map with two peaks, a river and a road, flags on both commanders, TOPO WARS underneath with contour lines running through the letters.",
+    "folder": "blue-topo-wars",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f1ead6",
+    "set": "blue-game-shirts"
   }
 ]
