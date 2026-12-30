@@ -1,3 +1,5 @@
+2026-12-30, v2026.12.30d. Finished the Orange game shirt series, 116 shirts, one per video game, and started Dime Design T shirts volume 2: 80 designs for $8 (Foil Potato, Caution Meal, Coffee's For Coders and the first 77 game shirts) with listing-vol2.json at the repo root, two download parts under 20 MB, a contents PDF and three listing photos in bundles. The other 39 game shirts wait for the next bundle. The preview page shows a banner for each volume.
+
 2026-12-30, v2026.12.30c. Started the Orange game shirt series: one pixel art shirt per video game, each with the game's title and a gag line in one of six layouts (badge, poster, game cartridge, retro screen, road sign, ticket stub), three inks, with an Etsy draft listing, a design pack and screen print vectors. Added Coffee's For Coders, front and back. The first 43 game shirts are in, the rest follow.
 
 2026-12-30, v2026.12.30d. Added four Blue game shirts from the bottom of the game list: Welcome to the Madness, Topo Wars, Topdown Pixeltown and Tanks & Zombies. Drafts, nothing for sale.
