@@ -236,7 +236,7 @@ class Art:
             if d: o.append(f'<path d="{"".join(d)}" fill="{c}" fill-rule="evenodd"/>')
         b = f'<rect width="{W * K}" height="{H * K}" fill="{bg}"/>' if bg else ""
         return (f'<svg xmlns="http://www.w3.org/2000/svg" data-separated="yes" width="{W * K}" height="{H * K}" viewBox="0 0 {W * K} {H * K}">'
-                f"<title>{title}</title>{b}{''.join(o)}</svg>")
+                f"<title>{title.replace("&", "&amp;")}</title>{b}{''.join(o)}</svg>")
 
     def bounds(self):
         b = np.array([g.bounds for g in self.ink.values() if not g.is_empty]); return b[:, 0].min(), b[:, 1].min(), b[:, 2].max(), b[:, 3].max()

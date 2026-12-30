@@ -1095,5 +1095,31 @@
     "back": false,
     "shirt": "#f1ead6",
     "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-tanks-and-zombies",
+    "name": "Tanks & Zombies",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a little green tank with its driver popped out of the hatch firing on a crowd of zombies in the desert, the sun watching in sunglasses, a sign that says LAST GAS EVER, TANKS on top and & ZOMBIES underneath.",
+    "folder": "blue-tanks-and-zombies",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#eef3f6",
+    "set": "blue-game-shirts"
+  },
+  {
+    "id": "blue-topdown-pixeltown",
+    "name": "Topdown Pixeltown",
+    "stage": "draft",
+    "added": "2026-12-30",
+    "idea": "Game shirt, Blue set. Front: a whole pixel town seen from above in the shape of a heart, with farms, roads, traffic, rooftops and a river, TOPDOWN PIXELTOWN underneath in pixel letters.",
+    "folder": "blue-topdown-pixeltown",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "shirt": "#f2ead9",
+    "set": "blue-game-shirts"
   }
 ]
