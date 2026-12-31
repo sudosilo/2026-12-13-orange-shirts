@@ -6,7 +6,7 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-31, v2026.12.31d. Added two pickle shirts, Cucumber With Life Experience and Pickle Jet, an airliner with a pickle for a fuselage and no words.
+Latest change. 2026-12-31, v2026.12.31f. Added ten pixel art shirts for newer games and apps, from Cat Mosaic to Dog Vanish, each with an Etsy draft listing and a design pack.
 
 Made by. Every shirt in shirts.json carries made_by (like Orange Claude, Blue Claude, or Not recorded), made_on (YYYY-MM-DD), made_source and made_note, plus redrawn_by, redrawn_on, redrawn_source and redrawn_note after a redraw. When you add a shirt, set made_by to your phone color and Claude, made_on to today, made_source to recorded when added, and made_note to a short line on who added it, and mark the commit with your phone, like ORANGE PHONE EDIT. A shirt that has no made_by yet gets one from the git history when you run python3 -I tools/made_by.py, which names a maker only from a phone marker and never guesses.
 

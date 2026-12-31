@@ -779,6 +779,76 @@
    "rows": [
     "2026-11-16-orange-zion"
    ]
+  },
+  {
+   "shirt": "orange-cat-mosaic",
+   "game": "Cat Mosaic",
+   "rows": [
+    "2026-12-19-orange-catmosaic"
+   ]
+  },
+  {
+   "shirt": "orange-tv-wall",
+   "game": "TV Wall",
+   "rows": [
+    "2026-12-19-orange-tvwall"
+   ]
+  },
+  {
+   "shirt": "orange-prism-wall",
+   "game": "Prism Wall",
+   "rows": [
+    "2026-12-21-orange-prismwall"
+   ]
+  },
+  {
+   "shirt": "orange-dry-cleaner",
+   "game": "Dry Cleaner",
+   "rows": [
+    "2026-12-30-purple-dry-cleaner"
+   ]
+  },
+  {
+   "shirt": "orange-pawn-shop",
+   "game": "Pawn Shop",
+   "rows": [
+    "2026-12-30-purple-pawn-shop"
+   ]
+  },
+  {
+   "shirt": "orange-pullup",
+   "game": "Pullup",
+   "rows": [
+    "2026-12-30-purple-pullup"
+   ]
+  },
+  {
+   "shirt": "orange-broadside",
+   "game": "Broadside",
+   "rows": [
+    "2026-12-17-blue-broadside"
+   ]
+  },
+  {
+   "shirt": "orange-plc-3d",
+   "game": "PLC 3D",
+   "rows": [
+    "2026-12-15-orange-plc3d"
+   ]
+  },
+  {
+   "shirt": "orange-hmi-sim",
+   "game": "HMI Sim",
+   "rows": [
+    "2026-12-16-orange-hmisim"
+   ]
+  },
+  {
+   "shirt": "orange-dog-vanish",
+   "game": "Dog Vanish",
+   "rows": [
+    "2026-12-19-blue-dogvanish"
+   ]
   }
  ]
 }

@@ -147,6 +147,19 @@ def extra(sp, spr):
     return finish(folder, t, desc, tags, idea, "dime-design-vol3", ["front"])
 
 
+def newgame(sp, spr):
+    """ORANGE PHONE EDIT: Dec 31 batch, games and apps built after the first game series. Held for the next bundle."""
+    folder = sp["id"]
+    t = sp["nice"]
+    sp = dict(sp, name=t + " Shirt")
+    gamekit.render(sp, spr, os.path.join(ROOT, folder))
+    desc = [f"Front: a pixel art {sp['brief']}, {WHERE[sp['layout']]}, with {sp['title']} and the line {sp['tagline']}",
+            f"Made for fans of {t}, an indie {sp['kind']}."]
+    tags = [tagify(t + " shirt"), "video game shirt", "gamer gift", "retro game shirt", tagify(sp["layout"] + " design")]
+    idea = f"{t} shirt. A pixel art {sp['brief']}, {WHERE[sp['layout']]}, with the line {sp['tagline']}"
+    return finish(folder, sp["name"], desc, tags, idea, "dime-design-next", ["front"])
+
+
 def coffee():
     import coffee_for_coders
     os.makedirs(coffee_for_coders.OUT, exist_ok=True)
@@ -161,7 +174,19 @@ def coffee():
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "extra":
+    if sys.argv[1] == "new":
+        import game_specs_new
+        S = game_specs_new.specs()
+        s_ = importlib.util.spec_from_file_location("new1", os.path.join(ROOT, "designs", "game_sprites", "new1.py"))
+        m_ = importlib.util.module_from_spec(s_)
+        s_.loader.exec_module(m_)
+        only = sys.argv[2:]
+        for sp in S:
+            if only and sp["game"] not in only:
+                continue
+            r = newgame(sp, m_.SPRITES[sp["game"]])
+            print(sp["game"], r["summary"][:60])
+    elif sys.argv[1] == "extra":
         import extra_specs
         SP, S = sprites("extra"), extra_specs.specs()
         for k in range(int(sys.argv[2]), min(int(sys.argv[3]), len(S))):
