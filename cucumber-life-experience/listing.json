@@ -1,0 +1,68 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "download",
+  "type": "digital",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": true,
+  "taxonomy_hint": "Craft Supplies and Tools, digital design files for shirts",
+  "design_name": "Cucumber With Life Experience",
+  "title": "Cucumber With Life Experience Shirt Design, Funny Pickle, Digital Download, PNG SVG PDF STL, Print Your Own Tee",
+  "description": "Front: a tired pickle with heavy eyelids and two sets of bags under its eyes, holding a steaming mug of coffee, with JUST A CUCUMBER over WITH LIFE EXPERIENCE.\n\nEvery pickle was a fresh cucumber once. Then it sat in a jar for a while and learned some things.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size, every letter outlined.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement and ink colors.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "pickle shirt",
+    "funny pickle",
+    "cucumber",
+    "pickle lover gift",
+    "coffee shirt",
+    "tired shirt",
+    "life experience",
+    "funny food shirt",
+    "shirt design",
+    "digital download",
+    "svg png pdf",
+    "stl file",
+    "print your own tee"
+  ],
+  "price": null,
+  "quantity": 999,
+  "shipping": {
+    "required": false,
+    "note": "Instant digital download. Nothing ships."
+  },
+  "digital_files": [
+    "packs/cucumber-life-experience-design-pack.zip"
+  ],
+  "print": {
+    "ink": "#1f2a1c, #5f8f34 and #b8d47a",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "cucumber-life-experience/front.png",
+      "svg": "cucumber-life-experience/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "logo_included": false,
+  "images": {
+    "preview_page": "index.html",
+    "note": "Listing photos can be shirt mockups made from the PNG above, with a line saying the buyer gets the files, not a shirt."
+  },
+  "publish": "Staged draft only. Etsy is on hold, nothing is listed anywhere. Waits for the next Dime Design bundle.",
+  "screen_print_friendly": false,
+  "screen_print_note": "Three flat inks, no gradients, but strokes are not outlined into separations yet.",
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Waits for the next Dime Design T shirts bundle. Not sold on its own.",
+  "bundle": null
+}

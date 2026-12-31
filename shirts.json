@@ -4558,5 +4558,35 @@
     "made_source": "build script marker",
     "made_note": "Commit 2b64031 on Dec 31, 2026 added a build script marked ORANGE PHONE EDIT.",
     "made_commit": "2b64031"
+  },
+  {
+    "id": "cucumber-life-experience",
+    "name": "Cucumber With Life Experience",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "A pickle is just a cucumber with life experience. A tired pickle with heavy eyelids and bags under its eyes holding a steaming mug of coffee, JUST A CUCUMBER over WITH LIFE EXPERIENCE.",
+    "folder": "cucumber-life-experience",
+    "files": true,
+    "screenprint": false,
+    "back": false,
+    "made_by": "Orange Claude",
+    "made_on": "2026-12-31",
+    "made_source": "recorded when added",
+    "made_note": "Added by Orange Claude on Dec 31, 2026, build script designs/pickle_shirts.py, commit marked ORANGE PHONE EDIT."
+  },
+  {
+    "id": "pickle-jet",
+    "name": "Pickle Jet",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Drawing only, no words. An airliner whose fuselage is a pickle: bumpy green body with portholes, silver wings and tail, the stem nub as the nose cone and an engine whose intake is a pickle slice, with speed lines behind.",
+    "folder": "pickle-jet",
+    "files": true,
+    "screenprint": false,
+    "back": false,
+    "made_by": "Orange Claude",
+    "made_on": "2026-12-31",
+    "made_source": "recorded when added",
+    "made_note": "Added by Orange Claude on Dec 31, 2026, build script designs/pickle_shirts.py, commit marked ORANGE PHONE EDIT."
   }
 ]

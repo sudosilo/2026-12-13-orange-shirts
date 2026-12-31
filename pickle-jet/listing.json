@@ -1,0 +1,68 @@
+{
+  "status": "draft",
+  "marketplace": "etsy",
+  "listing_type": "download",
+  "type": "digital",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": true,
+  "taxonomy_hint": "Craft Supplies and Tools, digital design files for shirts",
+  "design_name": "Pickle Jet",
+  "title": "Pickle Jet Shirt Design, Airplane With A Pickle Fuselage, No Words, Digital Download, PNG SVG PDF STL, Print Your Own Tee",
+  "description": "Front: an airliner whose whole fuselage is a bumpy green pickle, with silver wings and tail, a row of portholes, the pickle's stem nub as the nose cone and an engine whose intake is a pickle slice, speed lines behind. Drawing only, no words.\n\nCleared for takeoff, extra crunchy. For pilots, plane spotters and anyone who has ever been in a pickle at thirty thousand feet.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size, every letter outlined.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement and ink colors.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "pickle shirt",
+    "airplane shirt",
+    "pickle jet",
+    "funny airplane",
+    "aviation gift",
+    "pilot gift",
+    "plane spotter",
+    "funny food shirt",
+    "no words shirt",
+    "shirt design",
+    "digital download",
+    "svg png pdf",
+    "print your own tee"
+  ],
+  "price": null,
+  "quantity": 999,
+  "shipping": {
+    "required": false,
+    "note": "Instant digital download. Nothing ships."
+  },
+  "digital_files": [
+    "packs/pickle-jet-design-pack.zip"
+  ],
+  "print": {
+    "ink": "#1f2a1c, #5f8f34, #b8d47a and #a9b7c2",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "pickle-jet/front.png",
+      "svg": "pickle-jet/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "logo_included": false,
+  "images": {
+    "preview_page": "index.html",
+    "note": "Listing photos can be shirt mockups made from the PNG above, with a line saying the buyer gets the files, not a shirt."
+  },
+  "publish": "Staged draft only. Etsy is on hold, nothing is listed anywhere. Waits for the next Dime Design bundle.",
+  "screen_print_friendly": false,
+  "screen_print_note": "Four flat inks, no gradients, but strokes are not outlined into separations yet.",
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Waits for the next Dime Design T shirts bundle. Not sold on its own.",
+  "bundle": null
+}

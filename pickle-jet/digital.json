@@ -1,0 +1,51 @@
+{
+  "status": "draft",
+  "store": "itch.io",
+  "product": "Pickle Jet shirt design files",
+  "price": null,
+  "file": "packs/pickle-jet-design-pack.zip",
+  "includes": [
+    "Front print PNG, 4500 by 5400 pixels, 300 DPI, transparent",
+    "Front vector SVG and PDF",
+    "3D printable STL relief plaque, about 100 mm wide",
+    "Print guide PDF"
+  ],
+  "description": "Front: an airliner whose whole fuselage is a bumpy green pickle, with silver wings and tail, a row of portholes, the pickle's stem nub as the nose cone and an engine whose intake is a pickle slice, speed lines behind. Drawing only, no words.\n\nCleared for takeoff, extra crunchy. For pilots, plane spotters and anyone who has ever been in a pickle at thirty thousand feet.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size, every letter outlined.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement and ink colors.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "pickle shirt",
+    "airplane shirt",
+    "pickle jet",
+    "funny airplane",
+    "aviation gift",
+    "pilot gift",
+    "plane spotter",
+    "funny food shirt",
+    "no words shirt",
+    "shirt design",
+    "digital download",
+    "svg png pdf",
+    "print your own tee"
+  ],
+  "stores": {
+    "itch": "",
+    "gumroad": "",
+    "etsy": ""
+  },
+  "buy_url": "",
+  "itch": {
+    "kind": "digital download, not a game",
+    "classification": "Other / Assets",
+    "revenue_share": "set itch.io share to 0% to keep the most"
+  },
+  "screen_print_friendly": false,
+  "publish": "Not listed anywhere. Waits for the next Dime Design bundle.",
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Waits for the next Dime Design T shirts bundle. Not sold on its own.",
+  "bundle": null
+}
