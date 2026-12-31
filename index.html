@@ -75,6 +75,11 @@
   /* ORANGE PHONE EDIT: made-by log, which Claude made each shirt and when */
   .made { font-size:12px; color:var(--muted); line-height:1.4; }
   .madeby { font-size:13px; color:var(--muted); margin:-6px 0 12px; line-height:1.5; }
+  /* ORANGE PHONE EDIT: free shirt design with each game */
+  .freebox { border-left:6px solid var(--live); }
+  .freebox .dl { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .freebox .dl a { display:inline-block; border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:10px; padding:9px 14px; font-size:14px; font-weight:600; text-decoration:none; }
+  .freebox .prices { margin-top:10px; font-size:14px; line-height:1.6; }
 </style>
 <script src="https://2026-10-30-orange-scores.vercel.app/visit.js" defer></script>
 </head>
@@ -108,6 +113,9 @@ const COLORS = { "White":"#ffffff", "Ash":"#e9e8e3", "Sport Grey":"#c9cacc", "Li
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 const label = k => (STAGES.find(s => s.key === k) || STAGES[0]).label;
 let SHIRTS = [], filter = null, color = "White";
+// ORANGE PHONE EDIT: free-with-game.json says which game each shirt design comes free with. mohave.wtf reads the same file.
+let FREE = {}, PRICING = { single_design_usd:1, pack_name:"One Dime Design", pack_designs:80, pack_usd:8 };
+const freeGame = s => FREE[s.id] || "";
 // ORANGE PHONE EDIT: made-by log. Fields come from shirts.json (made_by, made_on, made_note, redrawn_*), filled by tools/made_by.py or by the session that adds the shirt.
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const niceDay = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ""); return m ? `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}` : ""; };
@@ -148,6 +156,7 @@ function renderHome() {
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
       <div class="made">${esc(madeLine(s))}</div>
+      ${freeGame(s) ? `<span class="pill s-live">Free with ${esc(freeGame(s))}</span>` : ""}
       ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle === "dime-design-vol3" ? `<span class="pill s-design">In Dime Design volume 3</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
@@ -171,11 +180,13 @@ async function renderDetail(s) {
       <div class="side"><h2>Front</h2><div class="shirt">${shirtSVG("front", `${s.folder}/front.png`, COLORS[color])}</div></div>
       ${s.back === false ? "" : `<div class="side"><h2>Back</h2><div class="shirt">${shirtSVG("back", `${s.folder}/back.png`, COLORS[color])}</div></div>`}
     </div>` : ""}
+    ${hasArt(s) ? freePanel(s) : ""}
     <section class="panel" id="listing">${hasArt(s) ? "Loading listing" : "Design not made yet."}</section>
     ${s.folder && s.stage !== "idea" ? `<section class="panel" id="screen">Checking screen print</section>` : ""}
     ${s.files ? `<section class="panel" id="digital">Loading design files</section>` : ""}
     <section class="panel overlap"><h3>Already out there</h3>${(() => { const o = overlapsFor(s); return o.length ? `<div class="lib">${o.map(x => libCard(x.e, x.s, "Remix " + x.e.title + " into " + s.name)).join("")}</div>` : `<div class="idea">No overlap found in the library.</div>`; })()}</section>`;
   wireRemix(d);
+  wireFree(s);
   if (s.files) loadDigital(s);
   if (s.folder && s.stage !== "idea") loadScreen(s);
   if (!hasArt(s)) return;
@@ -297,6 +308,33 @@ async function loadDigital(s) {
       <div class="row">What they get<br>${D.includes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
   } catch (e) { el.textContent = "Design file listing not found."; }
 }
+// ORANGE PHONE EDIT: free print-ready design files, free with the game, priced on their own and in the pack
+function freePanel(s) {
+  const g = freeGame(s), P = PRICING;
+  const files = [["front.png", "Front art PNG, 4500 by 5400, 300 DPI, clear background"], ["front.svg", "Front art SVG"]];
+  if (s.screenprint) files.push(["front-screenprint.svg", "Screen print SVG"], ["front-screenprint.pdf", "Screen print PDF"]);
+  return `<section class="panel freebox" id="free">
+    <h3>${g ? `Free with ${esc(g)}` : "Print-ready design files"}</h3>
+    <div class="desc">${g ? `Get ${esc(g)} and this shirt design comes with it, free. ` : ""}Take these files to any screen printer or print on demand shop and have the shirt printed. For personal use.</div>
+    <div class="prices">${g ? `Free with the game.<br>` : ""}On its own: $${P.single_design_usd}.<br>${esc(P.pack_name)} pack: ${P.pack_designs} designs for $${P.pack_usd}, a dime a design.</div>
+    <div class="dl" data-folder="${esc(s.folder)}">${files.map(([f, t]) => `<a href="${esc(s.folder)}/${f}" data-file="${f}">${esc(t)}</a>`).join("")}<span id="freeback"></span></div>
+  </section>`;
+}
+function wireFree(s) {
+  const box = document.querySelector("#free .dl");
+  if (!box) return;
+  const name = file => { const d = new Date(), z = n => String(n).padStart(2, "0"), dot = file.lastIndexOf(".");
+    return `${s.id}-${file.slice(0, dot)}-v${d.getFullYear()}${z(d.getMonth() + 1)}${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}${z(d.getSeconds())}${file.slice(dot)}`; };
+  const wire = a => { a.download = name(a.dataset.file); a.addEventListener("click", () => { a.download = name(a.dataset.file); }); };
+  box.querySelectorAll("a").forEach(wire);
+  if (s.back === false) return;
+  fetch(`${s.folder}/back.png`, { method:"HEAD", cache:"no-store" }).then(r => {
+    if (!r.ok) return;
+    const slot = document.getElementById("freeback"); if (!slot) return;
+    slot.outerHTML = `<a href="${esc(s.folder)}/back.png" data-file="back.png">Back art PNG</a><a href="${esc(s.folder)}/back.svg" data-file="back.svg">Back art SVG</a>`;
+    box.querySelectorAll('a[data-file^="back"]').forEach(wire);
+  }).catch(() => {});
+}
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const s = SHIRTS.find(x => x.id === h);
@@ -313,8 +351,11 @@ loadBundle(); // ORANGE PHONE EDIT
 
 Promise.all([
   fetch("shirts.json", { cache:"no-store" }).then(r => r.json()),
-  fetch("library.json", { cache:"no-store" }).then(r => r.json()).catch(() => [])
-]).then(([list, lib]) => {
+  fetch("library.json", { cache:"no-store" }).then(r => r.json()).catch(() => []),
+  fetch("free-with-game.json", { cache:"no-store" }).then(r => r.json()).catch(() => ({})) // ORANGE PHONE EDIT
+]).then(([list, lib, free]) => {
+  (free.games || []).forEach(e => { FREE[e.shirt] = e.game; });
+  if (free.pricing) PRICING = free.pricing;
   SHIRTS = list.slice().sort((a, b) => String(b.added).localeCompare(String(a.added)));
   LIB = lib;
   window.onhashchange = route; route();

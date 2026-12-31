@@ -1,0 +1,784 @@
+{
+ "note": "Which game each shirt design comes free with, and the row names that game has on mohave.wtf. mohave.wtf reads this file to put a free shirt link beside each game. Add a line here when a new game shirt is made.",
+ "pricing": {
+  "single_design_usd": 1,
+  "pack_name": "One Dime Design",
+  "pack_designs": 80,
+  "pack_usd": 8
+ },
+ "games": [
+  {
+   "shirt": "blue-screen-door-submarine",
+   "game": "Screen Door Submarine",
+   "rows": []
+  },
+  {
+   "shirt": "blue-cold-soup",
+   "game": "Cold Soup",
+   "rows": []
+  },
+  {
+   "shirt": "blue-boaty-mcboat",
+   "game": "Boaty McBoat",
+   "rows": []
+  },
+  {
+   "shirt": "blue-floor-scrubber",
+   "game": "Floor Scrubber Simulator",
+   "rows": [
+    "Floor Scrubber Simulator"
+   ]
+  },
+  {
+   "shirt": "blue-ore-hauler",
+   "game": "Ore Hauler",
+   "rows": []
+  },
+  {
+   "shirt": "blue-welcome-to-the-madness",
+   "game": "Welcome to the Madness",
+   "rows": []
+  },
+  {
+   "shirt": "blue-topo-wars",
+   "game": "Topo Wars",
+   "rows": []
+  },
+  {
+   "shirt": "blue-tanks-and-zombies",
+   "game": "Tanks & Zombies",
+   "rows": []
+  },
+  {
+   "shirt": "blue-topdown-pixeltown",
+   "game": "Topdown Pixeltown",
+   "rows": [
+    "topdown-pixeltown"
+   ]
+  },
+  {
+   "shirt": "orange-a-canticle-for-pajamastan",
+   "game": "A Canticle for Pajamastan",
+   "rows": [
+    "a-canticle-for-pajamastan"
+   ]
+  },
+  {
+   "shirt": "orange-aisle-kitchen",
+   "game": "Aisle Kitchen",
+   "rows": [
+    "2026-12-16-blue-aislekitchen"
+   ]
+  },
+  {
+   "shirt": "orange-aliens-win",
+   "game": "Aliens Win",
+   "rows": [
+    "aliens-win"
+   ]
+  },
+  {
+   "shirt": "orange-ascend",
+   "game": "Ascend",
+   "rows": [
+    "ascend",
+    "Ascend"
+   ]
+  },
+  {
+   "shirt": "orange-balloon-bay",
+   "game": "Balloon Bay",
+   "rows": [
+    "2026-11-28-orange-balloondrop"
+   ]
+  },
+  {
+   "shirt": "orange-band-tees",
+   "game": "Band Tees",
+   "rows": [
+    "2026-12-19-orange-bandtees"
+   ]
+  },
+  {
+   "shirt": "orange-bay-duel",
+   "game": "Bay Duel",
+   "rows": [
+    "2026-12-07-blue-bayduel"
+   ]
+  },
+  {
+   "shirt": "orange-bean-blast",
+   "game": "Bean Blast",
+   "rows": [
+    "2026-12-11-blue-beanblast"
+   ]
+  },
+  {
+   "shirt": "orange-bee-wars",
+   "game": "Bee Wars",
+   "rows": [
+    "beewars"
+   ]
+  },
+  {
+   "shirt": "orange-beesim",
+   "game": "Beesim",
+   "rows": [
+    "beesim-green"
+   ]
+  },
+  {
+   "shirt": "orange-bingo-night",
+   "game": "Bingo Night",
+   "rows": [
+    "2026-11-26-orange-bingo"
+   ]
+  },
+  {
+   "shirt": "orange-birdixel",
+   "game": "Birdixel",
+   "rows": [
+    "birdix"
+   ]
+  },
+  {
+   "shirt": "orange-blue-belt",
+   "game": "Blue Belt",
+   "rows": [
+    "2026-12-18-blue-bluebelt"
+   ]
+  },
+  {
+   "shirt": "orange-boarding",
+   "game": "Boarding",
+   "rows": [
+    "2026-12-18-orange-boarding"
+   ]
+  },
+  {
+   "shirt": "orange-boaty-mcboat",
+   "game": "Boaty McBoat",
+   "rows": [
+    "2026-12-26-green-boaty-mcboat"
+   ]
+  },
+  {
+   "shirt": "orange-bot-warehouse",
+   "game": "Bot Warehouse",
+   "rows": [
+    "2026-12-12-orange-botwarehouse"
+   ]
+  },
+  {
+   "shirt": "orange-buffet-tycoon",
+   "game": "Buffet Tycoon",
+   "rows": [
+    "buffet-tycoon",
+    "2026-11-28-green-buffet-tycoon"
+   ]
+  },
+  {
+   "shirt": "orange-carchive",
+   "game": "Carchive",
+   "rows": [
+    "carchive"
+   ]
+  },
+  {
+   "shirt": "orange-cipher-wars",
+   "game": "Cipher Wars",
+   "rows": [
+    "cipher-wars-v3"
+   ]
+  },
+  {
+   "shirt": "orange-city-seek",
+   "game": "City Seek",
+   "rows": [
+    "city-seek"
+   ]
+  },
+  {
+   "shirt": "orange-clutch-cable-studios",
+   "game": "Clutch Cable Studios",
+   "rows": [
+    "2026-12-19-orange-clutchcable"
+   ]
+  },
+  {
+   "shirt": "orange-cockpit-racer",
+   "game": "Cockpit Racer",
+   "rows": [
+    "cockpit-racer"
+   ]
+  },
+  {
+   "shirt": "orange-coffee-kit",
+   "game": "Coffee Kit",
+   "rows": [
+    "coffeekit1"
+   ]
+  },
+  {
+   "shirt": "orange-cold-soup",
+   "game": "Cold Soup",
+   "rows": [
+    "2026-12-24-blue-coldsoup"
+   ]
+  },
+  {
+   "shirt": "orange-desktop-98-scavenger",
+   "game": "Desktop 98 Scavenger",
+   "rows": [
+    "2026-12-26-green-win98-scavenger"
+   ]
+  },
+  {
+   "shirt": "orange-downhill-skiing",
+   "game": "Downhill Skiing",
+   "rows": [
+    "2026-12-26-green-downhill-skiing"
+   ]
+  },
+  {
+   "shirt": "orange-drive-thru-dental",
+   "game": "Drive Thru Dental",
+   "rows": [
+    "2026-11-05-drive-thru-dental"
+   ]
+  },
+  {
+   "shirt": "orange-edmia",
+   "game": "Edmia",
+   "rows": [
+    "edmia",
+    "EDMIA"
+   ]
+  },
+  {
+   "shirt": "orange-fairing",
+   "game": "Fairing",
+   "rows": [
+    "2026-12-06-orange-fairing",
+    "FAIRING"
+   ]
+  },
+  {
+   "shirt": "orange-family-tree",
+   "game": "Family Tree",
+   "rows": [
+    "2026-11-27-blue-familytree"
+   ]
+  },
+  {
+   "shirt": "orange-fart-man",
+   "game": "Fart Man",
+   "rows": [
+    "2026-12-09-blue-fartman"
+   ]
+  },
+  {
+   "shirt": "orange-fashionocalypse",
+   "game": "Fashionocalypse",
+   "rows": [
+    "fashionocalypse"
+   ]
+  },
+  {
+   "shirt": "orange-fence-builder",
+   "game": "Fence Builder",
+   "rows": [
+    "2026-12-24-orange-fencebuilder"
+   ]
+  },
+  {
+   "shirt": "orange-field-dispatch",
+   "game": "Field Dispatch",
+   "rows": [
+    "2026-11-04-field-dispatch"
+   ]
+  },
+  {
+   "shirt": "orange-finger-lifting-champion",
+   "game": "Finger Lifting Champion",
+   "rows": [
+    "2026-12-11-orange-fingerlift"
+   ]
+  },
+  {
+   "shirt": "orange-fleet-command",
+   "game": "Fleet Command",
+   "rows": [
+    "2026-12-17-orange-battleship"
+   ]
+  },
+  {
+   "shirt": "orange-floor-scrubber",
+   "game": "Floor Scrubber",
+   "rows": [
+    "2026-12-21-orange-floorscrubber"
+   ]
+  },
+  {
+   "shirt": "orange-fogwarren",
+   "game": "Fogwarren",
+   "rows": [
+    "fogwarren-vx"
+   ]
+  },
+  {
+   "shirt": "orange-ghostwing",
+   "game": "Ghostwing",
+   "rows": [
+    "2026-11-26-green-ghostwing"
+   ]
+  },
+  {
+   "shirt": "orange-gladhand-dockyard",
+   "game": "Gladhand Dockyard",
+   "rows": [
+    "gladhand-dockyard",
+    "Gladhand Dockyard"
+   ]
+  },
+  {
+   "shirt": "orange-glitter-mixer",
+   "game": "Glitter Mixer",
+   "rows": [
+    "2026-12-11-blue-glittermixer"
+   ]
+  },
+  {
+   "shirt": "orange-highway",
+   "game": "Highway",
+   "rows": [
+    "2026-12-11-orange-highway"
+   ]
+  },
+  {
+   "shirt": "orange-hopper",
+   "game": "Hopper",
+   "rows": [
+    "2026-11-25-green-hopper"
+   ]
+  },
+  {
+   "shirt": "orange-inkrunner",
+   "game": "Inkrunner",
+   "rows": [
+    "inkrunner"
+   ]
+  },
+  {
+   "shirt": "orange-irrigation",
+   "game": "Irrigation",
+   "rows": [
+    "2026-12-24-orange-irrigation"
+   ]
+  },
+  {
+   "shirt": "orange-just-five-more",
+   "game": "Just Five More",
+   "rows": [
+    "2026-11-19-blue-just-five-more"
+   ]
+  },
+  {
+   "shirt": "orange-lartte",
+   "game": "Lartte",
+   "rows": [
+    "lartte"
+   ]
+  },
+  {
+   "shirt": "orange-lawn-mower",
+   "game": "Lawn Mower",
+   "rows": [
+    "2026-12-21-blue-lawnmower"
+   ]
+  },
+  {
+   "shirt": "orange-legs-last",
+   "game": "Legs Last",
+   "rows": [
+    "2026-12-21-purple-legs-last"
+   ]
+  },
+  {
+   "shirt": "orange-life-cells",
+   "game": "Life Cells",
+   "rows": [
+    "2026-12-18-orange-lifecells"
+   ]
+  },
+  {
+   "shirt": "orange-lob-hill",
+   "game": "Lob Hill",
+   "rows": [
+    "2026-11-25-purple-lobhill"
+   ]
+  },
+  {
+   "shirt": "orange-lumbricus",
+   "game": "Lumbricus",
+   "rows": [
+    "2026-11-27-orange-lumbricus"
+   ]
+  },
+  {
+   "shirt": "orange-mail-ionaire",
+   "game": "Mail-ionaire",
+   "rows": [
+    "mail-ionaire"
+   ]
+  },
+  {
+   "shirt": "orange-mill-ionaire",
+   "game": "Mill-ionaire",
+   "rows": [
+    "mill-ionaire",
+    "Mill-ionaire"
+   ]
+  },
+  {
+   "shirt": "orange-mobbyhill",
+   "game": "Mobbyhill",
+   "rows": [
+    "mobbyhill",
+    "MobbyHill"
+   ]
+  },
+  {
+   "shirt": "orange-muster",
+   "game": "Muster",
+   "rows": [
+    "2026-12-10-green-muster"
+   ]
+  },
+  {
+   "shirt": "orange-orange-sports-ball",
+   "game": "Orange Sports Ball",
+   "rows": [
+    "2026-12-22-green-orange-sports-ball"
+   ]
+  },
+  {
+   "shirt": "orange-order-sim",
+   "game": "Order Sim",
+   "rows": [
+    "ordersim"
+   ]
+  },
+  {
+   "shirt": "orange-ore-hauler",
+   "game": "Ore Hauler",
+   "rows": [
+    "2026-12-11-orange-orehauler"
+   ]
+  },
+  {
+   "shirt": "orange-packet-baron",
+   "game": "Packet Baron",
+   "rows": [
+    "Packet Baron"
+   ]
+  },
+  {
+   "shirt": "orange-pajamastan-avionics",
+   "game": "Pajamastan Avionics",
+   "rows": [
+    "2026-12-20-orange-pajamastan-avionics"
+   ]
+  },
+  {
+   "shirt": "orange-pixel-coop-farm",
+   "game": "Pixel Coop Farm",
+   "rows": [
+    "pixelcoop-farm"
+   ]
+  },
+  {
+   "shirt": "orange-press-run",
+   "game": "Press Run",
+   "rows": [
+    "2026-12-13-orange-pressrun"
+   ]
+  },
+  {
+   "shirt": "orange-pressure-washer",
+   "game": "Pressure Washer",
+   "rows": [
+    "2026-12-21-blue-pressurewasher"
+   ]
+  },
+  {
+   "shirt": "orange-rack-rot",
+   "game": "Rack Rot",
+   "rows": [
+    "2026-12-11-orange-rack-rot"
+   ]
+  },
+  {
+   "shirt": "orange-raineurysm",
+   "game": "Raineurysm",
+   "rows": [
+    "raineurysm",
+    "Raineurysm"
+   ]
+  },
+  {
+   "shirt": "orange-retail-therapy",
+   "game": "Retail Therapy",
+   "rows": [
+    "2026-12-11-orange-retailtherapy"
+   ]
+  },
+  {
+   "shirt": "orange-rivertown",
+   "game": "Rivertown",
+   "rows": [
+    "2026-12-26-orange-rivertown"
+   ]
+  },
+  {
+   "shirt": "orange-robo-shipper",
+   "game": "Robo Shipper",
+   "rows": [
+    "2026-12-12-orange-roboshipper"
+   ]
+  },
+  {
+   "shirt": "orange-rocketbench",
+   "game": "Rocketbench",
+   "rows": [
+    "2026-11-26-orange-rocketbench"
+   ]
+  },
+  {
+   "shirt": "orange-rogue-rail",
+   "game": "Rogue Rail",
+   "rows": [
+    "rogue-rail"
+   ]
+  },
+  {
+   "shirt": "orange-scope-control",
+   "game": "Scope Control",
+   "rows": [
+    "2026-12-02-purple-scopecontrol"
+   ]
+  },
+  {
+   "shirt": "orange-scorpion-supper",
+   "game": "Scorpion Supper",
+   "rows": [
+    "scorpion-supper"
+   ]
+  },
+  {
+   "shirt": "orange-screen-door-submarine",
+   "game": "Screen Door Submarine",
+   "rows": [
+    "2026-12-27-blue-screendoorsubmarine"
+   ]
+  },
+  {
+   "shirt": "orange-shadowlode",
+   "game": "Shadowlode",
+   "rows": [
+    "2026-12-20-blue-shadowlode"
+   ]
+  },
+  {
+   "shirt": "orange-shirt-strip",
+   "game": "Shirt Strip",
+   "rows": [
+    "2026-12-24-orange-shirtstrip"
+   ]
+  },
+  {
+   "shirt": "orange-simon-says",
+   "game": "Simon Says",
+   "rows": [
+    "2026-12-22-purple-simon-says"
+   ]
+  },
+  {
+   "shirt": "orange-skwiggle",
+   "game": "Skwiggle",
+   "rows": [
+    "skwiggle"
+   ]
+  },
+  {
+   "shirt": "orange-sky-flow",
+   "game": "Sky Flow",
+   "rows": [
+    "skyflow-orange",
+    "Sky Flow"
+   ]
+  },
+  {
+   "shirt": "orange-sky-freight",
+   "game": "Sky Freight",
+   "rows": [
+    "2026-12-09-green-skyfreight"
+   ]
+  },
+  {
+   "shirt": "orange-snowball",
+   "game": "Snowball",
+   "rows": [
+    "2026-12-13-blue-snowball"
+   ]
+  },
+  {
+   "shirt": "orange-snug-wars",
+   "game": "Snug Wars",
+   "rows": [
+    "snug-wars"
+   ]
+  },
+  {
+   "shirt": "orange-soda-shelf",
+   "game": "Soda Shelf",
+   "rows": [
+    "2026-11-27-purple-sodashelf"
+   ]
+  },
+  {
+   "shirt": "orange-space-z",
+   "game": "Space Z",
+   "rows": [
+    "2026-12-26-green-space-z"
+   ]
+  },
+  {
+   "shirt": "orange-spaceout",
+   "game": "Spaceout",
+   "rows": [
+    "spaceout"
+   ]
+  },
+  {
+   "shirt": "orange-spinoff",
+   "game": "Spinoff",
+   "rows": [
+    "2026-12-28-orange-spinoff"
+   ]
+  },
+  {
+   "shirt": "orange-starfighter",
+   "game": "Starfighter",
+   "rows": [
+    "2026-11-25-green-starfighter"
+   ]
+  },
+  {
+   "shirt": "orange-starwake",
+   "game": "Starwake",
+   "rows": [
+    "starwake-game"
+   ]
+  },
+  {
+   "shirt": "orange-supply-drop",
+   "game": "Supply Drop",
+   "rows": [
+    "2026-11-28-blue-supplydrop"
+   ]
+  },
+  {
+   "shirt": "orange-tanks-and-zombies",
+   "game": "Tanks and Zombies",
+   "rows": [
+    "tanks-and-zombies"
+   ]
+  },
+  {
+   "shirt": "orange-ten-turn-machine",
+   "game": "Ten Turn Machine",
+   "rows": [
+    "2026-11-25-ten-turn-machine"
+   ]
+  },
+  {
+   "shirt": "orange-tile-spinner",
+   "game": "Tile Spinner",
+   "rows": [
+    "tile-spinner"
+   ]
+  },
+  {
+   "shirt": "orange-tile-topia",
+   "game": "Tile-topia",
+   "rows": [
+    "tile-topia",
+    "Tile-topia"
+   ]
+  },
+  {
+   "shirt": "orange-tomatomo",
+   "game": "Tomatomo",
+   "rows": [
+    "tomatomo"
+   ]
+  },
+  {
+   "shirt": "orange-topo-wars",
+   "game": "Topo Wars",
+   "rows": [
+    "topo-wars"
+   ]
+  },
+  {
+   "shirt": "orange-tower-builder",
+   "game": "Tower Builder",
+   "rows": [
+    "tower-builder-one"
+   ]
+  },
+  {
+   "shirt": "orange-trebuchet",
+   "game": "Trebuchet",
+   "rows": [
+    "2026-11-28-blue-trebuchet"
+   ]
+  },
+  {
+   "shirt": "orange-turret-sight",
+   "game": "Turret Sight",
+   "rows": [
+    "turret-sight"
+   ]
+  },
+  {
+   "shirt": "orange-warp-speed",
+   "game": "Warp Speed",
+   "rows": [
+    "2026-12-17-orange-warp-speed"
+   ]
+  },
+  {
+   "shirt": "orange-welcome-to-the-madness",
+   "game": "Welcome to the Madness",
+   "rows": [
+    "welcome-to-the-madness"
+   ]
+  },
+  {
+   "shirt": "orange-who-is-the-final-victor",
+   "game": "Who is the Final Victor",
+   "rows": [
+    "final-victor"
+   ]
+  },
+  {
+   "shirt": "orange-zion-wakes",
+   "game": "Zion Wakes",
+   "rows": [
+    "2026-11-16-orange-zion"
+   ]
+  }
+ ]
+}
