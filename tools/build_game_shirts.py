@@ -100,6 +100,9 @@ def finish(folder, name, desc_lines, tags, idea, bundle, sides):
     S = json.load(open(os.path.join(ROOT, "shirts.json")))
     entry = {"id": folder, "name": name, "stage": "draft", "added": datetime.date.today().isoformat(), "idea": idea,
              "folder": folder, "files": True, "screenprint": sp["screen_print_friendly"], "back": "back" in sides, "bundle": bundle}
+    # ORANGE PHONE EDIT: made-by log. Keep it on a rebuild, record Orange Claude on a new shirt.
+    old = next((x for x in S if x["id"] == folder), {})
+    entry.update({k: v for k, v in old.items() if k.startswith(("made_", "redrawn_"))} or {"made_by": "Orange Claude", "made_on": datetime.date.today().isoformat(), "made_source": "recorded when added", "made_note": "Recorded by the Orange game shirt build script when the shirt was added."})
     S = [x for x in S if x["id"] != folder] + [entry]
     json.dump(S, open(os.path.join(ROOT, "shirts.json"), "w"), indent=2)
     return sp

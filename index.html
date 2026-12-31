@@ -72,6 +72,9 @@
   .bundle .bt { font-size:20px; font-weight:700; }
   .bundle .bp { font-size:26px; font-weight:700; color:var(--accent); margin:4px 0; }
   .bundle .bd { font-size:14px; color:var(--muted); line-height:1.45; max-width:620px; }
+  /* ORANGE PHONE EDIT: made-by log, which Claude made each shirt and when */
+  .made { font-size:12px; color:var(--muted); line-height:1.4; }
+  .madeby { font-size:13px; color:var(--muted); margin:-6px 0 12px; line-height:1.5; }
 </style>
 <script src="https://2026-10-30-orange-scores.vercel.app/visit.js" defer></script>
 </head>
@@ -84,6 +87,7 @@
     <div class="bundle" id="bundle2"></div>
     <div class="bundle" id="bundle3"></div>
     <div class="board" id="board"></div>
+    <div class="madeby" id="madeby"></div>
     <div class="grid" id="grid"></div>
   </section>
   <section id="detail"></section>
@@ -104,6 +108,16 @@ const COLORS = { "White":"#ffffff", "Ash":"#e9e8e3", "Sport Grey":"#c9cacc", "Li
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 const label = k => (STAGES.find(s => s.key === k) || STAGES[0]).label;
 let SHIRTS = [], filter = null, color = "White";
+// ORANGE PHONE EDIT: made-by log. Fields come from shirts.json (made_by, made_on, made_note, redrawn_*), filled by tools/made_by.py or by the session that adds the shirt.
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const niceDay = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ""); return m ? `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}` : ""; };
+const madeBy = s => s.made_by || "Not recorded";
+function madeLine(s) {
+  const who = madeBy(s), day = niceDay(s.made_on);
+  let line = who === "Not recorded" ? `Maker not recorded${day ? ", added " + day : ""}` : `Made by ${who}${day ? " on " + day : ""}`;
+  if (s.redrawn_by) line += `. Redrawn${s.redrawn_by === "Not recorded" ? "" : " by " + s.redrawn_by}${s.redrawn_on ? " on " + niceDay(s.redrawn_on) : ""}`;
+  return line + ".";
+}
 
 function shirtSVG(side, art, fill) {
   const dip = side === "front" ? 70 : 38;
@@ -123,6 +137,9 @@ function renderHome() {
   }).join("");
   board.querySelectorAll(".lane").forEach(el => el.onclick = () => { filter = filter === el.dataset.k ? null : el.dataset.k; renderHome(); });
   const list = SHIRTS.filter(s => !filter || s.stage === filter);
+  const tally = {}; list.forEach(s => { const w = madeBy(s); tally[w] = (tally[w] || 0) + 1; });
+  document.getElementById("madeby").textContent = "Who made these: " + Object.entries(tally).sort((a, b) => (a[0] === "Not recorded") - (b[0] === "Not recorded") || b[1] - a[1])
+    .map(([w, n]) => `${w === "Not recorded" ? "maker not recorded" : w} ${n}`).join(", ") + ".";
   const grid = document.getElementById("grid");
   grid.innerHTML = list.map(s => `
     <div class="card" data-id="${esc(s.id)}">
@@ -130,6 +147,7 @@ function renderHome() {
       <div class="name">${esc(s.name)}</div>
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
+      <div class="made">${esc(madeLine(s))}</div>
       ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle === "dime-design-vol3" ? `<span class="pill s-design">In Dime Design volume 3</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
@@ -147,6 +165,7 @@ async function renderDetail(s) {
     <div class="steps">${STAGES.map((x, i) => `<span class="step ${i <= idx ? "done" : ""}">${x.label}</span>`).join("")}</div>
     <h2 style="margin:0 0 6px">${esc(s.name)}</h2>
     <div class="idea" style="color:var(--muted);margin-bottom:8px">${esc(s.idea)}</div>
+    <div class="made" style="margin-bottom:8px">${esc(madeLine(s))} ${esc(s.made_note || "")} ${esc(s.redrawn_note ? "Redraw: " + s.redrawn_note : "")}</div>
     ${hasArt(s) ? `<div class="controls" id="colors"></div>
     <div class="mockups">
       <div class="side"><h2>Front</h2><div class="shirt">${shirtSVG("front", `${s.folder}/front.png`, COLORS[color])}</div></div>

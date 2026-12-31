@@ -18,7 +18,11 @@ for job in sys.argv[2:]:
         "print": {"ink": ", ".join(inks), "dpi": 300, "pixels": [4500, 5400], "background": "transparent", "shirts": i["shirt"] + " shirts", "front": {"png": f"{sid}/front.png", "svg": f"{sid}/front.svg", "placement": "front center chest"}}}, open(out + "/listing.json", "w"), indent=2)
     files = make_pack.main(sid)
     json.dump({**base, "store": "itch.io", "product": n + " shirt design files", "file": f"packs/{sid}-design-pack.zip", "pack_contents": files}, open(out + "/digital.json", "w"), indent=2)
-    d = json.load(open(ROOT + "/shirts.json")); d = [s for s in d if s["id"] != sid]
-    d.append({"id": sid, "name": n, "stage": "draft", "added": str(datetime.date(2026, 12, 30)), "idea": f"Game shirt, Blue set. Front: {i['front']}.", "folder": sid, "files": True, "screenprint": True, "back": False, "shirt": i["bg"], "set": "blue-game-shirts"})
+    d = json.load(open(ROOT + "/shirts.json"))
+    # ORANGE PHONE EDIT: made-by log. Keep it on a rebuild, record Blue Claude on a new shirt.
+    old = next((s for s in d if s["id"] == sid), {})
+    made = {k: v for k, v in old.items() if k.startswith(("made_", "redrawn_"))} or {"made_by": "Blue Claude", "made_on": datetime.date.today().isoformat(), "made_source": "recorded when added", "made_note": "Recorded by the Blue game shirt build script when the shirt was added."}
+    d = [s for s in d if s["id"] != sid]
+    d.append({"id": sid, "name": n, "stage": "draft", "added": str(datetime.date(2026, 12, 30)), "idea": f"Game shirt, Blue set. Front: {i['front']}.", "folder": sid, "files": True, "screenprint": True, "back": False, "shirt": i["bg"], "set": "blue-game-shirts", **made})
     json.dump(d, open(ROOT + "/shirts.json", "w"), indent=2, ensure_ascii=False)
     print("DONE", sid, inks, sp["screen_print_friendly"])

@@ -229,6 +229,9 @@ def build():
         idea = f"{sh['name']}. A pixel art {sh['brief']}, {WHERE[sh['layout']]}, with the line {sh['tagline']}. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you."
         entry = {"id": sh["id"], "name": sh["name"], "stage": "draft", "added": datetime.date.today().isoformat(), "idea": idea,
                  "folder": sh["id"], "files": True, "screenprint": sp["screen_print_friendly"], "back": False, "series": "npc"}
+        # ORANGE PHONE EDIT: keep the made-by log when a shirt is rebuilt
+        old = next((x for x in S if x["id"] == sh["id"]), {})
+        entry.update({k: v for k, v in old.items() if k.startswith(("made_", "redrawn_"))})
         S = [x for x in S if x["id"] != sh["id"]] + [entry]
         print(sh["id"], sp["summary"][:70], sp["sides"]["front"]["issues"])
     json.dump(S, open(os.path.join(ROOT, "shirts.json"), "w"), indent=2)
