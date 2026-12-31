@@ -4748,5 +4748,22 @@
     "made_on": "2026-12-31",
     "made_source": "recorded when added",
     "made_note": "Recorded by the Orange game shirt build script when the shirt was added."
+  },
+  {
+    "id": "orange-broadside-v2",
+    "name": "Broadside Shirt, Duel at Sea",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Broadside shirt, new look from the redesigned game. A pixel art scene of two pixel art ships trading cannon fire on a layered blue sea, a red sailed ship firing a dotted arc into a gold sailed ship with a burst, under a gold sun, clouds and gulls, with the line TWO SHIPS. ONE SEA. The first Broadside shirt stays as orange-broadside.",
+    "folder": "orange-broadside-v2",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "bundle": "dime-design-next",
+    "redraw_of": "orange-broadside",
+    "made_by": "Orange Claude",
+    "made_on": "2026-12-31",
+    "made_source": "recorded when added",
+    "made_note": "Drawn by Orange Claude from the redesigned Broadside game, as a new look beside the first Broadside shirt."
   }
 ]
