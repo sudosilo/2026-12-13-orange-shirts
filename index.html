@@ -156,8 +156,8 @@ function renderHome() {
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <div class="idea">${esc(s.idea)}</div>
       <div class="made">${esc(madeLine(s))}</div>
-      ${freeGame(s) ? `<span class="pill s-live">Free with ${esc(freeGame(s))}</span>` : ""}
-      ${s.bundle === "dime-design-vol1" ? `<span class="pill s-design">In the Dime Design bundle</span>` : s.bundle === "dime-design-vol2" ? `<span class="pill s-design">In Dime Design volume 2</span>` : s.bundle === "dime-design-vol3" ? `<span class="pill s-design">In Dime Design volume 3</span>` : s.bundle ? `<span class="pill s-idea">Next Dime Design bundle</span>` : ""}
+      ${freeGame(s) ? `<span class="pill s-live">Shirt for ${esc(freeGame(s))}</span>` : ""}
+      <!-- ORANGE PHONE EDIT: no prices or bundle labels on this page; pricing lives in the store listing files -->
       ${s.screenprint ? `<span class="pill s-draft">Screen print ready</span>` : ""}
       ${overlapsFor(s).length ? `<div class="match">${overlapsFor(s).length} similar out there</div>` : ""}
     </div>`).join("") || `<div class="idea">Nothing here yet.</div>`;
@@ -204,8 +204,7 @@ async function renderDetail(s) {
     document.getElementById("listing").innerHTML = `
       <span class="pill s-${esc(s.stage)}">${label(s.stage)}</span>
       <h3 style="margin-top:8px">${esc(L.title)}</h3>
-      <div class="row">${esc(L.sold_as || "")}</div>
-      <div class="desc">${esc(L.description)}</div>
+      <div class="desc">${esc(noPrice(L.description))}</div>
       <div class="row">Tags<br>${chips(L.tags)}</div>
       ${L.pack_contents ? `<div class="row">Files in this design's pack<br>${chips(L.pack_contents)}</div>` : ""}
       <div class="row files">Print files<br>
@@ -304,19 +303,18 @@ async function loadDigital(s) {
     const D = await (await fetch(`${s.folder}/digital.json`, { cache:"no-store" })).json();
     el.innerHTML = `<span class="pill s-${D.buy_url ? "live" : "draft"}">${D.buy_url ? "On sale" : "Draft for " + esc(D.store || "itch.io") + ", not published"}</span>
       <h3 style="margin-top:8px">${esc(D.product)}</h3>
-      <div class="row">${esc(D.sold_as || "")}</div>
       <div class="row">What they get<br>${D.includes.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
   } catch (e) { el.textContent = "Design file listing not found."; }
 }
-// ORANGE PHONE EDIT: free print-ready design files, free with the game, priced on their own and in the pack
+// ORANGE PHONE EDIT: free print-ready design files on every shirt page, no prices shown
+const noPrice = t => String(t || "").replace(/This design is sold only in the Dime Design[^.]*\.\s*/g, "").replace(/Buy it, download/g, "Download");
 function freePanel(s) {
-  const g = freeGame(s), P = PRICING;
+  const g = freeGame(s);
   const files = [["front.png", "Front art PNG, 4500 by 5400, 300 DPI, clear background"], ["front.svg", "Front art SVG"]];
   if (s.screenprint) files.push(["front-screenprint.svg", "Screen print SVG"], ["front-screenprint.pdf", "Screen print PDF"]);
   return `<section class="panel freebox" id="free">
-    <h3>${g ? `Free with ${esc(g)}` : "Print-ready design files"}</h3>
-    <div class="desc">${g ? `Get ${esc(g)} and this shirt design comes with it, free. ` : ""}Take these files to any screen printer or print on demand shop and have the shirt printed. For personal use.</div>
-    <div class="prices">${g ? `Free with the game.<br>` : ""}On its own: $${P.single_design_usd}.<br>${esc(P.pack_name)} pack: ${P.pack_designs} designs for $${P.pack_usd}, a dime a design.</div>
+    <h3>Print-ready design files</h3>
+    <div class="desc">${g ? `The shirt design for ${esc(g)}. ` : ""}Download the files and take them to any screen printer or print on demand shop to have the shirt printed. For personal use.</div>
     <div class="dl" data-folder="${esc(s.folder)}">${files.map(([f, t]) => `<a href="${esc(s.folder)}/${f}" data-file="${f}">${esc(t)}</a>`).join("")}<span id="freeback"></span></div>
   </section>`;
 }
@@ -347,7 +345,7 @@ function route() {
   window.scrollTo(0, 0);
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { location.hash = t.dataset.v; });
-loadBundle(); // ORANGE PHONE EDIT
+["bundle", "bundle2", "bundle3"].forEach(id => { const el = document.getElementById(id); if (el) el.style.display = "none"; }); // ORANGE PHONE EDIT: bundle price banners hidden, prices belong in the store listings
 
 Promise.all([
   fetch("shirts.json", { cache:"no-store" }).then(r => r.json()),
