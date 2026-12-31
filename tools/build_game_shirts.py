@@ -57,9 +57,9 @@ def listing_for(folder, name, desc_lines, tags, inks, sides, bundle):
             "Use\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.")
     base = ["shirt design", "digital download", "screen print file", "svg png pdf", "stl file", "print your own tee", "pixel art shirt"]
     tags = [t for t in dict.fromkeys(tags + base) if len(t) <= 20][:13]
-    title = f"{name} Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL, Print Your Own Tee"
+    title = f"{name.removesuffix(' Shirt')} Shirt Design, Digital Download, Screen Print Files, PNG SVG PDF EPS STL, Print Your Own Tee"
     if len(title) > 140:
-        title = f"{name} Shirt Design, Digital Download, Screen Print PNG SVG PDF STL"
+        title = f"{name.removesuffix(' Shirt')} Shirt Design, Digital Download, Screen Print PNG SVG PDF STL"
     sold = f"Sold inside Dime Design T shirts volume {bundle[-1]}. Not sold on its own." if bundle in ("dime-design-vol2", "dime-design-vol3") else "Held for the next Dime Design T shirts bundle. Not sold on its own."
     L = {"status": "bundle_member", "marketplace": "etsy", "listing_type": "download", "type": "digital",
          "who_made": "i_did", "when_made": "made_to_order", "is_supply": True,
