@@ -1,3 +1,5 @@
+2026-12-31, v2026.12.31. Added the NPC gift series, five pixel art shirts: NPC, Background NPC, Quest Giver NPC and Shopkeeper NPC for the friends, and Protagonist for you. Each has an Etsy draft listing, a design pack and three ink screen print vectors. Build script designs/npc_series.py.
+
 2026-12-30, v2026.12.30e. Added 41 new pixel art gag shirts and built Dime Design T shirts volume 3: 80 designs for $8, the 39 game shirts that were waiting plus the 41 new ones, with listing-vol3.json at the repo root, two download parts under 20 MB, a contents PDF and three listing photos in bundles. The preview page shows a banner for volume 3.
 
 2026-12-30, v2026.12.30d. Finished the Orange game shirt series, 116 shirts, one per video game, and started Dime Design T shirts volume 2: 80 designs for $8 (Foil Potato, Caution Meal, Coffee's For Coders and the first 77 game shirts) with listing-vol2.json at the repo root, two download parts under 20 MB, a contents PDF and three listing photos in bundles. The other 39 game shirts wait for the next bundle. The preview page shows a banner for each volume.

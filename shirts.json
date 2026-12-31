@@ -3017,5 +3017,65 @@
     "screenprint": true,
     "back": false,
     "bundle": "dime-design-vol3"
+  },
+  {
+    "id": "npc-just-npc",
+    "name": "NPC",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "NPC. A pixel art a little villager with a speech bubble full of dots, on a retro game screen, with the line I ONLY HAVE ONE LINE OF DIALOGUE. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you.",
+    "folder": "npc-just-npc",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "npc"
+  },
+  {
+    "id": "npc-background",
+    "name": "Background NPC",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Background NPC. A pixel art a little villager sweeping the same spot with a broom, as a poster, with the line NOT IMPORTANT TO THE PLOT. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you.",
+    "folder": "npc-background",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "npc"
+  },
+  {
+    "id": "npc-quest-giver",
+    "name": "Quest Giver NPC",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Quest Giver NPC. A pixel art a little villager with a big yellow exclamation mark over his head, in a round badge, with the line BRING ME TEN OF SOMETHING. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you.",
+    "folder": "npc-quest-giver",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "npc"
+  },
+  {
+    "id": "npc-shopkeeper",
+    "name": "Shopkeeper NPC",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Shopkeeper NPC. A pixel art a little shopkeeper behind a counter with a red potion bottle, on a ticket stub, with the line I STAND HERE AND SELL POTIONS. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you.",
+    "folder": "npc-shopkeeper",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "npc"
+  },
+  {
+    "id": "npc-protagonist",
+    "name": "Protagonist",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Protagonist. A pixel art a hero with a crown, a purple cape and a sword, on a game cartridge label, with the line MAIN CHARACTER. EVERYONE ELSE IS AN NPC. Part of the NPC gift series: four NPC shirts for the friends, one Protagonist shirt for you.",
+    "folder": "npc-protagonist",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "npc"
   }
 ]

@@ -6,6 +6,6 @@ It tracks each shirt from idea to design to draft to live on a stage board, keep
 
 Live at sudosilo.github.io/2026-12-13-orange-shirts/
 
-Latest change. 2026-12-30, v2026.12.30e. Added 41 new pixel art gag shirts and built Dime Design T shirts volume 3: 80 designs for $8, the 39 game shirts that were waiting plus the 41 new ones, with listing-vol3.json at the repo root, two download parts under 20 MB, a contents PDF and three listing photos in bundles. The preview page shows a banner for volume 3.
+Latest change. 2026-12-31, v2026.12.31. Added the NPC gift series, five pixel art shirts: NPC, Background NPC, Quest Giver NPC and Shopkeeper NPC for the friends, and Protagonist for you. Each has an Etsy draft listing, a design pack and three ink screen print vectors. Build script designs/npc_series.py.
 
 See CHANGELOG.md for the full history.
