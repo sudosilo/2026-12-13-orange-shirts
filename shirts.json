@@ -3077,5 +3077,16 @@
     "screenprint": true,
     "back": false,
     "series": "npc"
+  },
+  {
+    "id": "waffle-anchovies",
+    "name": "Waffle With Anchovies",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Waffle with anchovies. Breakfast of champions. A round golden waffle with four anchovies laid across it, WAFFLE WITH ANCHOVIES underneath and BREAKFAST OF CHAMPIONS below that.",
+    "folder": "waffle-anchovies",
+    "files": true,
+    "screenprint": false,
+    "back": false
   }
 ]

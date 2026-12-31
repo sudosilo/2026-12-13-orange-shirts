@@ -1,0 +1,51 @@
+{
+  "status": "draft",
+  "store": "itch.io",
+  "product": "Waffle With Anchovies shirt design files",
+  "price": null,
+  "file": "packs/waffle-anchovies-design-pack.zip",
+  "includes": [
+    "Front print PNG, 4500 by 5400 pixels, 300 DPI, transparent",
+    "Front vector SVG and PDF, letters outlined",
+    "3D printable STL relief plaque, about 100 mm wide",
+    "Print guide PDF"
+  ],
+  "description": "Front: a round golden waffle with four anchovies laid across it, WAFFLE WITH ANCHOVIES underneath and BREAKFAST OF CHAMPIONS below that.\n\nFor the person whose breakfast order makes the waiter stop writing.\n\nWhat is in the download\nThe front print as a transparent PNG at 4500 by 5400 pixels, 300 DPI, which prints 15 by 18 inches.\nThe same art as vector SVG and PDF, so it scales to any size, every letter outlined.\nA 3D printable STL relief plaque of the art, about 100 mm wide.\nA print guide PDF with placement and ink colors.\n\nHow it works\nBuy it, download the zip file right away, and unzip it. Upload the PNG to a print on demand shop, or load the STL into your slicer.\n\nUse\nPrint it for yourself, for gifts and for your own small runs. Please do not resell or share the files themselves.",
+  "tags": [
+    "waffle shirt",
+    "anchovies",
+    "funny food shirt",
+    "breakfast shirt",
+    "breakfast of champions",
+    "weird food",
+    "foodie gift",
+    "fish shirt",
+    "shirt design",
+    "digital download",
+    "svg png pdf",
+    "stl file",
+    "print your own tee"
+  ],
+  "stores": {
+    "itch": "",
+    "gumroad": "",
+    "etsy": ""
+  },
+  "buy_url": "",
+  "itch": {
+    "kind": "digital download, not a game",
+    "classification": "Other / Assets",
+    "revenue_share": "set itch.io share to 0% to keep the most"
+  },
+  "screen_print_friendly": false,
+  "publish": "Not listed anywhere. Waits for the next Dime Design bundle.",
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Waits for the next Dime Design T shirts bundle. Not sold on its own.",
+  "bundle": null
+}
