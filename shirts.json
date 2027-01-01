@@ -4825,5 +4825,100 @@
     "screenprint": true,
     "back": false,
     "series": "mob"
+  },
+  {
+    "id": "level-1-noob",
+    "name": "Level 1 Noob",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 1 Noob. A pixel art a confused little noob with a question mark over his head, on a retro game screen, with the line WHICH BUTTON IS JUMP. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-1-noob",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-7-bard",
+    "name": "Level 7 Bard",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 7 Bard. A pixel art a grinning bard in a feathered cap holding a lute, on a retro game screen, with the line I TALK MY WAY OUT OF EVERYTHING. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-7-bard",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-9-wizard",
+    "name": "Level 9 Wizard",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 9 Wizard. A pixel art a bearded wizard in a pointy blue hat holding a staff, on a retro game screen, with the line I CAST READ THE MANUAL. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-9-wizard",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-12-warlock",
+    "name": "Level 12 Warlock",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 12 Warlock. A pixel art a hooded warlock with glowing green eyes and a green flame in one hand, on a retro game screen, with the line MY PATRON SAYS HI. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-12-warlock",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-15-rogue",
+    "name": "Level 15 Rogue",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 15 Rogue. A pixel art a masked rogue in a green hood holding a dagger, on a retro game screen, with the line I ALREADY TOOK YOUR WALLET. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-15-rogue",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-20-barbarian",
+    "name": "Level 20 Barbarian",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 20 Barbarian. A pixel art a bearded barbarian in a horned helmet holding an axe, on a retro game screen, with the line I SOLVE PUZZLES WITH MY AXE. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-20-barbarian",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "level-30-healer",
+    "name": "Level 30 Healer",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Level 30 Healer. A pixel art a healer in a cap with a red cross holding a red potion, on a retro game screen, with the line STOP STANDING IN THE FIRE. Part of the Levels series, stereotype characters with a level, on a retro game screen.",
+    "folder": "level-30-healer",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "levels"
+  },
+  {
+    "id": "i-am-the-issue",
+    "name": "I Am The Issue",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Type only. I AM THE ISSUE in big bold letters, THE ISSUE in orange.",
+    "folder": "i-am-the-issue",
+    "files": true,
+    "screenprint": true,
+    "back": false
   }
 ]
