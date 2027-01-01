@@ -4765,5 +4765,65 @@
     "made_on": "2026-12-31",
     "made_source": "recorded when added",
     "made_note": "Drawn by Orange Claude from the redesigned Broadside game, as a new look beside the first Broadside shirt."
+  },
+  {
+    "id": "mob-mob",
+    "name": "Mob",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Mob. A pixel art a grumpy green slime with angry eyebrows, on a retro game screen, with the line I RESPAWN EVERY 30 SECONDS. Part of the Mob series, the enemies to go with the NPC shirts.",
+    "folder": "mob-mob",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "mob"
+  },
+  {
+    "id": "mob-mini-boss",
+    "name": "Mini Boss",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Mini Boss. A pixel art a scowling guard in a horned red helmet, on a diamond road sign, with the line I GUARD ONE DOOR. THAT IS IT.. Part of the Mob series, the enemies to go with the NPC shirts.",
+    "folder": "mob-mini-boss",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "mob"
+  },
+  {
+    "id": "mob-final-boss",
+    "name": "Final Boss",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Final Boss. A pixel art a horned red flying monster with big bat wings and glowing yellow eyes, as a poster, with the line YES, I HAVE A SECOND FORM. Part of the Mob series, the enemies to go with the NPC shirts.",
+    "folder": "mob-final-boss",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "mob"
+  },
+  {
+    "id": "mob-overpowered",
+    "name": "Overpowered",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Overpowered. A pixel art an orange slime in sunglasses with sparkles around it, in a round badge, with the line PLEASE NERF ME. Part of the Mob series, the enemies to go with the NPC shirts.",
+    "folder": "mob-overpowered",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "mob"
+  },
+  {
+    "id": "mob-cheeser",
+    "name": "Cheeser",
+    "stage": "draft",
+    "added": "2026-12-31",
+    "idea": "Cheeser. A pixel art a wedge of holey cheese, on a ticket stub, with the line I SPAM THE BROKEN MOVE. IT WORKS.. Part of the Mob series, the enemies to go with the NPC shirts.",
+    "folder": "mob-cheeser",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "series": "mob"
   }
 ]

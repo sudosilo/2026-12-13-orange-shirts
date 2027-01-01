@@ -1,0 +1,73 @@
+{
+  "status": "bundle_member",
+  "marketplace": "etsy",
+  "listing_type": "download",
+  "type": "digital",
+  "who_made": "i_did",
+  "when_made": "made_to_order",
+  "is_supply": true,
+  "taxonomy_hint": "Craft Supplies and Tools, digital design files for shirts",
+  "design_name": "What Do You Think Of That",
+  "title": "Mob T-Shirt, Funny Gamer Gift, Retro Pixel Art Tee, Video Game Villain Shirt, Matching Group Shirts",
+  "description": "Front: a pixel art a grumpy green slime with angry eyebrows, on a retro game screen, with MOB and the line I RESPAWN EVERY 30 SECONDS.\n\nA gift for the friend who plays the villain. Goes with the NPC shirts and the Protagonist shirt, so the whole crew has a role.\n\nDetails\nUnisex classic fit tee, printed to order.\n3 ink colors, made for light shirt colors.\nScreen print friendly 3 color art.\nFront print on the chest.\n\nSizing\nUnisex sizing. Order your usual size for a relaxed fit, or size down for a closer fit.\n\nCare\nWash cold inside out. Tumble dry low or hang dry. Do not iron the print.\n\nPrinted when you order, so please allow a few business days before it ships.",
+  "tags": [
+    "mob shirt",
+    "boss fight shirt",
+    "video game enemy",
+    "gamer gift",
+    "video game shirt",
+    "retro pixel shirt",
+    "funny gamer tee",
+    "gift for friend",
+    "group shirts",
+    "matching shirts",
+    "pixel art tee",
+    "nerd gift",
+    "rpg shirt"
+  ],
+  "price": null,
+  "quantity": 999,
+  "shipping": {
+    "required": false,
+    "note": "Instant digital download. Nothing ships."
+  },
+  "digital_files": [
+    "packs/what-do-you-think-design-pack.zip"
+  ],
+  "print": {
+    "ink": "#1d2733 and #4f8f3a and #a8d08d",
+    "dpi": 300,
+    "pixels": [
+      4500,
+      5400
+    ],
+    "background": "transparent",
+    "front": {
+      "png": "mob-mob/front.png",
+      "svg": "mob-mob/front.svg",
+      "placement": "front center chest"
+    }
+  },
+  "logo_included": false,
+  "images": {
+    "preview_page": "index.html",
+    "note": "Listing photos can be shirt mockups made from the PNG above, with a line saying the buyer gets the files, not a shirt."
+  },
+  "publish": "Not listed on its own. Sold inside the bundle listing at the repo root.",
+  "screen_print_friendly": true,
+  "pack_contents": [
+    "front.png",
+    "front.svg",
+    "front.pdf",
+    "screen-print/front-screenprint.svg",
+    "screen-print/front-screenprint.pdf",
+    "screen-print/front-screenprint.eps",
+    "separations/front-ink-1-1d2733.svg",
+    "separations/front-ink-2-e8772e.svg",
+    "3d/front-relief.stl",
+    "print-guide.pdf"
+  ],
+  "sold_as": "Part of the Dime Design T shirts bundle, volume 1. Not sold on its own.",
+  "bundle": "dime-design-vol1",
+  "series": "mob"
+}
