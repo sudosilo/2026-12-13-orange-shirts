@@ -4920,5 +4920,20 @@
     "files": true,
     "screenprint": true,
     "back": false
+  },
+  {
+    "id": "grape-coupon",
+    "name": "Grape Coupon",
+    "stage": "draft",
+    "added": "2027-01-01",
+    "idea": "The illustration of a guy asking for grape coupon.",
+    "folder": "grape-coupon",
+    "files": true,
+    "screenprint": true,
+    "back": false,
+    "made_by": "Blue Claude",
+    "made_on": "2027-01-01",
+    "made_source": "recorded when added",
+    "made_note": "Added by Blue Claude on Jan 1, 2027, build script designs/grape_coupon.py, commit marked BLUE PHONE EDIT."
   }
 ]

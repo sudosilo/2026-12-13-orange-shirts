@@ -1,3 +1,5 @@
+2027-01-01, v2027.01.01. Added Grape Coupon, an illustration of a guy with his hand out asking GRAPE COUPON? Front only, five inks, recorded as made by Blue Claude, with an Etsy draft listing, a design pack and screen print vectors. Build script designs/grape_coupon.py.
+
 2026-12-31, v2026.12.31c. Added the Levels series, seven pixel art class shirts on a retro game screen: Level 1 Noob, Level 7 Bard, Level 9 Wizard, Level 12 Warlock, Level 15 Rogue, Level 20 Barbarian and Level 30 Healer (build script designs/levels_series.py), plus I Am The Issue, type only. Each has an Etsy draft listing, a design pack and screen print vectors.
 
 2026-12-31, v2026.12.31b. Added the Mob series, five pixel art villain shirts to go with the NPC shirts: Mob, Mini Boss, Final Boss, Overpowered and Cheeser. Each has an Etsy draft listing, a design pack and three ink screen print vectors. Build script designs/mob_series.py.
